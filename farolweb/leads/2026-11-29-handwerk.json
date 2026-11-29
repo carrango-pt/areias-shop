@@ -1,0 +1,322 @@
+[
+ {
+  "name": "Ultraepil",
+  "city": "Albufeira",
+  "category": "Estética",
+  "theme": "beauty",
+  "email": "ultra_epil@sapo.pt",
+  "phone": "289 572 166",
+  "since": 2004,
+  "items": [
+   {
+    "pt": "Tratamentos de rosto",
+    "en": "Facial treatments",
+    "de": "Gesichtsbehandlungen"
+   },
+   {
+    "pt": "Massagens",
+    "en": "Massages",
+    "de": "Massagen"
+   },
+   {
+    "pt": "Depilação",
+    "en": "Hair removal",
+    "de": "Haarentfernung"
+   }
+  ],
+  "headlinePt": "Estética e bem-estar em Albufeira",
+  "headlineEn": "Beauty & wellbeing in Albufeira",
+  "headlineDe": "Kosmetik & Wohlbefinden in Albufeira",
+  "leadPt": "Tratamentos de beleza e bem-estar. Ligue para marcar.",
+  "leadEn": "Beauty and wellbeing treatments. Call to book.",
+  "leadDe": "Kosmetik- und Wohlfühlbehandlungen. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Aquelec",
+  "city": "Albufeira",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "geral.aquelec@gmail.com",
+  "phone": "915 171 645",
+  "since": 2018,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "headlinePt": "Instalações elétricas em Albufeira",
+  "headlineEn": "Electrical installations in Albufeira",
+  "headlineDe": "Elektroinstallationen in Albufeira",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Serralharia Rosário & Lourenço",
+  "city": "Lagoa",
+  "category": "Serralharia e caixilharia",
+  "theme": "home",
+  "email": "serralhariarllda@hotmail.com",
+  "phone": "964 073 920",
+  "since": 2007,
+  "items": [
+   {
+    "pt": "Portões e grades",
+    "en": "Gates & railings",
+    "de": "Tore & Gitter"
+   },
+   {
+    "pt": "Caixilharia",
+    "en": "Window frames",
+    "de": "Fensterrahmen"
+   },
+   {
+    "pt": "Trabalhos à medida",
+    "en": "Custom work",
+    "de": "Maßanfertigung"
+   }
+  ],
+  "headlinePt": "Serralharia em Lagoa",
+  "headlineEn": "Metalwork in Lagoa",
+  "headlineDe": "Schlosserei in Lagoa",
+  "leadPt": "Portões, grades, caixilharia e trabalhos à medida. Peça o seu orçamento.",
+  "leadEn": "Gates, railings, window frames and custom work. Ask for a quote.",
+  "leadDe": "Tore, Geländer, Fensterrahmen und Maßarbeit. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Art Effects",
+  "city": "Silves",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "arteffects@sapo.pt",
+  "phone": "282 441 434",
+  "since": 2004,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Silves",
+  "headlineEn": "Your hair salon in Silves",
+  "headlineDe": "Ihr Friseur in Silves",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Silgartécnica",
+  "city": "Silves",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "silgartecnica@gmail.com",
+  "phone": "282 443 593",
+  "since": 1985,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em Silves",
+  "headlineEn": "Plumber in Silves",
+  "headlineDe": "Sanitär in Silves",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Serralharia Cassiano & Viegas",
+  "city": "Tavira",
+  "category": "Serralharia e caixilharia",
+  "theme": "home",
+  "email": "serralhariacassianoviegaslda@hotmail.com",
+  "phone": "281 962 254",
+  "since": 1997,
+  "items": [
+   {
+    "pt": "Portões e grades",
+    "en": "Gates & railings",
+    "de": "Tore & Gitter"
+   },
+   {
+    "pt": "Caixilharia",
+    "en": "Window frames",
+    "de": "Fensterrahmen"
+   },
+   {
+    "pt": "Trabalhos à medida",
+    "en": "Custom work",
+    "de": "Maßanfertigung"
+   }
+  ],
+  "headlinePt": "Serralharia em Tavira",
+  "headlineEn": "Metalwork in Tavira",
+  "headlineDe": "Schlosserei in Tavira",
+  "leadPt": "Portões, grades, caixilharia e trabalhos à medida. Peça o seu orçamento.",
+  "leadEn": "Gates, railings, window frames and custom work. Ask for a quote.",
+  "leadDe": "Tore, Geländer, Fensterrahmen und Maßarbeit. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Algarilumina",
+  "city": "Loulé",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "algarilumina@gmail.com",
+  "phone": "289 413 568",
+  "since": 2003,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "headlinePt": "Instalações elétricas em Loulé",
+  "headlineEn": "Electrical installations in Loulé",
+  "headlineDe": "Elektroinstallationen in Loulé",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Starlimpa",
+  "city": "Lamego",
+  "category": "Limpezas",
+  "theme": "home",
+  "email": "starlimpa@gmail.com",
+  "phone": "917 826 419",
+  "since": 2007,
+  "items": [
+   {
+    "pt": "Limpeza de casas",
+    "en": "Home cleaning",
+    "de": "Wohnungsreinigung"
+   },
+   {
+    "pt": "Limpeza de empresas",
+    "en": "Office cleaning",
+    "de": "Büroreinigung"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Serviços de limpeza em Lamego",
+  "headlineEn": "Cleaning services in Lamego",
+  "headlineDe": "Reinigungsservice in Lamego",
+  "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+  "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+  "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+ },
+ {
+  "name": "Seara Salão",
+  "city": "Lamego",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "searasalao@gmail.com",
+  "phone": "966 656 168",
+  "since": 2021,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Lamego",
+  "headlineEn": "Your hair salon in Lamego",
+  "headlineDe": "Ihr Friseur in Lamego",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Patrícia & Maria Gonçalves",
+  "city": "Vila Real",
+  "category": "Estética",
+  "theme": "beauty",
+  "email": "beautycenter.ds@gmail.com",
+  "phone": "937 739 685",
+  "since": 2015,
+  "items": [
+   {
+    "pt": "Tratamentos de rosto",
+    "en": "Facial treatments",
+    "de": "Gesichtsbehandlungen"
+   },
+   {
+    "pt": "Massagens",
+    "en": "Massages",
+    "de": "Massagen"
+   },
+   {
+    "pt": "Depilação",
+    "en": "Hair removal",
+    "de": "Haarentfernung"
+   }
+  ],
+  "headlinePt": "Estética e bem-estar em Vila Real",
+  "headlineEn": "Beauty & wellbeing in Vila Real",
+  "headlineDe": "Kosmetik & Wohlbefinden in Vila Real",
+  "leadPt": "Tratamentos de beleza e bem-estar. Ligue para marcar.",
+  "leadEn": "Beauty and wellbeing treatments. Call to book.",
+  "leadDe": "Kosmetik- und Wohlfühlbehandlungen. Rufen Sie an für einen Termin."
+ }
+]
