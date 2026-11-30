@@ -1,0 +1,321 @@
+[
+ {
+  "name": "Tio & Sobrinho",
+  "city": "Lagoa",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "tio.sobrinho.lda@gmail.com",
+  "since": 2017,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "phone": "914 797 976",
+  "headlinePt": "Pintura em Lagoa",
+  "headlineEn": "Painting & decorating in Lagoa",
+  "headlineDe": "Malerarbeiten in Lagoa",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Lusocaixilho",
+  "city": "Ferragudo",
+  "category": "Serralharia e caixilharia",
+  "theme": "home",
+  "email": "lusocaixilho.lda@sapo.pt",
+  "since": 1999,
+  "items": [
+   {
+    "pt": "Portões e grades",
+    "en": "Gates & railings",
+    "de": "Tore & Gitter"
+   },
+   {
+    "pt": "Caixilharia",
+    "en": "Window frames",
+    "de": "Fensterrahmen"
+   },
+   {
+    "pt": "Trabalhos à medida",
+    "en": "Custom work",
+    "de": "Maßanfertigung"
+   }
+  ],
+  "phone": "282 799 251",
+  "headlinePt": "Serralharia em Ferragudo",
+  "headlineEn": "Metalwork in Ferragudo",
+  "headlineDe": "Schlosserei in Ferragudo",
+  "leadPt": "Portões, grades, caixilharia e trabalhos à medida. Peça o seu orçamento.",
+  "leadEn": "Gates, railings, window frames and custom work. Ask for a quote.",
+  "leadDe": "Tore, Geländer, Fensterrahmen und Maßarbeit. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Canalizações Alfinha",
+  "city": "Loulé",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "canalfinha@sapo.pt",
+  "since": 2000,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "phone": "289 413 445",
+  "headlinePt": "Canalizador em Loulé",
+  "headlineEn": "Plumber in Loulé",
+  "headlineDe": "Sanitär in Loulé",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Tricontacto",
+  "city": "Tavira",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "tricontacto@gmail.com",
+  "since": 1997,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "phone": "281 381 562",
+  "headlinePt": "Instalações elétricas em Tavira",
+  "headlineEn": "Electrical installations in Tavira",
+  "headlineDe": "Elektroinstallationen in Tavira",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Cortibel",
+  "city": "Abrantes",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "cortibel@gmail.com",
+  "since": 1998,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "phone": "241 331 505",
+  "headlinePt": "O seu cabeleireiro em Abrantes",
+  "headlineEn": "Your hair salon in Abrantes",
+  "headlineDe": "Ihr Friseur in Abrantes",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Paulican",
+  "city": "Abrantes",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "paulican.geral@gmail.com",
+  "since": 2002,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "phone": "241 371 395",
+  "headlinePt": "Canalizador em Abrantes",
+  "headlineEn": "Plumber in Abrantes",
+  "headlineDe": "Sanitär in Abrantes",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "2675 Barber Shop",
+  "city": "Odivelas",
+  "category": "Barbearia",
+  "theme": "beauty",
+  "email": "2675barbershop@gmail.com",
+  "since": 2022,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Barba",
+    "en": "Beard",
+    "de": "Bart"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "phone": "964 779 557",
+  "headlinePt": "A sua barbearia em Odivelas",
+  "headlineEn": "Your barber shop in Odivelas",
+  "headlineDe": "Ihr Barbier in Odivelas",
+  "leadPt": "Cortes, barba e cuidados para homem. Marque já a sua vez.",
+  "leadEn": "Haircuts, beards and men's grooming. Book your slot.",
+  "leadDe": "Haarschnitt, Bart und Pflege für Männer. Jetzt Termin buchen."
+ },
+ {
+  "name": "Iluminadora do Amieiro",
+  "city": "Castelo Branco",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "iluminadora.amieiro@gmail.com",
+  "since": 1987,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "phone": "272 346 438",
+  "headlinePt": "Instalações elétricas em Castelo Branco",
+  "headlineEn": "Electrical installations in Castelo Branco",
+  "headlineDe": "Elektroinstallationen in Castelo Branco",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Eurocarp",
+  "city": "Alverca do Ribatejo",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "geraleurocarp@gmail.com",
+  "since": 1990,
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "phone": "219 572 333",
+  "headlinePt": "Carpintaria em Alverca do Ribatejo",
+  "headlineEn": "Carpentry in Alverca do Ribatejo",
+  "headlineDe": "Tischlerei in Alverca do Ribatejo",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ },
+ {
+  "name": "Xiraverde",
+  "city": "Vila Franca de Xira",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "xiraverde@gmail.com",
+  "since": 2004,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Vila Franca de Xira",
+  "headlineEn": "Gardening in Vila Franca de Xira",
+  "headlineDe": "Gartenpflege in Vila Franca de Xira",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ }
+]
