@@ -133,7 +133,7 @@ async function processQueue() {
     if ((sent || follow) && ADMIN_EMAIL) await sendEmail(ADMIN_EMAIL, `📤 FarolWeb: ${sent} Einladung(en), ${follow} Nachfass-Mail(s)`, `<p>Heute automatisch gesendet: <b>${sent}</b> Einladungen, <b>${follow}</b> Nachfass-Mails. Noch ca. <b>${left}</b> in der Warteschlange.</p><p><a href="${BASE_URL}/admin">Übersicht</a></p>`);
   } catch (e) { console.error('Warteschlange:', e.message); } finally { running = false; }
 }
-setInterval(() => processQueue(), 30 * 60 * 1000).unref();
+setInterval(() => processQueue(), 10 * 60 * 1000).unref();
 setTimeout(() => processQueue(), 20 * 1000).unref();
 
 // ---------- HTTP ----------
