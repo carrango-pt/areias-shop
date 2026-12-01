@@ -1,0 +1,321 @@
+[
+ {
+  "name": "Palmeiras & Papiros",
+  "city": "Portimão",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "palmeiras.papiros@gmail.com",
+  "phone": "961 600 105",
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 2021,
+  "headlinePt": "Jardinagem em Portimão",
+  "headlineEn": "Gardening in Portimão",
+  "headlineDe": "Gartenpflege in Portimão",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Primos Cabeça",
+  "city": "Portimão",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "primoscabeca@gmail.com",
+  "phone": "918 254 896",
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 2002,
+  "headlinePt": "Pintura em Portimão",
+  "headlineEn": "Painting & decorating in Portimão",
+  "headlineDe": "Malerarbeiten in Portimão",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Carismagália",
+  "city": "Portimão",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "carismagalia@gmail.com",
+  "phone": "282 043 118",
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "since": 2012,
+  "headlinePt": "O seu cabeleireiro em Portimão",
+  "headlineEn": "Your hair salon in Portimão",
+  "headlineDe": "Ihr Friseur in Portimão",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Pinturmat",
+  "city": "Lagos",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "pinturmat.servicos.pintura@gmail.com",
+  "phone": "969 324 512",
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 2002,
+  "headlinePt": "Pintura em Lagos",
+  "headlineEn": "Painting & decorating in Lagos",
+  "headlineDe": "Malerarbeiten in Lagos",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Gotas de Razão",
+  "city": "Lagos",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "gotasderazao@gmail.com",
+  "phone": "914 652 734",
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 2010,
+  "headlinePt": "Canalizador em Lagos",
+  "headlineEn": "Plumber in Lagos",
+  "headlineDe": "Sanitär in Lagos",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Egregora",
+  "city": "Lagos",
+  "category": "Estética",
+  "theme": "beauty",
+  "email": "egregoraesteticaeterapias@gmail.com",
+  "phone": "282 768 960",
+  "items": [
+   {
+    "pt": "Tratamentos de rosto",
+    "en": "Facial treatments",
+    "de": "Gesichtsbehandlungen"
+   },
+   {
+    "pt": "Massagens",
+    "en": "Massages",
+    "de": "Massagen"
+   },
+   {
+    "pt": "Depilação",
+    "en": "Hair removal",
+    "de": "Haarentfernung"
+   }
+  ],
+  "since": 2008,
+  "headlinePt": "Estética e bem-estar em Lagos",
+  "headlineEn": "Beauty & wellbeing in Lagos",
+  "headlineDe": "Kosmetik & Wohlbefinden in Lagos",
+  "leadPt": "Tratamentos de beleza e bem-estar. Ligue para marcar.",
+  "leadEn": "Beauty and wellbeing treatments. Call to book.",
+  "leadDe": "Kosmetik- und Wohlfühlbehandlungen. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Electro-Agadir",
+  "city": "Olhão",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "electro.agadir@sapo.pt",
+  "phone": "289 704 527",
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "since": 2018,
+  "headlinePt": "Instalações elétricas em Olhão",
+  "headlineEn": "Electrical installations in Olhão",
+  "headlineDe": "Elektroinstallationen in Olhão",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Sombras e Perfis",
+  "city": "Olhão",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "sombraseperfis@gmail.com",
+  "phone": "965 634 111",
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 2008,
+  "headlinePt": "Pintura em Olhão",
+  "headlineEn": "Painting & decorating in Olhão",
+  "headlineDe": "Malerarbeiten in Olhão",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Contraste Urbano",
+  "city": "Olhão",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "contrastecarpintaria@gmail.com",
+  "phone": "914 999 632",
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "headlinePt": "Carpintaria em Olhão",
+  "headlineEn": "Carpentry in Olhão",
+  "headlineDe": "Tischlerei in Olhão",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ },
+ {
+  "name": "Jorge Silva & André Silva Carpintaria",
+  "city": "Faro",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "carpintariajs@gmail.com",
+  "phone": "289 994 287",
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "since": 2018,
+  "headlinePt": "Carpintaria em Faro",
+  "headlineEn": "Carpentry in Faro",
+  "headlineDe": "Tischlerei in Faro",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ }
+]
