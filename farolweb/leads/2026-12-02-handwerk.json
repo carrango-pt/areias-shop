@@ -1,0 +1,322 @@
+[
+ {
+  "name": "Remate Impecável",
+  "city": "Faro",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "remateimpecavel@gmail.com",
+  "phone": "917 772 886",
+  "since": 2018,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Faro",
+  "headlineEn": "Painting & decorating in Faro",
+  "headlineDe": "Malerarbeiten in Faro",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Aquacan",
+  "city": "Faro",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "aquacanunipessoal@gmail.com",
+  "phone": "962 915 333",
+  "since": 2015,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em Faro",
+  "headlineEn": "Plumber in Faro",
+  "headlineDe": "Sanitär in Faro",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Natálio & Romão",
+  "city": "Vila Nova de Cacela",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "natalio.romao@gmail.com",
+  "phone": "938 187 557",
+  "since": 2009,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "headlinePt": "Instalações elétricas em Vila Nova de Cacela",
+  "headlineEn": "Electrical installations in Vila Nova de Cacela",
+  "headlineDe": "Elektroinstallationen in Vila Nova de Cacela",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Destaque Sincero",
+  "city": "Vila Nova de Cacela",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "mgcanalizacoes@gmail.com",
+  "phone": "968 777 045",
+  "since": 2020,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em Vila Nova de Cacela",
+  "headlineEn": "Plumber in Vila Nova de Cacela",
+  "headlineDe": "Sanitär in Vila Nova de Cacela",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Carlos Ramos Canalizações",
+  "city": "São Brás de Alportel",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "crcanalizacoes@hotmail.com",
+  "phone": "911 114 081",
+  "since": 2019,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em São Brás de Alportel",
+  "headlineEn": "Plumber in São Brás de Alportel",
+  "headlineDe": "Sanitär in São Brás de Alportel",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Telmo Mendes",
+  "city": "São Brás de Alportel",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "telmomendes.canalizacao@gmail.com",
+  "phone": "963 168 807",
+  "since": 2019,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em São Brás de Alportel",
+  "headlineEn": "Plumber in São Brás de Alportel",
+  "headlineDe": "Sanitär in São Brás de Alportel",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Hidromonchiquense",
+  "city": "Monchique",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "hidromonchiquense@sapo.pt",
+  "phone": "962 573 962",
+  "since": 2001,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em Monchique",
+  "headlineEn": "Plumber in Monchique",
+  "headlineDe": "Sanitär in Monchique",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Cores Urbanas",
+  "city": "Monchique",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "coresurbanas@gmail.com",
+  "phone": "965 483 897",
+  "since": 2007,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Monchique",
+  "headlineEn": "Painting & decorating in Monchique",
+  "headlineDe": "Malerarbeiten in Monchique",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Leal & Lourenço",
+  "city": "Sagres",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "lealelourenco@sapo.pt",
+  "phone": "282 624 633",
+  "since": 1988,
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "headlinePt": "Carpintaria em Sagres",
+  "headlineEn": "Carpentry in Sagres",
+  "headlineDe": "Tischlerei in Sagres",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ },
+ {
+  "name": "Valley Homes & Gardens",
+  "city": "Aljezur",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "valleyhomesandgardens@gmail.com",
+  "phone": "961 780 356",
+  "since": 2006,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Aljezur",
+  "headlineEn": "Gardening in Aljezur",
+  "headlineDe": "Gartenpflege in Aljezur",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ }
+]
