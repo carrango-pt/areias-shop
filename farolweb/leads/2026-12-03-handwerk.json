@@ -1,0 +1,322 @@
+[
+ {
+  "name": "Rute Serrano Limpezas",
+  "city": "Vila Real de Santo António",
+  "category": "Limpezas",
+  "theme": "home",
+  "email": "marlimpgeral@gmail.com",
+  "phone": "966 178 818",
+  "since": 2019,
+  "items": [
+   {
+    "pt": "Limpeza de casas",
+    "en": "Home cleaning",
+    "de": "Wohnungsreinigung"
+   },
+   {
+    "pt": "Limpeza de empresas",
+    "en": "Office cleaning",
+    "de": "Büroreinigung"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Serviços de limpeza em Vila Real de Santo António",
+  "headlineEn": "Cleaning services in Vila Real de Santo António",
+  "headlineDe": "Reinigungsservice in Vila Real de Santo António",
+  "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+  "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+  "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+ },
+ {
+  "name": "Megalos Serviços",
+  "city": "Faro",
+  "category": "Limpezas",
+  "theme": "home",
+  "email": "megalos.servicos@gmail.com",
+  "phone": "914 730 654",
+  "since": 2015,
+  "items": [
+   {
+    "pt": "Limpeza de casas",
+    "en": "Home cleaning",
+    "de": "Wohnungsreinigung"
+   },
+   {
+    "pt": "Limpeza de empresas",
+    "en": "Office cleaning",
+    "de": "Büroreinigung"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Serviços de limpeza em Faro",
+  "headlineEn": "Cleaning services in Faro",
+  "headlineDe": "Reinigungsservice in Faro",
+  "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+  "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+  "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+ },
+ {
+  "name": "Jorge Miguel Silva Canalizações",
+  "city": "Faro",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "jorgesilvaunipessoallda@gmail.com",
+  "phone": "915 357 379",
+  "since": 2014,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em Faro",
+  "headlineEn": "Plumber in Faro",
+  "headlineDe": "Sanitär in Faro",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "DMC Pinturas",
+  "city": "Espinho",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "dmcpinturas@sapo.pt",
+  "phone": "918 870 853",
+  "since": 2018,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Espinho",
+  "headlineEn": "Painting & decorating in Espinho",
+  "headlineDe": "Malerarbeiten in Espinho",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "North Side Barber",
+  "city": "Vila do Conde",
+  "category": "Barbearia",
+  "theme": "beauty",
+  "email": "northside.barber22@gmail.com",
+  "phone": "935 880 923",
+  "since": 2022,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Barba",
+    "en": "Beard",
+    "de": "Bart"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "A sua barbearia em Vila do Conde",
+  "headlineEn": "Your barber shop in Vila do Conde",
+  "headlineDe": "Ihr Barbier in Vila do Conde",
+  "leadPt": "Cortes, barba e cuidados para homem. Marque já a sua vez.",
+  "leadEn": "Haircuts, beards and men's grooming. Book your slot.",
+  "leadDe": "Haarschnitt, Bart und Pflege für Männer. Jetzt Termin buchen."
+ },
+ {
+  "name": "Reflexos Aveludados",
+  "city": "Vila do Conde",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "reflexosaveludados@gmail.com",
+  "phone": "915 931 660",
+  "since": 2022,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Vila do Conde",
+  "headlineEn": "Painting & decorating in Vila do Conde",
+  "headlineDe": "Malerarbeiten in Vila do Conde",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "ID Pinturas",
+  "city": "Barcelos",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "geral.idpinturas@gmail.com",
+  "phone": "918 779 510",
+  "since": 2019,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Barcelos",
+  "headlineEn": "Painting & decorating in Barcelos",
+  "headlineDe": "Malerarbeiten in Barcelos",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Adriana Barbosa Cabeleireiro & Spa",
+  "city": "Barcelos",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "adrianabarbosacabeleireiro@gmail.com",
+  "phone": "932 045 996",
+  "since": 2020,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Barcelos",
+  "headlineEn": "Your hair salon in Barcelos",
+  "headlineDe": "Ihr Friseur in Barcelos",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Jardins Cara Linda",
+  "city": "Ovar",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "jardinscaralinda@hotmail.com",
+  "phone": "917 295 789",
+  "since": 2023,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Ovar",
+  "headlineEn": "Gardening in Ovar",
+  "headlineDe": "Gartenpflege in Ovar",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Carpintaria Maciel",
+  "city": "Póvoa de Varzim",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "carpinmaciel@gmail.com",
+  "phone": "252 602 095",
+  "since": 2011,
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "headlinePt": "Carpintaria em Póvoa de Varzim",
+  "headlineEn": "Carpentry in Póvoa de Varzim",
+  "headlineDe": "Tischlerei in Póvoa de Varzim",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ }
+]
