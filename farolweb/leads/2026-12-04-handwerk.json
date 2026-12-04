@@ -1,0 +1,322 @@
+[
+ {
+  "name": "Miguel da Costa Pereira & Ca. Carpintaria",
+  "city": "Esmoriz",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "carpintariadatorre@gmail.com",
+  "phone": "256 752 206",
+  "since": 1989,
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "headlinePt": "Carpintaria em Esmoriz",
+  "headlineEn": "Carpentry in Esmoriz",
+  "headlineDe": "Tischlerei in Esmoriz",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ },
+ {
+  "name": "Jusaovar",
+  "city": "Ovar",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "jusaovar@sapo.pt",
+  "phone": "963 322 699",
+  "since": 2000,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "headlinePt": "Instalações elétricas em Ovar",
+  "headlineEn": "Electrical installations in Ovar",
+  "headlineDe": "Elektroinstallationen in Ovar",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Gardenpride",
+  "city": "Póvoa de Varzim",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "rs.gardenpride@gmail.com",
+  "phone": "968 620 051",
+  "since": 2020,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Póvoa de Varzim",
+  "headlineEn": "Gardening in Póvoa de Varzim",
+  "headlineDe": "Gartenpflege in Póvoa de Varzim",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Realcor",
+  "city": "Póvoa de Varzim",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "realcor72@gmail.com",
+  "phone": "915 813 115",
+  "since": 2010,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Póvoa de Varzim",
+  "headlineEn": "Painting & decorating in Póvoa de Varzim",
+  "headlineDe": "Malerarbeiten in Póvoa de Varzim",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Critérios e Rotinas Limpezas",
+  "city": "Barcelos",
+  "category": "Limpezas",
+  "theme": "home",
+  "email": "mblimpezasprofissionais@gmail.com",
+  "phone": "961 645 165",
+  "since": 2015,
+  "items": [
+   {
+    "pt": "Limpeza de casas",
+    "en": "Home cleaning",
+    "de": "Wohnungsreinigung"
+   },
+   {
+    "pt": "Limpeza de empresas",
+    "en": "Office cleaning",
+    "de": "Büroreinigung"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Serviços de limpeza em Barcelos",
+  "headlineEn": "Cleaning services in Barcelos",
+  "headlineDe": "Reinigungsservice in Barcelos",
+  "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+  "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+  "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+ },
+ {
+  "name": "Formas e Reflexos",
+  "city": "Vila do Conde",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "formasereflexos@gmail.com",
+  "phone": "252 638 294",
+  "since": 2019,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Vila do Conde",
+  "headlineEn": "Your hair salon in Vila do Conde",
+  "headlineDe": "Ihr Friseur in Vila do Conde",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Tesouras Douradas",
+  "city": "Viana do Castelo",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "tesourasdouradas@gmail.com",
+  "phone": "258 825 208",
+  "since": 2002,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Viana do Castelo",
+  "headlineEn": "Your hair salon in Viana do Castelo",
+  "headlineDe": "Ihr Friseur in Viana do Castelo",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Ela & Eles Cabeleireiros",
+  "city": "Felgueiras",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "elaeeles.cabeleireiros@gmail.com",
+  "phone": "255 924 288",
+  "since": 1989,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Felgueiras",
+  "headlineEn": "Your hair salon in Felgueiras",
+  "headlineDe": "Ihr Friseur in Felgueiras",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Paciplantas",
+  "city": "Penafiel",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "paciplantas@sapo.pt",
+  "phone": "255 724 460",
+  "since": 2001,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Penafiel",
+  "headlineEn": "Gardening in Penafiel",
+  "headlineDe": "Gartenpflege in Penafiel",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Charme Vaporoso Cabeleireiros",
+  "city": "Marco de Canaveses",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "charmevaporoso@gmail.com",
+  "phone": "914 212 019",
+  "since": 2022,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Marco de Canaveses",
+  "headlineEn": "Your hair salon in Marco de Canaveses",
+  "headlineDe": "Ihr Friseur in Marco de Canaveses",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ }
+]
