@@ -1,0 +1,320 @@
+[
+ {
+  "name": "Pétalas Irreverentes",
+  "city": "Vila do Conde",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "petalasirreverentes.lda@gmail.com",
+  "since": 2023,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Vila do Conde",
+  "headlineEn": "Gardening in Vila do Conde",
+  "headlineDe": "Gartenpflege in Vila do Conde",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Celeste Azevedo Cabeleireiros",
+  "city": "Esposende",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "celesteazevedo.cabeleireiros@gmail.com",
+  "since": 1993,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "phone": "253 963 294",
+  "headlinePt": "O seu cabeleireiro em Esposende",
+  "headlineEn": "Your hair salon in Esposende",
+  "headlineDe": "Ihr Friseur in Esposende",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Vitamina Luminosa",
+  "city": "Viana do Castelo",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "vitaminaluminosa@gmail.com",
+  "since": 2010,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "phone": "963 391 572",
+  "headlinePt": "Instalações elétricas em Viana do Castelo",
+  "headlineEn": "Electrical installations in Viana do Castelo",
+  "headlineDe": "Elektroinstallationen in Viana do Castelo",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Felguijardins",
+  "city": "Felgueiras",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "felguijardins@gmail.com",
+  "since": 2022,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Felgueiras",
+  "headlineEn": "Gardening in Felgueiras",
+  "headlineDe": "Gartenpflege in Felgueiras",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Carpintaria Limiana",
+  "city": "Ponte de Lima",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "carpintarialimiana@hotmail.com",
+  "since": 2008,
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "phone": "962 675 666",
+  "headlinePt": "Carpintaria em Ponte de Lima",
+  "headlineEn": "Carpentry in Ponte de Lima",
+  "headlineDe": "Tischlerei in Ponte de Lima",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ },
+ {
+  "name": "Carpiteixeira",
+  "city": "Amarante",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "carpiteixeira@gmail.com",
+  "since": 2014,
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "phone": "255 735 192",
+  "headlinePt": "Carpintaria em Amarante",
+  "headlineEn": "Carpentry in Amarante",
+  "headlineDe": "Tischlerei in Amarante",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ },
+ {
+  "name": "Sopro d'Ideias",
+  "city": "Paredes",
+  "category": "Carpintaria",
+  "theme": "home",
+  "email": "soprodideias@gmail.com",
+  "since": 2018,
+  "items": [
+   {
+    "pt": "Portas e roupeiros",
+    "en": "Doors & wardrobes",
+    "de": "Türen & Schränke"
+   },
+   {
+    "pt": "Cozinhas",
+    "en": "Kitchens",
+    "de": "Küchen"
+   },
+   {
+    "pt": "Acabamentos",
+    "en": "Finishing",
+    "de": "Innenausbau"
+   }
+  ],
+  "phone": "255 777 151",
+  "headlinePt": "Carpintaria em Paredes",
+  "headlineEn": "Carpentry in Paredes",
+  "headlineDe": "Tischlerei in Paredes",
+  "leadPt": "Trabalhos em madeira por medida: portas, roupeiros, cozinhas e acabamentos.",
+  "leadEn": "Made-to-measure woodwork: doors, wardrobes, kitchens and finishing.",
+  "leadDe": "Holzarbeiten nach Maß: Türen, Schränke, Küchen und Ausbau."
+ },
+ {
+  "name": "Trovela Luz",
+  "city": "Ponte de Lima",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "trovelaluz@gmail.com",
+  "since": 2013,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "phone": "258 742 511",
+  "headlinePt": "Instalações elétricas em Ponte de Lima",
+  "headlineEn": "Electrical installations in Ponte de Lima",
+  "headlineDe": "Elektroinstallationen in Ponte de Lima",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Canalizende",
+  "city": "Esposende",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "canalizende@gmail.com",
+  "since": 2010,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "phone": "914 973 546",
+  "headlinePt": "Canalizador em Esposende",
+  "headlineEn": "Plumber in Esposende",
+  "headlineDe": "Sanitär in Esposende",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Isotinta",
+  "city": "Viana do Castelo",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "geral.isotinta@gmail.com",
+  "since": 2023,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "phone": "918 235 232",
+  "headlinePt": "Pintura em Viana do Castelo",
+  "headlineEn": "Painting & decorating in Viana do Castelo",
+  "headlineDe": "Malerarbeiten in Viana do Castelo",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ }
+]
