@@ -1,0 +1,322 @@
+[
+ {
+  "name": "Salão Keyfey",
+  "city": "Montemor-o-Velho",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "keyfey@hotmail.com",
+  "phone": "239 680 596",
+  "since": 2006,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Montemor-o-Velho",
+  "headlineEn": "Your hair salon in Montemor-o-Velho",
+  "headlineDe": "Ihr Friseur in Montemor-o-Velho",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Rasgos de Verde",
+  "city": "Montemor-o-Velho",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "rasgosdeverde@gmail.com",
+  "phone": "934 292 619",
+  "since": 2009,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Montemor-o-Velho",
+  "headlineEn": "Gardening in Montemor-o-Velho",
+  "headlineDe": "Gartenpflege in Montemor-o-Velho",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Rita Cunha Beauty Studio",
+  "city": "Lousã",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "salaoritacunha@gmail.com",
+  "phone": "917 352 367",
+  "since": 2020,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Lousã",
+  "headlineEn": "Your hair salon in Lousã",
+  "headlineDe": "Ihr Friseur in Lousã",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Janela Dinâmica",
+  "city": "Lousã",
+  "category": "Limpezas",
+  "theme": "home",
+  "email": "janeladinamica@gmail.com",
+  "phone": "239 193 275",
+  "since": 2016,
+  "items": [
+   {
+    "pt": "Limpeza de casas",
+    "en": "Home cleaning",
+    "de": "Wohnungsreinigung"
+   },
+   {
+    "pt": "Limpeza de empresas",
+    "en": "Office cleaning",
+    "de": "Büroreinigung"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Serviços de limpeza em Lousã",
+  "headlineEn": "Cleaning services in Lousã",
+  "headlineDe": "Reinigungsservice in Lousã",
+  "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+  "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+  "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+ },
+ {
+  "name": "Antunes Silva Jardins",
+  "city": "Condeixa-a-Nova",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "antunesilvajardins@hotmail.com",
+  "phone": "914 244 610",
+  "since": 2017,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Condeixa-a-Nova",
+  "headlineEn": "Gardening in Condeixa-a-Nova",
+  "headlineDe": "Gartenpflege in Condeixa-a-Nova",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Pombal Limpa",
+  "city": "Pombal",
+  "category": "Limpezas",
+  "theme": "home",
+  "email": "pombal.limpa@sapo.pt",
+  "phone": "914 722 237",
+  "since": 1998,
+  "items": [
+   {
+    "pt": "Limpeza de casas",
+    "en": "Home cleaning",
+    "de": "Wohnungsreinigung"
+   },
+   {
+    "pt": "Limpeza de empresas",
+    "en": "Office cleaning",
+    "de": "Büroreinigung"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Serviços de limpeza em Pombal",
+  "headlineEn": "Cleaning services in Pombal",
+  "headlineDe": "Reinigungsservice in Pombal",
+  "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+  "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+  "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+ },
+ {
+  "name": "Pombalpinta",
+  "city": "Pombal",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "pombalpintapinturas@sapo.pt",
+  "phone": "236 214 014",
+  "since": 1990,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Pombal",
+  "headlineEn": "Painting & decorating in Pombal",
+  "headlineDe": "Malerarbeiten in Pombal",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Clarisse Cabeleireiros",
+  "city": "Batalha",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "clarisse.cabeleireiros@gmail.com",
+  "phone": "244 703 025",
+  "since": 2008,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "headlinePt": "O seu cabeleireiro em Batalha",
+  "headlineEn": "Your hair salon in Batalha",
+  "headlineDe": "Ihr Friseur in Batalha",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Habicanal",
+  "city": "Batalha",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "habicanal@hotmail.com",
+  "phone": "919 737 761",
+  "since": 2000,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Canalizador em Batalha",
+  "headlineEn": "Plumber in Batalha",
+  "headlineDe": "Sanitär in Batalha",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Jospinta",
+  "city": "Ourém",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "jospinta@hotmail.com",
+  "phone": "249 591 150",
+  "since": 2005,
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Pintura em Ourém",
+  "headlineEn": "Painting & decorating in Ourém",
+  "headlineDe": "Malerarbeiten in Ourém",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ }
+]
