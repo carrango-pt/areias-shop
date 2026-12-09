@@ -1,0 +1,321 @@
+[
+ {
+  "name": "Jardins Bessa",
+  "city": "Amarante",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "jardinsbessa@sapo.pt",
+  "since": 2022,
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "headlinePt": "Jardinagem em Amarante",
+  "headlineEn": "Gardening in Amarante",
+  "headlineDe": "Gartenpflege in Amarante",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Canalizáguas",
+  "city": "Viana do Castelo",
+  "category": "Canalizador",
+  "theme": "home",
+  "email": "canalizaguas@hotmail.com",
+  "since": 2005,
+  "items": [
+   {
+    "pt": "Instalação de canalizações",
+    "en": "Plumbing installation",
+    "de": "Leitungsinstallation"
+   },
+   {
+    "pt": "Reparações e fugas",
+    "en": "Repairs & leaks",
+    "de": "Reparaturen & Lecks"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "phone": "964 217 135",
+  "headlinePt": "Canalizador em Viana do Castelo",
+  "headlineEn": "Plumber in Viana do Castelo",
+  "headlineDe": "Sanitär in Viana do Castelo",
+  "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+  "leadEn": "Plumbing installation and repairs. Call for a quote.",
+  "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+ },
+ {
+  "name": "Noguelectro",
+  "city": "Fafe",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "noguelectro@sapo.pt",
+  "since": 2001,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "phone": "253 506 956",
+  "headlinePt": "Instalações elétricas em Fafe",
+  "headlineEn": "Electrical installations in Fafe",
+  "headlineDe": "Elektroinstallationen in Fafe",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Cremilde & Sofia Cabeleireiros",
+  "city": "Ourém",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "cremildeesofia.cabeleireiros@gmail.com",
+  "since": 2021,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "phone": "249 544 083",
+  "headlinePt": "O seu cabeleireiro em Ourém",
+  "headlineEn": "Your hair salon in Ourém",
+  "headlineDe": "Ihr Friseur in Ourém",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Frágiltempo",
+  "city": "Benavente",
+  "category": "Estética",
+  "theme": "beauty",
+  "email": "fragiltempo@gmail.com",
+  "since": 2006,
+  "items": [
+   {
+    "pt": "Tratamentos de rosto",
+    "en": "Facial treatments",
+    "de": "Gesichtsbehandlungen"
+   },
+   {
+    "pt": "Massagens",
+    "en": "Massages",
+    "de": "Massagen"
+   },
+   {
+    "pt": "Depilação",
+    "en": "Hair removal",
+    "de": "Haarentfernung"
+   }
+  ],
+  "phone": "263 580 323",
+  "headlinePt": "Estética e bem-estar em Benavente",
+  "headlineEn": "Beauty & wellbeing in Benavente",
+  "headlineDe": "Kosmetik & Wohlbefinden in Benavente",
+  "leadPt": "Tratamentos de beleza e bem-estar. Ligue para marcar.",
+  "leadEn": "Beauty and wellbeing treatments. Call to book.",
+  "leadDe": "Kosmetik- und Wohlfühlbehandlungen. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "2004 Cabeleireiros",
+  "city": "Samora Correia",
+  "category": "Cabeleireiro",
+  "theme": "beauty",
+  "email": "2004cabeleireiro@gmail.com",
+  "since": 2000,
+  "items": [
+   {
+    "pt": "Cortes",
+    "en": "Haircuts",
+    "de": "Haarschnitt"
+   },
+   {
+    "pt": "Coloração",
+    "en": "Colour",
+    "de": "Färben"
+   },
+   {
+    "pt": "Tratamentos",
+    "en": "Treatments",
+    "de": "Pflege"
+   }
+  ],
+  "phone": "263 651 324",
+  "headlinePt": "O seu cabeleireiro em Samora Correia",
+  "headlineEn": "Your hair salon in Samora Correia",
+  "headlineDe": "Ihr Friseur in Samora Correia",
+  "leadPt": "Cortes, cor e tratamentos. Ligue para marcar.",
+  "leadEn": "Cuts, colour and treatments. Call to book.",
+  "leadDe": "Schnitt, Farbe und Pflege. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Cisterlimpa",
+  "city": "Alcobaça",
+  "category": "Limpezas",
+  "theme": "home",
+  "email": "cisterlimpa@sapo.pt",
+  "since": 2000,
+  "items": [
+   {
+    "pt": "Limpeza de casas",
+    "en": "Home cleaning",
+    "de": "Wohnungsreinigung"
+   },
+   {
+    "pt": "Limpeza de empresas",
+    "en": "Office cleaning",
+    "de": "Büroreinigung"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "phone": "262 598 383",
+  "headlinePt": "Serviços de limpeza em Alcobaça",
+  "headlineEn": "Cleaning services in Alcobaça",
+  "headlineDe": "Reinigungsservice in Alcobaça",
+  "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+  "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+  "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+ },
+ {
+  "name": "Estores Alcoa",
+  "city": "Alcobaça",
+  "category": "Serralharia e caixilharia",
+  "theme": "home",
+  "email": "estoresalcoa@gmail.com",
+  "since": 2013,
+  "items": [
+   {
+    "pt": "Portões e grades",
+    "en": "Gates & railings",
+    "de": "Tore & Gitter"
+   },
+   {
+    "pt": "Caixilharia",
+    "en": "Window frames",
+    "de": "Fensterrahmen"
+   },
+   {
+    "pt": "Trabalhos à medida",
+    "en": "Custom work",
+    "de": "Maßanfertigung"
+   }
+  ],
+  "phone": "262 597 318",
+  "headlinePt": "Serralharia em Alcobaça",
+  "headlineEn": "Metalwork in Alcobaça",
+  "headlineDe": "Schlosserei in Alcobaça",
+  "leadPt": "Portões, grades, caixilharia e trabalhos à medida. Peça o seu orçamento.",
+  "leadEn": "Gates, railings, window frames and custom work. Ask for a quote.",
+  "leadDe": "Tore, Geländer, Fensterrahmen und Maßarbeit. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Montecentro",
+  "city": "Cantanhede",
+  "category": "Serralharia e caixilharia",
+  "theme": "home",
+  "email": "montecentro2009@hotmail.com",
+  "since": 2005,
+  "items": [
+   {
+    "pt": "Portões e grades",
+    "en": "Gates & railings",
+    "de": "Tore & Gitter"
+   },
+   {
+    "pt": "Caixilharia",
+    "en": "Window frames",
+    "de": "Fensterrahmen"
+   },
+   {
+    "pt": "Trabalhos à medida",
+    "en": "Custom work",
+    "de": "Maßanfertigung"
+   }
+  ],
+  "phone": "231 411 280",
+  "headlinePt": "Serralharia em Cantanhede",
+  "headlineEn": "Metalwork in Cantanhede",
+  "headlineDe": "Schlosserei in Cantanhede",
+  "leadPt": "Portões, grades, caixilharia e trabalhos à medida. Peça o seu orçamento.",
+  "leadEn": "Gates, railings, window frames and custom work. Ask for a quote.",
+  "leadDe": "Tore, Geländer, Fensterrahmen und Maßarbeit. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Sensoluz",
+  "city": "Torres Novas",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "sensoluz@hotmail.com",
+  "since": 2006,
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "phone": "914 757 662",
+  "headlinePt": "Instalações elétricas em Torres Novas",
+  "headlineEn": "Electrical installations in Torres Novas",
+  "headlineDe": "Elektroinstallationen in Torres Novas",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ }
+]
