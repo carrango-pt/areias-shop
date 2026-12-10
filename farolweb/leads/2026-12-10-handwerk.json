@@ -1,0 +1,321 @@
+[
+ {
+  "name": "Electroparreira",
+  "city": "Portimão",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "electroparreira@gmail.com",
+  "phone": "925 357 249",
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "since": 2019,
+  "headlinePt": "Instalações elétricas em Portimão",
+  "headlineEn": "Electrical installations in Portimão",
+  "headlineDe": "Elektroinstallationen in Portimão",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Madame Concept",
+  "city": "Faro",
+  "category": "Estética",
+  "theme": "beauty",
+  "email": "madameconcept.geral@gmail.com",
+  "phone": "930 449 297",
+  "items": [
+   {
+    "pt": "Tratamentos de rosto",
+    "en": "Facial treatments",
+    "de": "Gesichtsbehandlungen"
+   },
+   {
+    "pt": "Massagens",
+    "en": "Massages",
+    "de": "Massagen"
+   },
+   {
+    "pt": "Depilação",
+    "en": "Hair removal",
+    "de": "Haarentfernung"
+   }
+  ],
+  "since": 2023,
+  "headlinePt": "Estética e bem-estar em Faro",
+  "headlineEn": "Beauty & wellbeing in Faro",
+  "headlineDe": "Kosmetik & Wohlbefinden in Faro",
+  "leadPt": "Tratamentos de beleza e bem-estar. Ligue para marcar.",
+  "leadEn": "Beauty and wellbeing treatments. Call to book.",
+  "leadDe": "Kosmetik- und Wohlfühlbehandlungen. Rufen Sie an für einen Termin."
+ },
+ {
+  "name": "Globolumínio",
+  "city": "Faro",
+  "category": "Serralharia e caixilharia",
+  "theme": "home",
+  "email": "globoluminio@gmail.com",
+  "phone": "289 815 113",
+  "items": [
+   {
+    "pt": "Portões e grades",
+    "en": "Gates & railings",
+    "de": "Tore & Gitter"
+   },
+   {
+    "pt": "Caixilharia",
+    "en": "Window frames",
+    "de": "Fensterrahmen"
+   },
+   {
+    "pt": "Trabalhos à medida",
+    "en": "Custom work",
+    "de": "Maßanfertigung"
+   }
+  ],
+  "since": 2007,
+  "headlinePt": "Serralharia em Faro",
+  "headlineEn": "Metalwork in Faro",
+  "headlineDe": "Schlosserei in Faro",
+  "leadPt": "Portões, grades, caixilharia e trabalhos à medida. Peça o seu orçamento.",
+  "leadEn": "Gates, railings, window frames and custom work. Ask for a quote.",
+  "leadDe": "Tore, Geländer, Fensterrahmen und Maßarbeit. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Floraverde",
+  "city": "Lagos",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "floraverde.pc@gmail.com",
+  "phone": "282 697 103",
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 1998,
+  "headlinePt": "Jardinagem em Lagos",
+  "headlineEn": "Gardening in Lagos",
+  "headlineDe": "Gartenpflege in Lagos",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Enerlagos",
+  "city": "Lagos",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "enerlagos@sapo.pt",
+  "phone": "282 767 702",
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "since": 1999,
+  "headlinePt": "Instalações elétricas em Lagos",
+  "headlineEn": "Electrical installations in Lagos",
+  "headlineDe": "Elektroinstallationen in Lagos",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Ilumat",
+  "city": "Olhão",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "ilumat@sapo.pt",
+  "phone": "289 702 930",
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "since": 2002,
+  "headlinePt": "Instalações elétricas em Olhão",
+  "headlineEn": "Electrical installations in Olhão",
+  "headlineDe": "Elektroinstallationen in Olhão",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ },
+ {
+  "name": "Alumínios PNC",
+  "city": "Olhão",
+  "category": "Serralharia e caixilharia",
+  "theme": "home",
+  "email": "aluminiospnc@gmail.com",
+  "phone": "963 290 587",
+  "items": [
+   {
+    "pt": "Portões e grades",
+    "en": "Gates & railings",
+    "de": "Tore & Gitter"
+   },
+   {
+    "pt": "Caixilharia",
+    "en": "Window frames",
+    "de": "Fensterrahmen"
+   },
+   {
+    "pt": "Trabalhos à medida",
+    "en": "Custom work",
+    "de": "Maßanfertigung"
+   }
+  ],
+  "headlinePt": "Serralharia em Olhão",
+  "headlineEn": "Metalwork in Olhão",
+  "headlineDe": "Schlosserei in Olhão",
+  "leadPt": "Portões, grades, caixilharia e trabalhos à medida. Peça o seu orçamento.",
+  "leadEn": "Gates, railings, window frames and custom work. Ask for a quote.",
+  "leadDe": "Tore, Geländer, Fensterrahmen und Maßarbeit. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Pétalas Modernas",
+  "city": "Portimão",
+  "category": "Jardinagem",
+  "theme": "home",
+  "email": "petalas.modernas@gmail.com",
+  "phone": "913 396 162",
+  "items": [
+   {
+    "pt": "Manutenção de jardins",
+    "en": "Garden maintenance",
+    "de": "Gartenpflege"
+   },
+   {
+    "pt": "Corte de relva",
+    "en": "Lawn mowing",
+    "de": "Rasenmähen"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 2015,
+  "headlinePt": "Jardinagem em Portimão",
+  "headlineEn": "Gardening in Portimão",
+  "headlineDe": "Gartenpflege in Portimão",
+  "leadPt": "Manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Garden maintenance for homes and businesses. Ask for a quote.",
+  "leadDe": "Gartenpflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Tugapinta",
+  "city": "Portimão",
+  "category": "Pintura",
+  "theme": "home",
+  "email": "tugapinta@hotmail.com",
+  "phone": "282 416 888",
+  "items": [
+   {
+    "pt": "Pintura de interiores",
+    "en": "Interior painting",
+    "de": "Innenanstrich"
+   },
+   {
+    "pt": "Pintura de exteriores",
+    "en": "Exterior painting",
+    "de": "Außenanstrich"
+   },
+   {
+    "pt": "Orçamentos",
+    "en": "Quotes",
+    "de": "Angebote"
+   }
+  ],
+  "since": 2002,
+  "headlinePt": "Pintura em Portimão",
+  "headlineEn": "Painting & decorating in Portimão",
+  "headlineDe": "Malerarbeiten in Portimão",
+  "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+  "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+  "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+ },
+ {
+  "name": "Luzalta",
+  "city": "Vila Real de Santo António",
+  "category": "Instalações elétricas",
+  "theme": "home",
+  "email": "luzalta@sapo.pt",
+  "phone": "281 957 977",
+  "items": [
+   {
+    "pt": "Instalações novas",
+    "en": "New installations",
+    "de": "Neuinstallationen"
+   },
+   {
+    "pt": "Manutenção",
+    "en": "Maintenance",
+    "de": "Wartung"
+   },
+   {
+    "pt": "Reparações",
+    "en": "Repairs",
+    "de": "Reparaturen"
+   }
+  ],
+  "since": 1991,
+  "headlinePt": "Instalações elétricas em Vila Real de Santo António",
+  "headlineEn": "Electrical installations in Vila Real de Santo António",
+  "headlineDe": "Elektroinstallationen in Vila Real de Santo António",
+  "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+  "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+  "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+ }
+]
