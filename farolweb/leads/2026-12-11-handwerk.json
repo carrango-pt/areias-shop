@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Marviclima",
+    "city": "São Brás de Alportel",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "marviclima@gmail.com",
+    "phone": "916 989 343",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2010,
+    "headlinePt": "Climatização em São Brás de Alportel",
+    "headlineEn": "Heating & cooling in São Brás de Alportel",
+    "headlineDe": "Klimatechnik in São Brás de Alportel",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Greenclima",
+    "city": "Monchique",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "greenclima.lda@gmail.com",
+    "phone": "969 680 838",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2014,
+    "headlinePt": "Climatização em Monchique",
+    "headlineEn": "Heating & cooling in Monchique",
+    "headlineDe": "Klimatechnik in Monchique",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Farvolt",
+    "city": "Faro",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "farvolt16@gmail.com",
+    "phone": "289 873 060",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2016,
+    "headlinePt": "Instalações elétricas em Faro",
+    "headlineEn": "Electrical installations in Faro",
+    "headlineDe": "Elektroinstallationen in Faro",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Pacheco & Moreira",
+    "city": "Lagos",
+    "category": "Pintura e manutenção",
+    "theme": "home",
+    "email": "pachecoemoreira@sapo.pt",
+    "phone": "282 798 884",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Manutenção de edifícios",
+        "en": "Building maintenance",
+        "de": "Gebäudeinstandhaltung"
+      }
+    ],
+    "since": 1995,
+    "headlinePt": "Pintura em Lagos",
+    "headlineEn": "Painting & decorating in Lagos",
+    "headlineDe": "Malerarbeiten in Lagos",
+    "leadPt": "Pintura e manutenção de edifícios para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Painting and building maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Malerarbeiten und Gebäudeinstandhaltung für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Carpibarão",
+    "city": "Lagos",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "carpibarao@gmail.com",
+    "phone": "282 768 566",
+    "items": [
+      {
+        "pt": "Portas e janelas",
+        "en": "Doors & windows",
+        "de": "Türen & Fenster"
+      },
+      {
+        "pt": "Roupeiros e armários",
+        "en": "Wardrobes & cabinets",
+        "de": "Einbauschränke"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Carpintaria em Lagos",
+    "headlineEn": "Carpentry in Lagos",
+    "headlineDe": "Tischlerei in Lagos",
+    "leadPt": "Montagem de carpintaria e caixilharia: portas, janelas e roupeiros. Peça o seu orçamento.",
+    "leadEn": "Fitting of carpentry and frames: doors, windows and wardrobes. Ask for a quote.",
+    "leadDe": "Montage von Tischler- und Rahmenarbeiten: Türen, Fenster und Einbauschränke. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Elitcode",
+    "city": "Lagos",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "elitcode@gmail.com",
+    "phone": "914 254 758",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Instalações elétricas em Lagos",
+    "headlineEn": "Electrical installations in Lagos",
+    "headlineDe": "Elektroinstallationen in Lagos",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Caldasluz",
+    "city": "Caldas da Rainha",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "caldasluz@hotmail.com",
+    "phone": "919 701 847",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Instalações elétricas em Caldas da Rainha",
+    "headlineEn": "Electrical installations in Caldas da Rainha",
+    "headlineDe": "Elektroinstallationen in Caldas da Rainha",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Caldasgás",
+    "city": "Caldas da Rainha",
+    "category": "Instalações de gás",
+    "theme": "home",
+    "email": "caldasgas@gmail.com",
+    "phone": "968 013 912",
+    "items": [
+      {
+        "pt": "Montagem de redes de gás",
+        "en": "Gas network installation",
+        "de": "Montage von Gasleitungen"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1999,
+    "headlinePt": "Instalações de gás em Caldas da Rainha",
+    "headlineEn": "Gas installations in Caldas da Rainha",
+    "headlineDe": "Gasinstallationen in Caldas da Rainha",
+    "leadPt": "Montagem e reparação de redes de gás. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation and repair of gas networks. Call for a quote.",
+    "leadDe": "Montage und Reparatur von Gasleitungen. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Pinturas Traquina",
+    "city": "Serra d'El-Rei",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "pinturastraquina@sapo.pt",
+    "phone": "262 909 030",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1998,
+    "headlinePt": "Pintura em Serra d'El-Rei",
+    "headlineEn": "Painting & decorating in Serra d'El-Rei",
+    "headlineDe": "Malerarbeiten in Serra d'El-Rei",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Friodelrei",
+    "city": "Serra d'El-Rei",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "friodelrei@hotmail.com",
+    "phone": "262 088 502",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2015,
+    "headlinePt": "Climatização em Serra d'El-Rei",
+    "headlineEn": "Heating & cooling in Serra d'El-Rei",
+    "headlineDe": "Klimatechnik in Serra d'El-Rei",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  }
+]
