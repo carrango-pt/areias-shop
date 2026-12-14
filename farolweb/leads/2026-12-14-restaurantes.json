@@ -1,0 +1,199 @@
+[
+ {
+  "name": "Marisqueira Torralva",
+  "city": "Évora",
+  "address": "Avenida Condes Vilalva (Estrada de Arraiolos) 1",
+  "category": "Marisqueira",
+  "theme": "restaurant",
+  "email": "torralvaevora@gmail.com",
+  "phone": "266 702 512",
+  "headlinePt": "Bem-vindo à nossa mesa em Évora",
+  "headlineEn": "Welcome to our table in Évora",
+  "headlineDe": "Willkommen an unserem Tisch in Évora",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Porta d'Aviz",
+  "city": "Évora",
+  "address": "Rua de Avis 149",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "portasdeaviz@gmail.com",
+  "phone": "266 703 354",
+  "headlinePt": "Bem-vindo à nossa mesa em Évora",
+  "headlineEn": "Welcome to our table in Évora",
+  "headlineDe": "Willkommen an unserem Tisch in Évora",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Franguito da Guia",
+  "city": "Évora",
+  "address": "Avenida S. Sebastião 25",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "franguitodaguia@gmail.com",
+  "phone": "969 129 281",
+  "headlinePt": "Bem-vindo à nossa mesa em Évora",
+  "headlineEn": "Welcome to our table in Évora",
+  "headlineDe": "Willkommen an unserem Tisch in Évora",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante O Dinis",
+  "city": "Lajeosa",
+  "address": "Quinta da Fontanheira, Lote 6",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "odinisohp@gmail.com",
+  "phone": "238 603 002",
+  "headlinePt": "Bem-vindo à nossa mesa em Lajeosa",
+  "headlineEn": "Welcome to our table in Lajeosa",
+  "headlineDe": "Willkommen an unserem Tisch in Lajeosa",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Panela de Ferro",
+  "city": "Oliveira do Hospital",
+  "address": "Rua Conselheiro Lobo 15",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "paneladeferrocks@gmail.com",
+  "phone": "913 130 230",
+  "headlinePt": "Bem-vindo à nossa mesa em Oliveira do Hospital",
+  "headlineEn": "Welcome to our table in Oliveira do Hospital",
+  "headlineDe": "Willkommen an unserem Tisch in Oliveira do Hospital",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante As Beiras",
+  "city": "Vidual",
+  "address": "Casal da Lapa",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "restauranteasbeiras2020@gmail.com",
+  "phone": "235 513 163",
+  "headlinePt": "Bem-vindo à nossa mesa em Vidual",
+  "headlineEn": "Welcome to our table in Vidual",
+  "headlineDe": "Willkommen an unserem Tisch in Vidual",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Maranho",
+    "en": "Maranho (regional stuffed goat dish)",
+    "de": "Maranho (regionale Spezialität)"
+   },
+   {
+    "pt": "Cabrito",
+    "en": "Kid goat",
+    "de": "Zicklein"
+   },
+   {
+    "pt": "Leitão",
+    "en": "Suckling pig",
+    "de": "Spanferkel"
+   },
+   {
+    "pt": "Polvo",
+    "en": "Octopus",
+    "de": "Oktopus"
+   },
+   {
+    "pt": "Bacalhau à Lagareiro",
+    "en": "Bacalhau à Lagareiro (roast salt cod with olive oil)",
+    "de": "Bacalhau à Lagareiro (Stockfisch mit Olivenöl)"
+   }
+  ]
+ },
+ {
+  "name": "Serpão",
+  "city": "Pampilhosa da Serra",
+  "address": "Avenida dos Bombeiros Voluntários",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "serpaorestaurante@gmail.com",
+  "phone": "235 598 020",
+  "headlinePt": "Bem-vindo à nossa mesa em Pampilhosa da Serra",
+  "headlineEn": "Welcome to our table in Pampilhosa da Serra",
+  "headlineDe": "Willkommen an unserem Tisch in Pampilhosa da Serra",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Sabores da Aldeia",
+  "city": "Candal",
+  "address": "Aldeia do Candal, Lousã",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "saboresdaaldeiacandal@gmail.com",
+  "phone": "239 991 393",
+  "headlinePt": "Bem-vindo à nossa mesa em Candal",
+  "headlineEn": "Welcome to our table in Candal",
+  "headlineDe": "Willkommen an unserem Tisch in Candal",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Arroz de Pato à Sabores da Aldeia",
+    "en": "Duck rice, house style",
+    "de": "Entenreis nach Art des Hauses"
+   },
+   {
+    "pt": "Chanfana no Forno a Lenha",
+    "en": "Chanfana (goat stew) from the wood-fired oven",
+    "de": "Chanfana (Ziegenschmorgericht) aus dem Holzofen"
+   }
+  ]
+ },
+ {
+  "name": "O Bem Cozinhado",
+  "city": "Terras de Bouro",
+  "address": "Lugar do Outeiro 25, Souto",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "bem.cozinhado@sapo.pt",
+  "phone": "253 351 392",
+  "headlinePt": "Bem-vindo à nossa mesa em Terras de Bouro",
+  "headlineEn": "Welcome to our table in Terras de Bouro",
+  "headlineDe": "Willkommen an unserem Tisch in Terras de Bouro",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Casa do Ferrador",
+  "city": "Alturas do Barroso",
+  "address": "Rua Direita 14",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "casadoferrador@gmail.com",
+  "phone": "276 444 137",
+  "headlinePt": "Bem-vindo à nossa mesa em Alturas do Barroso",
+  "headlineEn": "Welcome to our table in Alturas do Barroso",
+  "headlineDe": "Willkommen an unserem Tisch in Alturas do Barroso",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
