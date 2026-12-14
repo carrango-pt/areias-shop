@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Climacool",
+    "city": "Batalha",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "climacool.lda@gmail.com",
+    "phone": "918 822 893",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2015,
+    "headlinePt": "Climatização em Batalha",
+    "headlineEn": "Heating & cooling in Batalha",
+    "headlineDe": "Klimatechnik in Batalha",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Brogoclean",
+    "city": "Batalha",
+    "category": "Limpezas",
+    "theme": "home",
+    "email": "brogoclean@gmail.com",
+    "phone": "915 024 687",
+    "items": [
+      {
+        "pt": "Limpeza de casas",
+        "en": "Home cleaning",
+        "de": "Wohnungsreinigung"
+      },
+      {
+        "pt": "Limpeza de empresas",
+        "en": "Office cleaning",
+        "de": "Büroreinigung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2018,
+    "headlinePt": "Serviços de limpeza em Batalha",
+    "headlineEn": "Cleaning services in Batalha",
+    "headlineDe": "Reinigungsservice in Batalha",
+    "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+    "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+    "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+  },
+  {
+    "name": "Canalsil",
+    "city": "Batalha",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "canalsil.lda@gmail.com",
+    "phone": "244 767 849",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1998,
+    "headlinePt": "Canalizador em Batalha",
+    "headlineEn": "Plumber in Batalha",
+    "headlineDe": "Sanitär in Batalha",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Elecromec",
+    "city": "Benedita",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "geral.elecromec@gmail.com",
+    "phone": "262 920 380",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 1999,
+    "headlinePt": "Instalações elétricas em Benedita",
+    "headlineEn": "Electrical installations in Benedita",
+    "headlineDe": "Elektroinstallationen in Benedita",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Uniassentamentos",
+    "city": "Alcobaça",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "uniassentamentos@gmail.com",
+    "phone": "262 500 480",
+    "items": [
+      {
+        "pt": "Portas e janelas",
+        "en": "Doors & windows",
+        "de": "Türen & Fenster"
+      },
+      {
+        "pt": "Roupeiros e armários",
+        "en": "Wardrobes & cabinets",
+        "de": "Einbauschränke"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Carpintaria em Alcobaça",
+    "headlineEn": "Carpentry in Alcobaça",
+    "headlineDe": "Tischlerei in Alcobaça",
+    "leadPt": "Montagem de carpintaria e caixilharia: portas, janelas e roupeiros. Peça o seu orçamento.",
+    "leadEn": "Fitting of carpentry and frames: doors, windows and wardrobes. Ask for a quote.",
+    "leadDe": "Montage von Tischler- und Rahmenarbeiten: Türen, Fenster und Einbauschränke. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Aquasol",
+    "city": "Nazaré",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "aquasol@live.com.pt",
+    "phone": "262 552 102",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1980,
+    "headlinePt": "Canalizador em Nazaré",
+    "headlineEn": "Plumber in Nazaré",
+    "headlineDe": "Sanitär in Nazaré",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Xlter",
+    "city": "Faro",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "xlterfaro@gmail.com",
+    "phone": "919 205 439",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2014,
+    "headlinePt": "Climatização em Faro",
+    "headlineEn": "Heating & cooling in Faro",
+    "headlineDe": "Klimatechnik in Faro",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Sulassiste",
+    "city": "Faro",
+    "category": "Instalações de gás",
+    "theme": "home",
+    "email": "sulassiste@gmail.com",
+    "phone": "289 873 565",
+    "items": [
+      {
+        "pt": "Montagem de redes de gás",
+        "en": "Gas network installation",
+        "de": "Montage von Gasleitungen"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1999,
+    "headlinePt": "Instalações de gás em Faro",
+    "headlineEn": "Gas installations in Faro",
+    "headlineDe": "Gasinstallationen in Faro",
+    "leadPt": "Montagem e reparação de redes de gás. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation and repair of gas networks. Call for a quote.",
+    "leadDe": "Montage und Reparatur von Gasleitungen. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "L&R Instalações Elétricas",
+    "city": "Olhão",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "lr.mail.geral@gmail.com",
+    "phone": "289 706 764",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2009,
+    "headlinePt": "Instalações elétricas em Olhão",
+    "headlineEn": "Electrical installations in Olhão",
+    "headlineDe": "Elektroinstallationen in Olhão",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Urbifrio",
+    "city": "Alvor",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "urbifrio@gmail.com",
+    "phone": "282 458 312",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Climatização em Alvor",
+    "headlineEn": "Heating & cooling in Alvor",
+    "headlineDe": "Klimatechnik in Alvor",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  }
+]
