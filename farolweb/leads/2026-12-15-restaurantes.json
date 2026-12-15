@@ -1,0 +1,262 @@
+[
+ {
+  "name": "Foz do Rabagão",
+  "city": "São Vicente da Chã",
+  "address": "Rua de S. Gonçalo, 24",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantefozdorabagao@gmail.com",
+  "phone": "276 549 328",
+  "headlinePt": "Bem-vindo à nossa mesa em São Vicente da Chã",
+  "headlineEn": "Welcome to our table in São Vicente da Chã",
+  "headlineDe": "Willkommen an unserem Tisch in São Vicente da Chã",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Taberna da Eira",
+  "city": "Parada",
+  "address": "Rua Cabeça do Castelo",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "tabernaeira@gmail.com",
+  "phone": "935 720 842",
+  "headlinePt": "Bem-vindo à nossa mesa em Parada",
+  "headlineEn": "Welcome to our table in Parada",
+  "headlineDe": "Willkommen an unserem Tisch in Parada",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante Albufeira",
+  "city": "Lama da Missa",
+  "address": "Rua Central",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantealbufeira@gmail.com",
+  "phone": "276 556 213",
+  "headlinePt": "Bem-vindo à nossa mesa em Lama da Missa",
+  "headlineEn": "Welcome to our table in Lama da Missa",
+  "headlineDe": "Willkommen an unserem Tisch in Lama da Missa",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante Dias",
+  "city": "Parafita",
+  "address": "Largo do Penedo, 2",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantedias1979@gmail.com",
+  "phone": "276 556 123",
+  "headlinePt": "Bem-vindo à nossa mesa em Parafita",
+  "headlineEn": "Welcome to our table in Parafita",
+  "headlineDe": "Willkommen an unserem Tisch in Parafita",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Carne barrosã",
+    "en": "Barrosã beef",
+    "de": "Barrosã-Rindfleisch"
+   },
+   {
+    "pt": "Carne maturada",
+    "en": "Dry-aged beef",
+    "de": "Gereiftes Rindfleisch"
+   },
+   {
+    "pt": "Tachada de bacalhau à Dias",
+    "en": "Salt cod pot, Dias style",
+    "de": "Stockfisch-Topf nach Art des Hauses"
+   }
+  ]
+ },
+ {
+  "name": "Cabana do Pastor",
+  "city": "Murtede",
+  "address": "Rua da Estação, 5",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "brpgpastor@hotmail.com",
+  "phone": "231 416 350",
+  "headlinePt": "Bem-vindo à nossa mesa em Murtede",
+  "headlineEn": "Welcome to our table in Murtede",
+  "headlineDe": "Willkommen an unserem Tisch in Murtede",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Cabrito",
+    "en": "Kid goat",
+    "de": "Zicklein"
+   },
+   {
+    "pt": "Sarrabulho",
+    "en": "Sarrabulho (pork stew)",
+    "de": "Sarrabulho (Schweineragout)"
+   },
+   {
+    "pt": "Favas à Lavrador",
+    "en": "Broad beans, farmer style",
+    "de": "Saubohnen nach Bauernart"
+   },
+   {
+    "pt": "Cozido à Portuguesa",
+    "en": "Portuguese boiled dinner",
+    "de": "Portugiesischer Eintopf"
+   },
+   {
+    "pt": "Bacalhau com Broa",
+    "en": "Salt cod with cornbread crust",
+    "de": "Stockfisch mit Maisbrotkruste"
+   },
+   {
+    "pt": "Chanfana",
+    "en": "Chanfana (goat stew)",
+    "de": "Chanfana (Ziegenschmorgericht)"
+   }
+  ]
+ },
+ {
+  "name": "Fernando's Hideaway",
+  "city": "Figueira da Foz",
+  "address": "Avenida do Brasil",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "fernandos.hideaway@hotmail.com",
+  "phone": "233 423 648",
+  "headlinePt": "Bem-vindo à nossa mesa em Figueira da Foz",
+  "headlineEn": "Welcome to our table in Figueira da Foz",
+  "headlineDe": "Willkommen an unserem Tisch in Figueira da Foz",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Francesinha",
+    "en": "Francesinha (Porto-style sandwich)",
+    "de": "Francesinha (Sandwich nach Porto-Art)"
+   }
+  ]
+ },
+ {
+  "name": "Casa de Petiscos O Cruzeiro",
+  "city": "Gavião",
+  "address": "Rua São João de Deus, 42",
+  "category": "Petiscos",
+  "theme": "restaurant",
+  "email": "petiscos.ocruzeiro@gmail.com",
+  "phone": "967 673 364",
+  "headlinePt": "Bem-vindo à nossa mesa em Gavião",
+  "headlineEn": "Welcome to our table in Gavião",
+  "headlineDe": "Willkommen an unserem Tisch in Gavião",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "A Lareira",
+  "city": "Mogadouro",
+  "address": "Avenida Nossa Senhora do Caminho, 58",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "alareirarest@gmail.com",
+  "phone": "279 342 363",
+  "headlinePt": "Bem-vindo à nossa mesa em Mogadouro",
+  "headlineEn": "Welcome to our table in Mogadouro",
+  "headlineDe": "Willkommen an unserem Tisch in Mogadouro",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Caldeirada de Cabrito",
+    "en": "Kid goat stew",
+    "de": "Zickleineintopf"
+   },
+   {
+    "pt": "Cabrito e Borrego assado na Brasa",
+    "en": "Kid goat and lamb grilled over embers",
+    "de": "Zicklein und Lamm von der Glut"
+   },
+   {
+    "pt": "Posta de vitela à Mogadouro",
+    "en": "Veal steak, Mogadouro style",
+    "de": "Kalbssteak nach Art von Mogadouro"
+   },
+   {
+    "pt": "Bacalhau à Lareira",
+    "en": "Salt cod, house style",
+    "de": "Stockfisch nach Art des Hauses"
+   },
+   {
+    "pt": "Civet de Lebre",
+    "en": "Hare civet",
+    "de": "Hasenpfeffer"
+   }
+  ]
+ },
+ {
+  "name": "Restaurante Solar I",
+  "city": "Sabrosa",
+  "address": "Avenida dos Combatentes da Grande Guerra, 22",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantesolar1@gmail.com",
+  "phone": "259 930 540",
+  "headlinePt": "Bem-vindo à nossa mesa em Sabrosa",
+  "headlineEn": "Welcome to our table in Sabrosa",
+  "headlineDe": "Willkommen an unserem Tisch in Sabrosa",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Bacalhau à Solar com batatas a murro",
+    "en": "Salt cod, house style, with punched potatoes",
+    "de": "Stockfisch nach Art des Hauses mit Quetschkartoffeln"
+   },
+   {
+    "pt": "Posta à Mirandesa",
+    "en": "Mirandesa beef steak",
+    "de": "Mirandesa-Rindersteak"
+   },
+   {
+    "pt": "Arroz de cabidela",
+    "en": "Cabidela rice",
+    "de": "Cabidela-Reis"
+   },
+   {
+    "pt": "Pataniscas de bacalhau",
+    "en": "Salt cod fritters",
+    "de": "Stockfisch-Krapfen"
+   }
+  ]
+ },
+ {
+  "name": "Restaurante São Sebastião",
+  "city": "Alfândega da Fé",
+  "address": "Largo S. Sebastião, 83",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "rest.sebastiao@sapo.pt",
+  "phone": "279 462 118",
+  "headlinePt": "Bem-vindo à nossa mesa em Alfândega da Fé",
+  "headlineEn": "Welcome to our table in Alfândega da Fé",
+  "headlineDe": "Willkommen an unserem Tisch in Alfândega da Fé",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
