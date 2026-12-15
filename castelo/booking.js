@@ -48,9 +48,28 @@ async function blockedDays() {
   if (!UPSTASH_URL) return [...mem.blocked];
   return (await redis([['SMEMBERS', BLOCKED]]))[0] || [];
 }
-async function setBlocked(d, on) {
-  if (!UPSTASH_URL) { if (on) mem.blocked.add(d); else mem.blocked.delete(d); return; }
-  await redis([[on ? 'SADD' : 'SREM', BLOCKED, d]]);
+async function setBlocked(days, on) {
+  days = [].concat(days);
+  if (!days.length) return;
+  if (!UPSTASH_URL) { days.forEach((d) => { if (on) mem.blocked.add(d); else mem.blocked.delete(d); }); return; }
+  await redis([[on ? 'SADD' : 'SREM', BLOCKED].concat(days)]);
+}
+// Alle Tage von–bis (einschließlich), höchstens ein Jahr
+function dayRange(from, to) {
+  if (!isDate(from)) return [];
+  if (!isDate(to) || to < from) to = from;
+  const out = [];
+  for (let d = from; d <= to && out.length < 366; d = addDays(d, 1)) out.push(d);
+  return out;
+}
+// Gesperrte Tage zu zusammenhängenden Zeiträumen bündeln
+function ranges(days) {
+  const out = [];
+  days.slice().sort().forEach((d) => {
+    const last = out[out.length - 1];
+    if (last && addDays(last.to, 1) === d) last.to = d; else out.push({ from: d, to: d });
+  });
+  return out;
 }
 
 // ---------------------------------------------------------------- Kalender
@@ -244,7 +263,7 @@ module.exports = function (opts) {
     try {
       const f = req.body || {};
       if (f.action === 'block' || f.action === 'unblock') {
-        if (isDate(f.day)) await setBlocked(f.day, f.action === 'block');
+        await setBlocked(dayRange(f.day, f.until), f.action === 'block');
         return res.redirect(303, '/admin/termine');
       }
       const b = await get(String(req.params.id || ''));
@@ -324,7 +343,8 @@ module.exports = function (opts) {
       const proposed = list.filter((b) => b.status === 'proposed');
       const confirmed = list.filter((b) => b.status === 'confirmed' && b.date >= today);
       const past = list.filter((b) => b.status === 'cancelled' || (b.status === 'confirmed' && b.date < today)).sort((a, b) => (b.updated || b.created) - (a.updated || a.created)).slice(0, 30);
-      const bl = blocked.filter((d) => d >= today).sort();
+      const blRanges = ranges(blocked.filter((d) => d >= today));
+      const dShort = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('de-DE', { timeZone: 'UTC', weekday: 'short', day: '2-digit', month: '2-digit', year: 'numeric' });
       const html = '<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
         '<meta name="robots" content="noindex,nofollow"><title>Castelo · Termine</title><style>' +
         '*{box-sizing:border-box}body{margin:0;background:#f7f3ec;color:#14212b;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:20px}' +
@@ -340,18 +360,25 @@ module.exports = function (opts) {
         '.dn{font-size:12px;color:#5b6b78;font-weight:600}.ev{display:block;font-size:12px;line-height:1.3;padding:2px 5px;margin:2px 0;border-radius:5px;text-decoration:none;color:#14212b;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}' +
         '.ev.confirmed{background:#d6efe0}.ev.pending{background:#fde2c4}.ev.proposed{background:#e2e8f3}.legend .ev{display:inline-block;margin-right:8px}' +
         '.sw{display:inline-block;width:12px;height:12px;vertical-align:middle;margin-right:4px;border:1px solid #ddd}.sw.closed{background:#f1ede6}.calnav{margin:0 0 8px}' +
-        'tr:target td{background:#fff6e5}</style></head><body><div class="wrap">' +
+        '.vac label{margin-right:8px}tr:target td{background:#fff6e5}</style></head><body><div class="wrap">' +
         '<h1>Termine</h1><p class="muted"><a href="/admin">← Zur Übersicht</a> · Uhrzeiten in portugiesischer Zeit · ' +
         (UPSTASH_URL ? 'dauerhaft gespeichert' : '<span class="warn">nur im Speicher (Upstash fehlt)</span>') + '</p>' +
         monthCalendar(list, blocked, today, mq) +
+        '<h2>Urlaub / Tage sperren <span class="muted">(in dieser Zeit kann niemand online buchen)</span></h2><div class="box">' +
+        '<form method="post" action="/admin/termine/-" class="vac"><input type="hidden" name="action" value="block">' +
+        '<label>von <input type="date" name="day" min="' + today + '" required></label> <label>bis <input type="date" name="until" min="' + today + '"></label> ' +
+        '<button class="ok">Sperren</button> <span class="muted">„bis“ leer lassen = nur ein Tag</span></form>' +
+        (blRanges.length ? '<table>' + blRanges.map((r) => {
+          const n = dayRange(r.from, r.to).length;
+          const hit = list.filter((b) => ACTIVE.indexOf(b.status) >= 0 && ((b.date >= r.from && b.date <= r.to) || (b.status === 'proposed' && b.pDate >= r.from && b.pDate <= r.to)));
+          return '<tr><td><strong>' + esc(dShort(r.from)) + (r.to !== r.from ? ' – ' + esc(dShort(r.to)) : '') + '</strong> <span class="muted">(' + n + ' Tag' + (n === 1 ? '' : 'e') + ')</span>' +
+            (hit.length ? '<br><span class="warn">⚠ ' + hit.length + ' Termin' + (hit.length === 1 ? '' : 'e') + ' in diesem Zeitraum: ' + hit.map((b) => esc(b.name)).join(', ') + ' – bitte verschieben oder absagen</span>' : '') +
+            '</td><td><form method="post" action="/admin/termine/-"><input type="hidden" name="action" value="unblock"><input type="hidden" name="day" value="' + r.from + '"><input type="hidden" name="until" value="' + r.to + '"><button>freigeben</button></form></td></tr>';
+        }).join('') + '</table>' : '<p class="muted">Kein Urlaub eingetragen.</p>') +
+        '<p class="muted">Feiertage und 24.12.–1.1. sind automatisch gesperrt.</p></div>' +
         section('Neue Anfragen – bitte bestätigen', pending, 'Keine offenen Anfragen.', true) +
         section('Vorgeschlagen – wartet auf den Kunden', proposed, 'Keine.', true) +
         section('Bestätigte Termine', confirmed, 'Keine kommenden Termine.', true) +
-        '<h2>Tage sperren <span class="muted">(Urlaub, Krankheit – an diesen Tagen kann niemand buchen)</span></h2><div class="box">' +
-        '<form method="post" action="/admin/termine/-"><input type="hidden" name="action" value="block"><input type="date" name="day" min="' + today + '" required> <button>Tag sperren</button></form>' +
-        (bl.length ? bl.map((d) => '<form method="post" action="/admin/termine/-"><input type="hidden" name="action" value="unblock"><input type="hidden" name="day" value="' + d + '">' +
-          esc(new Date(d + 'T12:00:00Z').toLocaleDateString('de-DE', { timeZone: 'UTC', weekday: 'short', day: '2-digit', month: '2-digit', year: 'numeric' })) + ' <button>freigeben</button></form>').join('') : '<p class="muted">Keine gesperrten Tage.</p>') +
-        '<p class="muted">Feiertage und 24.12.–1.1. sind automatisch gesperrt.</p></div>' +
         section('Erledigt / abgesagt (letzte 30)', past, 'Noch nichts.', false) +
         '</div></body></html>';
       res.set({ 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow',
