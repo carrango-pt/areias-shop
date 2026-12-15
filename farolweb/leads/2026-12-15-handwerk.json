@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Pombaluz",
+    "city": "Pombal",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "pombaluzlda@gmail.com",
+    "phone": "236 213 438",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Instalações elétricas em Pombal",
+    "headlineEn": "Electrical installations in Pombal",
+    "headlineDe": "Elektroinstallationen in Pombal",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "JSG Paisagismo",
+    "city": "Pombal",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "jsgpaisagismo@gmail.com",
+    "phone": "236 218 461",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2009,
+    "headlinePt": "Jardinagem em Pombal",
+    "headlineEn": "Gardening in Pombal",
+    "headlineDe": "Gartenpflege in Pombal",
+    "leadPt": "Plantação e manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden planting and maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Gartenanlage und -pflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Rolipinta",
+    "city": "Pombal",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "rolipinta@gmail.com",
+    "phone": "919 704 058",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1998,
+    "headlinePt": "Pintura em Pombal",
+    "headlineEn": "Painting & decorating in Pombal",
+    "headlineDe": "Malerarbeiten in Pombal",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "28 Pinta Flor",
+    "city": "Óbidos",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "28pintaflor@gmail.com",
+    "phone": "917 923 294",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2021,
+    "headlinePt": "Pintura em Óbidos",
+    "headlineEn": "Painting & decorating in Óbidos",
+    "headlineDe": "Malerarbeiten in Óbidos",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Tavivolt",
+    "city": "Tavira",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "tavivolt@gmail.com",
+    "phone": "281 321 002",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2006,
+    "headlinePt": "Instalações elétricas em Tavira",
+    "headlineEn": "Electrical installations in Tavira",
+    "headlineDe": "Elektroinstallationen in Tavira",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Articoclim",
+    "city": "Tavira",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "artico.clim@gmail.com",
+    "phone": "964 501 776",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2024,
+    "headlinePt": "Climatização em Tavira",
+    "headlineEn": "Heating & cooling in Tavira",
+    "headlineDe": "Klimatechnik in Tavira",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Quarteirocha",
+    "city": "Quarteira",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "quarteirocha.2@gmail.com",
+    "phone": "289 380 972",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Instalações elétricas em Quarteira",
+    "headlineEn": "Electrical installations in Quarteira",
+    "headlineDe": "Elektroinstallationen in Quarteira",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Altoconforto",
+    "city": "Almancil",
+    "category": "Canalização e aquecimento",
+    "theme": "home",
+    "email": "altoconforto@gmail.com",
+    "phone": "289 388 257",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Aquecimento central",
+        "en": "Central heating",
+        "de": "Zentralheizung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Canalização e aquecimento em Almancil",
+    "headlineEn": "Plumbing & heating in Almancil",
+    "headlineDe": "Sanitär & Heizung in Almancil",
+    "leadPt": "Instalação de canalizações e sistemas de aquecimento central. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing and central heating installation. Call for a quote.",
+    "leadDe": "Installation von Leitungen und Zentralheizungen. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Oficina de Carpintaria do Barranco do Velho",
+    "city": "Loulé",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "carpintariabv@gmail.com",
+    "phone": "289 846 961",
+    "items": [
+      {
+        "pt": "Portas e janelas",
+        "en": "Doors & windows",
+        "de": "Türen & Fenster"
+      },
+      {
+        "pt": "Roupeiros e armários",
+        "en": "Wardrobes & cabinets",
+        "de": "Einbauschränke"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2000,
+    "headlinePt": "Carpintaria em Loulé",
+    "headlineEn": "Carpentry in Loulé",
+    "headlineDe": "Tischlerei in Loulé",
+    "leadPt": "Montagem de carpintaria e caixilharia: portas, janelas e roupeiros. Peça o seu orçamento.",
+    "leadEn": "Fitting of carpentry and frames: doors, windows and wardrobes. Ask for a quote.",
+    "leadDe": "Montage von Tischler- und Rahmenarbeiten: Türen, Fenster und Einbauschränke. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Catigarden",
+    "city": "Albufeira",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "catigarden@gmail.com",
+    "phone": "965 233 025",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2018,
+    "headlinePt": "Jardinagem em Albufeira",
+    "headlineEn": "Gardening in Albufeira",
+    "headlineDe": "Gartenpflege in Albufeira",
+    "leadPt": "Plantação e manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden planting and maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Gartenanlage und -pflege für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  }
+]
