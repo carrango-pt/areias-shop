@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Radical Volt",
+    "city": "Lagoa",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "radicalvolt.lda@gmail.com",
+    "phone": "912 106 141",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2021,
+    "headlinePt": "Instalações elétricas em Lagoa",
+    "headlineEn": "Electrical installations in Lagoa",
+    "headlineDe": "Elektroinstallationen in Lagoa",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Frijotas",
+    "city": "Porches",
+    "category": "Canalização e eletricidade",
+    "theme": "home",
+    "email": "frijotaslda@gmail.com",
+    "phone": "912 344 689",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärleitungen"
+      },
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Canalização e eletricidade em Porches",
+    "headlineEn": "Plumbing & electrical in Porches",
+    "headlineDe": "Sanitär & Elektro in Porches",
+    "leadPt": "Instalações de canalização e eletricidade para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing and electrical installations for homes and businesses. Call for a quote.",
+    "leadDe": "Sanitär- und Elektroinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Proheat",
+    "city": "Silves",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "geral.proheat@gmail.com",
+    "phone": "965 734 280",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2023,
+    "headlinePt": "Climatização em Silves",
+    "headlineEn": "Heating & cooling in Silves",
+    "headlineDe": "Klimatechnik in Silves",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Cofragivest",
+    "city": "Vila Real de Santo António",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "cofragivest@gmail.com",
+    "phone": "281 951 101",
+    "items": [
+      {
+        "pt": "Montagem de carpintaria",
+        "en": "Carpentry fitting",
+        "de": "Tischlermontage"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window & door frames",
+        "de": "Fenster- & Türrahmen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Carpintaria em Vila Real de Santo António",
+    "headlineEn": "Carpentry in Vila Real de Santo António",
+    "headlineDe": "Tischlerei in Vila Real de Santo António",
+    "leadPt": "Montagem de trabalhos de carpintaria e caixilharia. Peça o seu orçamento.",
+    "leadEn": "Fitting of carpentry and frame work. Ask for a quote.",
+    "leadDe": "Montage von Tischler- und Rahmenarbeiten. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Mergulhe no Tempo",
+    "city": "Castro Marim",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "mergulhenotempo@gmail.com",
+    "phone": "966 764 480",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2011,
+    "headlinePt": "Instalações elétricas em Castro Marim",
+    "headlineEn": "Electrical installations in Castro Marim",
+    "headlineDe": "Elektroinstallationen in Castro Marim",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Gôndola Ilustre",
+    "city": "São Brás de Alportel",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "gondolailustre@gmail.com",
+    "phone": "961 830 883",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2024,
+    "headlinePt": "Climatização em São Brás de Alportel",
+    "headlineEn": "Heating & cooling in São Brás de Alportel",
+    "headlineDe": "Klimatechnik in São Brás de Alportel",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Textura Real",
+    "city": "Torres Novas",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "texturareal@gmail.com",
+    "phone": "249 817 252",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Pintura em Torres Novas",
+    "headlineEn": "Painting & decorating in Torres Novas",
+    "headlineDe": "Malerarbeiten in Torres Novas",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Azáfama das Cores",
+    "city": "Abrantes",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "azafama.cores@gmail.com",
+    "phone": "241 331 262",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2021,
+    "headlinePt": "Pintura em Abrantes",
+    "headlineEn": "Painting & decorating in Abrantes",
+    "headlineDe": "Malerarbeiten in Abrantes",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Ramo Verde",
+    "city": "Abrantes",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "ramoverde2018@gmail.com",
+    "phone": "241 364 596",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Jardinagem em Abrantes",
+    "headlineEn": "Gardening in Abrantes",
+    "headlineDe": "Gartenpflege in Abrantes",
+    "leadPt": "Plantação e manutenção de jardins e espaços verdes. Peça o seu orçamento.",
+    "leadEn": "Planting and maintenance of gardens and green spaces. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Canto Verde",
+    "city": "Tomar",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "cantoverdejev@live.com.pt",
+    "phone": "249 316 016",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2005,
+    "headlinePt": "Jardinagem em Tomar",
+    "headlineEn": "Gardening in Tomar",
+    "headlineDe": "Gartenpflege in Tomar",
+    "leadPt": "Plantação e manutenção de jardins e espaços verdes. Peça o seu orçamento.",
+    "leadEn": "Planting and maintenance of gardens and green spaces. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Fragen Sie nach einem Angebot."
+  }
+]
