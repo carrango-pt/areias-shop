@@ -1,0 +1,221 @@
+[
+ {
+  "name": "Mercantil",
+  "city": "Armamar",
+  "address": "Mercado Municipal",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantemercantil@gmail.com",
+  "phone": "254 851 469",
+  "headlinePt": "Bem-vindo à nossa mesa em Armamar",
+  "headlineEn": "Welcome to our table in Armamar",
+  "headlineDe": "Willkommen an unserem Tisch in Armamar",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante Adega Regional",
+  "city": "Mirandela",
+  "address": "Avenida 25 de Abril, 866",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "adega1@live.com.pt",
+  "phone": "278 263 330",
+  "headlinePt": "Bem-vindo à nossa mesa em Mirandela",
+  "headlineEn": "Welcome to our table in Mirandela",
+  "headlineDe": "Willkommen an unserem Tisch in Mirandela",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Butelo com casulas",
+    "en": "Butelo sausage with dried bean pods",
+    "de": "Butelo-Wurst mit getrockneten Bohnenhülsen"
+   },
+   {
+    "pt": "Cabrito assado",
+    "en": "Roast kid goat",
+    "de": "Zickleinbraten"
+   },
+   {
+    "pt": "Pernil com feijoca",
+    "en": "Pork leg with butter beans",
+    "de": "Schweinekeule mit weißen Bohnen"
+   },
+   {
+    "pt": "Tarte de noz",
+    "en": "Walnut tart",
+    "de": "Walnusstarte"
+   }
+  ]
+ },
+ {
+  "name": "Restaurante Cinco Coroas",
+  "city": "Macedo de Cavaleiros",
+  "address": "EN216",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "cincocoroasmacedo@gmail.com",
+  "phone": "278 421 556",
+  "headlinePt": "Bem-vindo à nossa mesa em Macedo de Cavaleiros",
+  "headlineEn": "Welcome to our table in Macedo de Cavaleiros",
+  "headlineDe": "Willkommen an unserem Tisch in Macedo de Cavaleiros",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Alheiras",
+    "en": "Alheira sausages",
+    "de": "Alheira-Würste"
+   },
+   {
+    "pt": "Linguiças caseiras",
+    "en": "Homemade linguiça sausages",
+    "de": "Hausgemachte Linguiça-Würste"
+   }
+  ]
+ },
+ {
+  "name": "Restaurante Capricho",
+  "city": "Macedo de Cavaleiros",
+  "address": "Rua Viriato Martins, 4 R/C",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "caprichorestaurante2020@gmail.com",
+  "phone": "967 297 464",
+  "headlinePt": "Bem-vindo à nossa mesa em Macedo de Cavaleiros",
+  "headlineEn": "Welcome to our table in Macedo de Cavaleiros",
+  "headlineDe": "Willkommen an unserem Tisch in Macedo de Cavaleiros",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Curva 24",
+  "city": "Vila Real",
+  "address": "Avenida da Europa, Edifício Tulipa II, Lote 31, Loja 1",
+  "category": "Refeições e petiscos",
+  "theme": "restaurant",
+  "email": "curva24.vilareal@gmail.com",
+  "phone": "259 044 102",
+  "headlinePt": "Bem-vindo à nossa mesa em Vila Real",
+  "headlineEn": "Welcome to our table in Vila Real",
+  "headlineDe": "Willkommen an unserem Tisch in Vila Real",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Cantinho do Abade",
+  "city": "Sistelo",
+  "address": "Lugar da Igreja",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "cantinhodoabade@gmail.com",
+  "phone": "258 563 201",
+  "headlinePt": "Bem-vindo à nossa mesa em Sistelo",
+  "headlineEn": "Welcome to our table in Sistelo",
+  "headlineDe": "Willkommen an unserem Tisch in Sistelo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Taberna Monte do Campelo",
+  "city": "Freamunde",
+  "address": "Rua do Mosteiro, 59",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "g.tabernadocampelo@gmail.com",
+  "phone": "915 461 372",
+  "headlinePt": "Bem-vindo à nossa mesa em Freamunde",
+  "headlineEn": "Welcome to our table in Freamunde",
+  "headlineDe": "Willkommen an unserem Tisch in Freamunde",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Capão à Freamunde",
+    "en": "Capon, Freamunde style",
+    "de": "Kapaun nach Art von Freamunde"
+   },
+   {
+    "pt": "Petiscos",
+    "en": "Petiscos (small plates)",
+    "de": "Petiscos (kleine Gerichte)"
+   }
+  ]
+ },
+ {
+  "name": "Tasca dos Loureiros",
+  "city": "Paredes de Viadores",
+  "address": "Travessa dos Loureiros",
+  "category": "Tasca",
+  "theme": "restaurant",
+  "email": "tascadosloureiros@gmail.com",
+  "phone": "919 671 297",
+  "headlinePt": "Bem-vindo à nossa mesa em Paredes de Viadores",
+  "headlineEn": "Welcome to our table in Paredes de Viadores",
+  "headlineDe": "Willkommen an unserem Tisch in Paredes de Viadores",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "A Barraca",
+  "city": "Porto de Rei",
+  "address": "Porto de Rei, São João de Fontoura",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "restauranteabarraca@hotmail.com",
+  "phone": "254 939 160",
+  "headlinePt": "Bem-vindo à nossa mesa em Porto de Rei",
+  "headlineEn": "Welcome to our table in Porto de Rei",
+  "headlineDe": "Willkommen an unserem Tisch in Porto de Rei",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Peixe do rio com arroz de feijão",
+    "en": "River fish with bean rice",
+    "de": "Flussfisch mit Bohnenreis"
+   },
+   {
+    "pt": "Panado de enguia",
+    "en": "Breaded eel",
+    "de": "Panierter Aal"
+   },
+   {
+    "pt": "Cabrito assado no forno a lenha",
+    "en": "Kid goat roasted in the wood oven",
+    "de": "Zicklein aus dem Holzofen"
+   }
+  ]
+ },
+ {
+  "name": "Taberna Casa da Azenha",
+  "city": "Lustosa",
+  "address": "Rua da Azenha, 104",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "tabernacasaazenha@gmail.com",
+  "phone": "912 876 966",
+  "headlinePt": "Bem-vindo à nossa mesa em Lustosa",
+  "headlineEn": "Welcome to our table in Lustosa",
+  "headlineDe": "Willkommen an unserem Tisch in Lustosa",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
