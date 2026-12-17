@@ -1,0 +1,200 @@
+[
+ {
+  "name": "Tasca do Mosteiro",
+  "city": "Bustelo",
+  "address": "Avenida de São Miguel, 2198",
+  "category": "Tasca",
+  "theme": "restaurant",
+  "email": "tascadomosteiro20@gmail.com",
+  "phone": "255 078 013",
+  "headlinePt": "Bem-vindo à nossa mesa em Bustelo",
+  "headlineEn": "Welcome to our table in Bustelo",
+  "headlineDe": "Willkommen an unserem Tisch in Bustelo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Anho assado no forno",
+    "en": "Oven-roasted lamb",
+    "de": "Lammbraten aus dem Ofen"
+   },
+   {
+    "pt": "Bacalhau assado no forno",
+    "en": "Oven-roasted salt cod",
+    "de": "Im Ofen gebackener Bacalhau"
+   },
+   {
+    "pt": "Polvo à lagareiro",
+    "en": "Octopus lagareiro style, with olive oil and garlic",
+    "de": "Oktopus nach Lagareiro-Art mit Olivenöl und Knoblauch"
+   }
+  ]
+ },
+ {
+  "name": "Taberna do Coelho",
+  "city": "Cepelos",
+  "address": "Rua da Boavista, 393",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "tabernadocoelho@gmail.com",
+  "phone": "255 422 664",
+  "headlinePt": "Bem-vindo à nossa mesa em Cepelos",
+  "headlineEn": "Welcome to our table in Cepelos",
+  "headlineDe": "Willkommen an unserem Tisch in Cepelos",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Cabrito assado em forno a lenha",
+    "en": "Kid goat roasted in a wood-fired oven",
+    "de": "Zicklein aus dem Holzofen"
+   },
+   {
+    "pt": "Bacalhau à Coelho",
+    "en": "Salt cod Coelho style",
+    "de": "Bacalhau nach Art des Hauses Coelho"
+   }
+  ]
+ },
+ {
+  "name": "Taberna da Cave",
+  "city": "Aião",
+  "address": "Rua de São João, 555",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "tabernadacave@gmail.com",
+  "phone": "910 183 905",
+  "headlinePt": "Bem-vindo à nossa mesa em Aião",
+  "headlineEn": "Welcome to our table in Aião",
+  "headlineDe": "Willkommen an unserem Tisch in Aião",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Petiscos",
+    "en": "Petiscos (Portuguese small plates)",
+    "de": "Petiscos (portugiesische Häppchen)"
+   },
+   {
+    "pt": "Vinhos regionais",
+    "en": "Regional wines",
+    "de": "Regionale Weine"
+   }
+  ]
+ },
+ {
+  "name": "Flor de Baião",
+  "city": "Baião",
+  "address": "Travessa Camões, 14",
+  "category": "Casa de pasto",
+  "theme": "restaurant",
+  "email": "flordebaiao@gmail.com",
+  "phone": "255 542 424",
+  "headlinePt": "Bem-vindo à nossa mesa em Baião",
+  "headlineEn": "Welcome to our table in Baião",
+  "headlineDe": "Willkommen an unserem Tisch in Baião",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Tasca da Vinha",
+  "city": "Penafiel",
+  "address": "Rua Calçada do Parque Desportivo, Santa Marta",
+  "category": "Tasca",
+  "theme": "restaurant",
+  "email": "tascavinha@gmail.com",
+  "phone": "919 910 660",
+  "headlinePt": "Bem-vindo à nossa mesa em Penafiel",
+  "headlineEn": "Welcome to our table in Penafiel",
+  "headlineDe": "Willkommen an unserem Tisch in Penafiel",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Machado’s Food and Drink",
+  "city": "Vila Flor",
+  "address": "Piscinas Municipais, Peneireiro",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "machados.vilaflor@gmail.com",
+  "phone": "278 511 106",
+  "headlinePt": "Bem-vindo à nossa mesa em Vila Flor",
+  "headlineEn": "Welcome to our table in Vila Flor",
+  "headlineDe": "Willkommen an unserem Tisch in Vila Flor",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Tua Taberna",
+  "city": "Foz Tua",
+  "address": "Rua dos Ferroviários",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "tuataberna@gmail.com",
+  "phone": "933 447 155",
+  "headlinePt": "Bem-vindo à nossa mesa em Foz Tua",
+  "headlineEn": "Welcome to our table in Foz Tua",
+  "headlineDe": "Willkommen an unserem Tisch in Foz Tua",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante O Comercial",
+  "city": "Vinhais",
+  "address": "Rua da Calçada, nº 2",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "ocomercialrestaurantevinhais@gmail.com",
+  "phone": "962 992 420",
+  "headlinePt": "Bem-vindo à nossa mesa em Vinhais",
+  "headlineEn": "Welcome to our table in Vinhais",
+  "headlineDe": "Willkommen an unserem Tisch in Vinhais",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante Gesta",
+  "city": "Alvarenga",
+  "address": "Trancoso",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "gestarestaurante@gmail.com",
+  "phone": "927 503 991",
+  "headlinePt": "Bem-vindo à nossa mesa em Alvarenga",
+  "headlineEn": "Welcome to our table in Alvarenga",
+  "headlineDe": "Willkommen an unserem Tisch in Alvarenga",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante Mira Serra",
+  "city": "Tendais",
+  "address": "Rua de Tendais, n.º 6973",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "miraserra.tendais@gmail.com",
+  "phone": "964 484 963",
+  "headlinePt": "Bem-vindo à nossa mesa em Tendais",
+  "headlineEn": "Welcome to our table in Tendais",
+  "headlineDe": "Willkommen an unserem Tisch in Tendais",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
