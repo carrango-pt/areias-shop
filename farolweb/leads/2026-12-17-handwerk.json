@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Evasil",
+    "city": "Setúbal",
+    "category": "Pintura e revestimentos",
+    "theme": "home",
+    "email": "evasilpinturas@gmail.com",
+    "phone": "265 231 781",
+    "items": [
+      {
+        "pt": "Pintura",
+        "en": "Painting",
+        "de": "Malerarbeiten"
+      },
+      {
+        "pt": "Revestimentos",
+        "en": "Coatings",
+        "de": "Beschichtungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1992,
+    "headlinePt": "Pintura e revestimentos em Setúbal",
+    "headlineEn": "Painting & coatings in Setúbal",
+    "headlineDe": "Maler- und Beschichtungsarbeiten in Setúbal",
+    "leadPt": "Pinturas e revestimentos para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Painting and coating work for homes and businesses. Ask for a quote.",
+    "leadDe": "Maler- und Beschichtungsarbeiten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Climanunes",
+    "city": "Azeitão",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "geral.climanunes@gmail.com",
+    "phone": "212 190 951",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1997,
+    "headlinePt": "Climatização em Azeitão",
+    "headlineEn": "Heating & cooling in Azeitão",
+    "headlineDe": "Klimatechnik in Azeitão",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Orquirelva",
+    "city": "Quinta do Anjo",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "orquirelva@gmail.com",
+    "phone": "962 542 200",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Anlage von Gärten"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Jardinagem em Quinta do Anjo",
+    "headlineEn": "Gardening in Quinta do Anjo",
+    "headlineDe": "Gartenpflege in Quinta do Anjo",
+    "leadPt": "Plantação e manutenção de jardins e espaços verdes. Peça o seu orçamento.",
+    "leadEn": "Planting and maintenance of gardens and green spaces. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Sesiáguas",
+    "city": "Quinta do Anjo",
+    "category": "Canalização e climatização",
+    "theme": "home",
+    "email": "sesiaguas@gmail.com",
+    "phone": "919 889 555",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Climatização",
+        "en": "Heating & cooling",
+        "de": "Klimatechnik"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2005,
+    "headlinePt": "Canalização e climatização em Quinta do Anjo",
+    "headlineEn": "Plumbing & heating in Quinta do Anjo",
+    "headlineDe": "Sanitär & Klima in Quinta do Anjo",
+    "leadPt": "Instalações de canalização e climatização para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Plumbing and heating/cooling installations for homes and businesses. Ask for a quote.",
+    "leadDe": "Sanitär- und Klimainstallationen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Breezart Clima",
+    "city": "Quinta do Conde",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "breezartclima@gmail.com",
+    "phone": "964 446 269",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2024,
+    "headlinePt": "Climatização em Quinta do Conde",
+    "headlineEn": "Heating & cooling in Quinta do Conde",
+    "headlineDe": "Klimatechnik in Quinta do Conde",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Canalizofuturo",
+    "city": "Santarém",
+    "category": "Canalização",
+    "theme": "home",
+    "email": "canalizofuturo@gmail.com",
+    "phone": "243 302 251",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Redes de água",
+        "en": "Water systems",
+        "de": "Wasserleitungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2012,
+    "headlinePt": "Canalização em Santarém",
+    "headlineEn": "Plumbing in Santarém",
+    "headlineDe": "Sanitärinstallationen in Santarém",
+    "leadPt": "Instalação de canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installations for homes and businesses. Call for a quote.",
+    "leadDe": "Sanitärinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Electrotével",
+    "city": "Pontével",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "electrotevel@gmail.com",
+    "phone": "243 799 183",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2013,
+    "headlinePt": "Instalações elétricas em Pontével",
+    "headlineEn": "Electrical installations in Pontével",
+    "headlineDe": "Elektroinstallationen in Pontével",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Lufada de Tons",
+    "city": "Viseu",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "lufadadetons@gmail.com",
+    "phone": "966 573 293",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2013,
+    "headlinePt": "Pintura em Viseu",
+    "headlineEn": "Painting & decorating in Viseu",
+    "headlineDe": "Malerarbeiten in Viseu",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Soneto de Luz",
+    "city": "Aveiro",
+    "category": "Eletricidade e canalização",
+    "theme": "home",
+    "email": "sonetodeluz@gmail.com",
+    "phone": "234 942 527",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2006,
+    "headlinePt": "Eletricidade e canalização em Aveiro",
+    "headlineEn": "Electrical & plumbing in Aveiro",
+    "headlineDe": "Elektro & Sanitär in Aveiro",
+    "leadPt": "Instalações de eletricidade e canalização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical and plumbing installations for homes and businesses. Call for a quote.",
+    "leadDe": "Elektro- und Sanitärinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Evorlamp",
+    "city": "Évora",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "evorlamp@gmail.com",
+    "phone": "266 733 253",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 1992,
+    "headlinePt": "Instalações elétricas em Évora",
+    "headlineEn": "Electrical installations in Évora",
+    "headlineDe": "Elektroinstallationen in Évora",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  }
+]
