@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Thermosilva",
+    "city": "Fernão Ferro",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "thermosilva@gmail.com",
+    "phone": "967 545 509",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2017,
+    "headlinePt": "Climatização em Fernão Ferro",
+    "headlineEn": "Heating & cooling in Fernão Ferro",
+    "headlineDe": "Klimatechnik in Fernão Ferro",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Potencial VIP Pinturas",
+    "city": "Cruz de Pau",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "potencialvip@gmail.com",
+    "phone": "915 251 690",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2016,
+    "headlinePt": "Pintura em Cruz de Pau",
+    "headlineEn": "Painting & decorating in Cruz de Pau",
+    "headlineDe": "Malerarbeiten in Cruz de Pau",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Voltarcond",
+    "city": "Amora",
+    "category": "Eletricidade e climatização",
+    "theme": "home",
+    "email": "voltarcond@gmail.com",
+    "phone": "937 657 649",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Climatização",
+        "en": "Heating & cooling",
+        "de": "Klimatechnik"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2004,
+    "headlinePt": "Eletricidade e climatização em Amora",
+    "headlineEn": "Electrical & heating/cooling in Amora",
+    "headlineDe": "Elektro & Klima in Amora",
+    "leadPt": "Projeto e instalação de sistemas elétricos e de climatização para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Design and installation of electrical and heating/cooling systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Planung und Installation von Elektro- und Klimaanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Canalizações Sá & Fidalgo",
+    "city": "Fazendas de Almeirim",
+    "category": "Canalização",
+    "theme": "home",
+    "email": "canalizacoes.sa.fidalgo@gmail.com",
+    "phone": "243 599 111",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Redes de água",
+        "en": "Water systems",
+        "de": "Wasserleitungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1995,
+    "headlinePt": "Canalização em Fazendas de Almeirim",
+    "headlineEn": "Plumbing in Fazendas de Almeirim",
+    "headlineDe": "Sanitärinstallationen in Fazendas de Almeirim",
+    "leadPt": "Instalação de canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installations for homes and businesses. Call for a quote.",
+    "leadDe": "Sanitärinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "NB Jardins",
+    "city": "Fazendas de Almeirim",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "nbjardins74@gmail.com",
+    "phone": "913 526 878",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Anlage von Gärten"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2019,
+    "headlinePt": "Jardinagem em Fazendas de Almeirim",
+    "headlineEn": "Gardening in Fazendas de Almeirim",
+    "headlineDe": "Gartenpflege in Fazendas de Almeirim",
+    "leadPt": "Plantação e manutenção de jardins e espaços verdes. Peça o seu orçamento.",
+    "leadEn": "Planting and maintenance of gardens and green spaces. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Pétalaprimavera",
+    "city": "Almeirim",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "geral.petalaprimavera@hotmail.com",
+    "phone": "936 873 246",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Anlage von Gärten"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2013,
+    "headlinePt": "Jardinagem em Almeirim",
+    "headlineEn": "Gardening in Almeirim",
+    "headlineDe": "Gartenpflege in Almeirim",
+    "leadPt": "Plantação e manutenção de jardins e espaços verdes. Peça o seu orçamento.",
+    "leadEn": "Planting and maintenance of gardens and green spaces. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Energipax",
+    "city": "Beja",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "energipax@gmail.com",
+    "phone": "284 321 438",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2009,
+    "headlinePt": "Instalações elétricas em Beja",
+    "headlineEn": "Electrical installations in Beja",
+    "headlineDe": "Elektroinstallationen in Beja",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Vigipax",
+    "city": "Beja",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "vigipax@gmail.com",
+    "phone": "284 327 962",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2014,
+    "headlinePt": "Instalações elétricas em Beja",
+    "headlineEn": "Electrical installations in Beja",
+    "headlineDe": "Elektroinstallationen in Beja",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Padrão Semeado",
+    "city": "Beja",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "padraosemeado@gmail.com",
+    "phone": "963 021 443",
+    "items": [
+      {
+        "pt": "Plantação de jardins",
+        "en": "Garden planting",
+        "de": "Anlage von Gärten"
+      },
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2024,
+    "headlinePt": "Jardinagem em Beja",
+    "headlineEn": "Gardening in Beja",
+    "headlineDe": "Gartenpflege in Beja",
+    "leadPt": "Plantação e manutenção de jardins e espaços verdes. Peça o seu orçamento.",
+    "leadEn": "Planting and maintenance of gardens and green spaces. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Sandra Estética & Beleza",
+    "city": "Entroncamento",
+    "category": "Estética",
+    "theme": "beauty",
+    "email": "sandra.estetica.beleza@gmail.com",
+    "phone": "249 715 457",
+    "items": [
+      {
+        "pt": "Tratamentos de estética",
+        "en": "Beauty treatments",
+        "de": "Kosmetikbehandlungen"
+      },
+      {
+        "pt": "Cuidados de beleza",
+        "en": "Beauty care",
+        "de": "Schönheitspflege"
+      },
+      {
+        "pt": "Marcações",
+        "en": "Appointments",
+        "de": "Termine"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Estética e beleza em Entroncamento",
+    "headlineEn": "Beauty treatments in Entroncamento",
+    "headlineDe": "Kosmetik in Entroncamento",
+    "leadPt": "Tratamentos de estética e beleza. Ligue para marcar.",
+    "leadEn": "Beauty treatments. Call to book.",
+    "leadDe": "Kosmetik- und Schönheitsbehandlungen. Rufen Sie an für einen Termin."
+  }
+]
