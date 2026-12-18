@@ -137,6 +137,20 @@ def business_jsonld(lang):
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
 
 
+# Betriebsferien: Hinweis oben auf jeder Seite, verschwindet automatisch nach dem Enddatum
+CLOSED_UNTIL = '2027-01-05'
+CLOSED_MSG = {
+    'de': '<strong>Betriebsferien:</strong> Die Werkstatt ist vom 21.12.2026 bis 04.01.2027 geschlossen. Online-Bestellungen und Nachrichten bearbeiten wir danach. Frohe Weihnachten!',
+    'en': '<strong>Holiday closure:</strong> The workshop is closed from 21 Dec 2026 to 4 Jan 2027. We will handle online orders and messages after that. Merry Christmas!',
+    'pt': '<strong>Férias:</strong> A oficina está encerrada de 21/12/2026 a 04/01/2027. Encomendas online e mensagens serão tratadas depois. Feliz Natal!',
+}
+
+
+def closed_banner(lang):
+    return (f'<div class="closed-banner" id="closed-banner"><div class="wrap">{CLOSED_MSG[lang]}</div></div>'
+            f'<script>if(new Date()>=new Date("{CLOSED_UNTIL}T00:00:00"))document.getElementById("closed-banner").remove();</script>')
+
+
 def page(key, lang, title, desc, body):
     L = T[lang]
     nav = ''.join(f'<li><a href="{url(k, lang)}">{n}</a></li>' for k, n in zip(NAV_KEYS, L['nav']))
@@ -174,6 +188,7 @@ def page(key, lang, title, desc, body):
   <a href="mailto:{MAIL}">{MAIL}</a>
   <span class="langs">{switch}</span>
 </div></div>
+{closed_banner(lang)}
 <header class="site"><div class="wrap">
   <a class="brand" href="{url('home', lang)}">{LOGO}<span><b>Castelo Motorhomes</b><small>{L['tagline']}</small></span></a>
   <div class="head-actions">
@@ -641,17 +656,17 @@ def hours(lang):
         eye='Öffnungszeiten', h1='Wann wir für Sie da sind', lead='Kommen Sie während der Öffnungszeiten vorbei – für größere Reparaturen und Einbauten vereinbaren Sie am besten einen Termin.',
         tz='Zeiten in portugiesischer Ortszeit.', a_h='Terminvereinbarung',
         a_p='Für größere Reparaturen und Einbauten empfehlen wir einen Termin, damit Sie nicht warten müssen. Buchen Sie ihn bequem online – wir bestätigen ihn per E-Mail. Oder rufen Sie an bzw. schreiben Sie per WhatsApp.',
-        f_h='Feiertage &amp; Betriebsurlaub', f_p='An portugiesischen Feiertagen und über Weihnachten/Neujahr ist die Werkstatt geschlossen. Die genauen Tage stehen rechtzeitig hier.'),
+        f_h='Feiertage &amp; Betriebsurlaub', f_p='An portugiesischen Feiertagen und über Weihnachten/Neujahr ist die Werkstatt geschlossen. <strong>Betriebsferien: 21.12.2026 bis 04.01.2027.</strong>'),
     'en': dict(title='Opening hours', desc='Opening hours of the Castelo Motorhomes workshop in Pêra, Algarve: Monday to Thursday 10:00–17:00, Friday 10:00–13:00.',
         eye='Opening hours', h1='When we are here for you', lead='Drop in during our opening hours – for larger repairs and installations it is best to book an appointment.',
         tz='Times are Portuguese local time.', a_h='Appointments',
         a_p='For larger repairs and installations we recommend booking an appointment so you do not have to wait. Book it online – we confirm by email. Or call us or send a WhatsApp message.',
-        f_h='Public holidays &amp; closures', f_p='The workshop is closed on Portuguese public holidays and over Christmas/New Year. The exact dates will be posted here in good time.'),
+        f_h='Public holidays &amp; closures', f_p='The workshop is closed on Portuguese public holidays and over Christmas/New Year. <strong>Holiday closure: 21 Dec 2026 to 4 Jan 2027.</strong>'),
     'pt': dict(title='Horário', desc='Horário da oficina Castelo Motorhomes em Pêra, Algarve: segunda a quinta das 10h às 17h, sexta das 10h às 13h.',
         eye='Horário', h1='Quando estamos disponíveis', lead='Visite-nos dentro do horário – para reparações e instalações maiores, o melhor é fazer marcação.',
         tz='Horário de Portugal continental.', a_h='Marcações',
         a_p='Para reparações e instalações maiores recomendamos marcação, para não ter de esperar. Marque online – confirmamos por e-mail. Ou ligue-nos ou envie uma mensagem por WhatsApp.',
-        f_h='Feriados &amp; férias', f_p='A oficina está encerrada nos feriados nacionais e no Natal/Ano Novo. As datas exatas serão publicadas aqui com antecedência.'),
+        f_h='Feriados &amp; férias', f_p='A oficina está encerrada nos feriados nacionais e no Natal/Ano Novo. <strong>Férias: 21/12/2026 a 04/01/2027.</strong>'),
     }[lang]
     body = hero(lang, 'hero-zeiten', C['eye'], C['h1'], C['lead']) + f'''
 <section class="block"><div class="wrap grid c2">
