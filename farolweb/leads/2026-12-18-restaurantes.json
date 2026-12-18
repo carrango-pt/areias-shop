@@ -1,0 +1,195 @@
+[
+ {
+  "name": "Temos Pena",
+  "city": "Paredes",
+  "address": "Travessa do Casal, 40, Madalena",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "temospenarestaurante@gmail.com",
+  "phone": "910 712 698",
+  "headlinePt": "Bem-vindo à nossa mesa em Paredes",
+  "headlineEn": "Welcome to our table in Paredes",
+  "headlineDe": "Willkommen an unserem Tisch in Paredes",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Carne e peixe grelhados na brasa",
+    "en": "Meat and fish grilled over charcoal",
+    "de": "Fleisch und Fisch vom Holzkohlegrill"
+   },
+   {
+    "pt": "Assados no forno a lenha",
+    "en": "Roasts from the wood-fired oven",
+    "de": "Braten aus dem Holzofen"
+   }
+  ]
+ },
+ {
+  "name": "Taberna do Careca",
+  "city": "Cête",
+  "address": "Rua do Engenho Velho, 252",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "tabernadocareca12@gmail.com",
+  "phone": "223 291 861",
+  "headlinePt": "Bem-vindo à nossa mesa em Cête",
+  "headlineEn": "Welcome to our table in Cête",
+  "headlineDe": "Willkommen an unserem Tisch in Cête",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Gastronomia regional",
+    "en": "Regional cooking",
+    "de": "Regionale Küche"
+   },
+   {
+    "pt": "Vinho verde",
+    "en": "Vinho verde (green wine)",
+    "de": "Vinho Verde"
+   }
+  ]
+ },
+ {
+  "name": "O Rei",
+  "city": "Mouriz",
+  "address": "Rua Central de Mouriz, 680",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restauranteorei@gmail.com",
+  "phone": "255 781 798",
+  "headlinePt": "Bem-vindo à nossa mesa em Mouriz",
+  "headlineEn": "Welcome to our table in Mouriz",
+  "headlineDe": "Willkommen an unserem Tisch in Mouriz",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Cozidos",
+    "en": "Portuguese stews (cozidos)",
+    "de": "Portugiesische Eintöpfe (Cozidos)"
+   },
+   {
+    "pt": "Grelhados",
+    "en": "Grilled dishes",
+    "de": "Gegrilltes"
+   }
+  ]
+ },
+ {
+  "name": "Mota Grill",
+  "city": "Fervença",
+  "address": "Rua dos Bombeiros, Mota",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "motagril@gmail.com",
+  "phone": "255 482 069",
+  "headlinePt": "Bem-vindo à nossa mesa em Fervença",
+  "headlineEn": "Welcome to our table in Fervença",
+  "headlineDe": "Willkommen an unserem Tisch in Fervença",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Bar do Rio",
+  "city": "Castelo de Paiva",
+  "address": "Praia do Castelo, Fornos",
+  "category": "Bar e restaurante",
+  "theme": "restaurant",
+  "email": "bardoriocastelo@gmail.com",
+  "phone": "934 374 846",
+  "headlinePt": "Bem-vindo à nossa mesa em Castelo de Paiva",
+  "headlineEn": "Welcome to our table in Castelo de Paiva",
+  "headlineDe": "Willkommen an unserem Tisch in Castelo de Paiva",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "3 Gerações",
+  "city": "Ribeira de Pena",
+  "address": "Rua da Carvalhinha, nº 3, Portela de Santa Eulália",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "3geracoes.pena@gmail.com",
+  "phone": "259 107 064",
+  "headlinePt": "Bem-vindo à nossa mesa em Ribeira de Pena",
+  "headlineEn": "Welcome to our table in Ribeira de Pena",
+  "headlineDe": "Willkommen an unserem Tisch in Ribeira de Pena",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante Cidade Nova",
+  "city": "Valpaços",
+  "address": "Av. Eng. Adelino Amaro da Costa, n.º 4",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantecidadenova@gmail.com",
+  "phone": "934 030 529",
+  "headlinePt": "Bem-vindo à nossa mesa em Valpaços",
+  "headlineEn": "Welcome to our table in Valpaços",
+  "headlineDe": "Willkommen an unserem Tisch in Valpaços",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Casa de Pasto Reis",
+  "city": "Fafe",
+  "address": "Rua Visconde Moreira de Rei, n.º 319",
+  "category": "Casa de pasto",
+  "theme": "restaurant",
+  "email": "geral.casadepastoreis@gmail.com",
+  "phone": "253 598 542",
+  "headlinePt": "Bem-vindo à nossa mesa em Fafe",
+  "headlineEn": "Welcome to our table in Fafe",
+  "headlineDe": "Willkommen an unserem Tisch in Fafe",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Taberna O Manhoso",
+  "city": "Tamel S. Veríssimo",
+  "address": "Avenida das Pontes, nº 264",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "taberna.omanhoso@gmail.com",
+  "phone": "253 071 820",
+  "headlinePt": "Bem-vindo à nossa mesa em Tamel S. Veríssimo",
+  "headlineEn": "Welcome to our table in Tamel S. Veríssimo",
+  "headlineDe": "Willkommen an unserem Tisch in Tamel S. Veríssimo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Restaurante O Lourenço",
+  "city": "Touça",
+  "address": "EN 222, n.º 74",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "olourenco.restaurante@gmail.com",
+  "phone": "279 788 028",
+  "headlinePt": "Bem-vindo à nossa mesa em Touça",
+  "headlineEn": "Welcome to our table in Touça",
+  "headlineDe": "Willkommen an unserem Tisch in Touça",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
