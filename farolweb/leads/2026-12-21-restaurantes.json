@@ -1,0 +1,185 @@
+[
+ {
+  "name": "Solar do Vez",
+  "city": "Arcos de Valdevez",
+  "address": "Rua Soares Pereira, 46",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "solardovez@gmail.com",
+  "phone": "258 119 385",
+  "headlinePt": "Bem-vindo à nossa mesa em Arcos de Valdevez",
+  "headlineEn": "Welcome to our table in Arcos de Valdevez",
+  "headlineDe": "Willkommen an unserem Tisch in Arcos de Valdevez",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Canastra",
+  "city": "Espinho",
+  "address": "Rua 16, n.º 42",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restcanastra@gmail.com",
+  "phone": "227 340 347",
+  "headlinePt": "Bem-vindo à nossa mesa em Espinho",
+  "headlineEn": "Welcome to our table in Espinho",
+  "headlineDe": "Willkommen an unserem Tisch in Espinho",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Tasca da Maria",
+  "city": "Espinho",
+  "address": "Rua 2, n.º 1119",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "tasca.da.maria@gmail.com",
+  "phone": "227 325 061",
+  "headlinePt": "Bem-vindo à nossa mesa em Espinho",
+  "headlineEn": "Welcome to our table in Espinho",
+  "headlineDe": "Willkommen an unserem Tisch in Espinho",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "A Rival",
+  "city": "Ferreiros",
+  "address": "Rua Marques Rêgo, nº 2",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantearival@gmail.com",
+  "phone": "253 993 247",
+  "headlinePt": "Bem-vindo à nossa mesa em Ferreiros",
+  "headlineEn": "Welcome to our table in Ferreiros",
+  "headlineDe": "Willkommen an unserem Tisch in Ferreiros",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Lagar do Nicolau",
+  "city": "Azinhoso",
+  "address": "Rua do Passo, n.º 63",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "lagar.nicolau@gmail.com",
+  "phone": "279 348 273",
+  "headlinePt": "Bem-vindo à nossa mesa em Azinhoso",
+  "headlineEn": "Welcome to our table in Azinhoso",
+  "headlineDe": "Willkommen an unserem Tisch in Azinhoso",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Nantilde",
+  "city": "Tuías",
+  "address": "Av. Manuel Pereira Soares, 267",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "nantilderestauranteresidencial@gmail.com",
+  "phone": "255 522 507",
+  "headlinePt": "Bem-vindo à nossa mesa em Tuías",
+  "headlineEn": "Welcome to our table in Tuías",
+  "headlineDe": "Willkommen an unserem Tisch in Tuías",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Anho assado com arroz de forno",
+    "en": "Roast lamb with oven-baked rice",
+    "de": "Lammbraten mit Ofenreis"
+   }
+  ]
+ },
+ {
+  "name": "Tasquinha da Calçada",
+  "city": "Torno",
+  "address": "Avenida Sra Aparecida, 1288, R/C",
+  "category": "Tasquinha",
+  "theme": "restaurant",
+  "email": "tasquinhadacalcada@sapo.pt",
+  "phone": "255 821 315",
+  "headlinePt": "Bem-vindo à nossa mesa em Torno",
+  "headlineEn": "Welcome to our table in Torno",
+  "headlineDe": "Willkommen an unserem Tisch in Torno",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Petiscos regionais",
+    "en": "Regional small plates (petiscos)",
+    "de": "Regionale Häppchen (Petiscos)"
+   }
+  ]
+ },
+ {
+  "name": "Solar de Ferreira",
+  "city": "Ferreira",
+  "address": "Travessa de Samonde, 106",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "solardeferreira@gmail.com",
+  "phone": "255 865 506",
+  "headlinePt": "Bem-vindo à nossa mesa em Ferreira",
+  "headlineEn": "Welcome to our table in Ferreira",
+  "headlineDe": "Willkommen an unserem Tisch in Ferreira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Gastronomia regional",
+    "en": "Regional cooking",
+    "de": "Regionale Küche"
+   },
+   {
+    "pt": "Garrafeira diversificada",
+    "en": "A varied wine cellar",
+    "de": "Vielfältiger Weinkeller"
+   }
+  ]
+ },
+ {
+  "name": "A Ver o Douro",
+  "city": "Paços de Gaiolo",
+  "address": "Rua do Barreiro, 617",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "averodouro@gmail.com",
+  "phone": "961 877 738",
+  "headlinePt": "Bem-vindo à nossa mesa em Paços de Gaiolo",
+  "headlineEn": "Welcome to our table in Paços de Gaiolo",
+  "headlineDe": "Willkommen an unserem Tisch in Paços de Gaiolo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "À da Maria",
+  "city": "Avis",
+  "address": "Rua do Alto de São Sebastião, 11",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "adamaria.avis@gmail.com",
+  "phone": "962 550 871",
+  "headlinePt": "Bem-vindo à nossa mesa em Avis",
+  "headlineEn": "Welcome to our table in Avis",
+  "headlineDe": "Willkommen an unserem Tisch in Avis",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
