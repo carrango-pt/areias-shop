@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Filjardim",
+    "city": "Leiria",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "filjardim@sapo.pt",
+    "phone": "244 744 038",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Espaços verdes",
+        "en": "Green spaces",
+        "de": "Grünanlagen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Jardinagem em Leiria",
+    "headlineEn": "Gardening in Leiria",
+    "headlineDe": "Gartenpflege in Leiria",
+    "leadPt": "Manutenção de jardins e espaços verdes para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden and green space maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Pflege von Gärten und Grünanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Egifercor",
+    "city": "Leiria",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "egifercor@sapo.pt",
+    "phone": "244 733 267",
+    "items": [
+      {
+        "pt": "Pintura de interiores",
+        "en": "Interior painting",
+        "de": "Innenanstrich"
+      },
+      {
+        "pt": "Pintura de exteriores",
+        "en": "Exterior painting",
+        "de": "Außenanstrich"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Pintura em Leiria",
+    "headlineEn": "Painting & decorating in Leiria",
+    "headlineDe": "Malerarbeiten in Leiria",
+    "leadPt": "Pintura de interiores e exteriores para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Interior and exterior painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Innen- und Außenanstrich für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Climagrande",
+    "city": "Marinha Grande",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "climagrande@gmail.com",
+    "phone": "244 561 839",
+    "items": [
+      {
+        "pt": "Ar condicionado",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2012,
+    "headlinePt": "Climatização em Marinha Grande",
+    "headlineEn": "Heating & cooling in Marinha Grande",
+    "headlineDe": "Klimatechnik in Marinha Grande",
+    "leadPt": "Instalação de sistemas de climatização e ventilação para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Installation of air conditioning and ventilation systems for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klima- und Lüftungsanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Marinhaguas",
+    "city": "Marinha Grande",
+    "category": "Canalização",
+    "theme": "home",
+    "email": "marinhaguas@sapo.pt",
+    "phone": "244 553 403",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Redes de água",
+        "en": "Water systems",
+        "de": "Wasserleitungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Canalização em Marinha Grande",
+    "headlineEn": "Plumbing in Marinha Grande",
+    "headlineDe": "Sanitärinstallationen in Marinha Grande",
+    "leadPt": "Instalação de canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installations for homes and businesses. Call for a quote.",
+    "leadDe": "Sanitärinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Limpvadi",
+    "city": "Coimbra",
+    "category": "Limpezas",
+    "theme": "home",
+    "email": "limpvadi@hotmail.com",
+    "phone": "239 055 509",
+    "items": [
+      {
+        "pt": "Limpeza de casas",
+        "en": "Home cleaning",
+        "de": "Wohnungsreinigung"
+      },
+      {
+        "pt": "Limpeza de empresas",
+        "en": "Office cleaning",
+        "de": "Büroreinigung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Serviços de limpeza em Coimbra",
+    "headlineEn": "Cleaning services in Coimbra",
+    "headlineDe": "Reinigungsservice in Coimbra",
+    "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+    "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+    "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+  },
+  {
+    "name": "Electroanaguéis",
+    "city": "Coimbra",
+    "category": "Eletricidade e canalização",
+    "theme": "home",
+    "email": "electroanagueis@sapo.pt",
+    "phone": "239 932 415",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1997,
+    "headlinePt": "Eletricidade e canalização em Coimbra",
+    "headlineEn": "Electrical & plumbing in Coimbra",
+    "headlineDe": "Elektro & Sanitär in Coimbra",
+    "leadPt": "Instalações de eletricidade e canalização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical and plumbing installations for homes and businesses. Call for a quote.",
+    "leadDe": "Elektro- und Sanitärinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Egiventila",
+    "city": "Guarda",
+    "category": "Canalização e ventilação",
+    "theme": "home",
+    "email": "egiventila@gmail.com",
+    "phone": "271 223 449",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Ventilação",
+        "en": "Ventilation",
+        "de": "Lüftung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2013,
+    "headlinePt": "Canalização e ventilação na Guarda",
+    "headlineEn": "Plumbing & ventilation in Guarda",
+    "headlineDe": "Sanitär & Lüftung in Guarda",
+    "leadPt": "Instalação de canalizações e ventilação para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing and ventilation installations for homes and businesses. Call for a quote.",
+    "leadDe": "Sanitär- und Lüftungsinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Electro Central do Fundão",
+    "city": "Fundão",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "electrocentralfundao@gmail.com",
+    "phone": "275 751 926",
+    "items": [
+      {
+        "pt": "Instalações novas",
+        "en": "New installations",
+        "de": "Neuinstallationen"
+      },
+      {
+        "pt": "Manutenção",
+        "en": "Maintenance",
+        "de": "Wartung"
+      },
+      {
+        "pt": "Reparações",
+        "en": "Repairs",
+        "de": "Reparaturen"
+      }
+    ],
+    "since": 2004,
+    "headlinePt": "Instalações elétricas no Fundão",
+    "headlineEn": "Electrical installations in Fundão",
+    "headlineDe": "Elektroinstallationen in Fundão",
+    "leadPt": "Montagem, manutenção e reparação de instalações elétricas para casas e empresas.",
+    "leadEn": "Installation, maintenance and repair of electrical systems for homes and businesses.",
+    "leadDe": "Installation, Wartung und Reparatur von Elektroanlagen für Haus und Betrieb."
+  },
+  {
+    "name": "Elvasclima",
+    "city": "Elvas",
+    "category": "Climatização e refrigeração",
+    "theme": "home",
+    "email": "elvasclima@sapo.pt",
+    "phone": "268 629 872",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Heating & cooling",
+        "de": "Klimatechnik"
+      },
+      {
+        "pt": "Reparação de equipamentos de refrigeração",
+        "en": "Refrigeration equipment repair",
+        "de": "Reparatur von Kälteanlagen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Climatização e refrigeração em Elvas",
+    "headlineEn": "Heating, cooling & refrigeration in Elvas",
+    "headlineDe": "Klima- & Kältetechnik in Elvas",
+    "leadPt": "Instalação de climatização e reparação de equipamentos de refrigeração para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Heating and cooling installation and refrigeration equipment repair for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen und Reparatur von Kälteanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Em Nome da Água",
+    "city": "Vila Nova de Milfontes",
+    "category": "Canalização",
+    "theme": "home",
+    "email": "emnomedaagua@gmail.com",
+    "phone": "917 328 645",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallationen"
+      },
+      {
+        "pt": "Redes de água",
+        "en": "Water systems",
+        "de": "Wasserleitungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Canalização em Vila Nova de Milfontes",
+    "headlineEn": "Plumbing in Vila Nova de Milfontes",
+    "headlineDe": "Sanitärinstallationen in Vila Nova de Milfontes",
+    "leadPt": "Instalação de canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installations for homes and businesses. Call for a quote.",
+    "leadDe": "Sanitärinstallationen für Privat und Gewerbe. Rufen Sie an für ein Angebot."
+  }
+]
