@@ -1,0 +1,210 @@
+[
+ {
+  "name": "A Grelha",
+  "city": "Arganil",
+  "address": "Largo Padre Manuel Vasconcelos, n.º 17",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurante-a-grelha@hotmail.com",
+  "phone": "235 208 867",
+  "headlinePt": "Bem-vindo à nossa mesa em Arganil",
+  "headlineEn": "Welcome to our table in Arganil",
+  "headlineDe": "Willkommen an unserem Tisch in Arganil",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Grelhados no carvão",
+    "en": "Charcoal grills",
+    "de": "Holzkohlegegrilltes"
+   },
+   {
+    "pt": "Chanfana com cabrito",
+    "en": "Chanfana (slow-cooked goat in red wine)",
+    "de": "Chanfana (Ziegenschmorbraten in Rotwein)"
+   },
+   {
+    "pt": "Cozido à portuguesa",
+    "en": "Portuguese boiled meat and vegetable stew",
+    "de": "Portugiesischer Fleisch-Gemüse-Eintopf (Cozido)"
+   }
+  ]
+ },
+ {
+  "name": "Casa Dona Alzira",
+  "city": "Portela da Cerdeira",
+  "address": "Rua Principal, n.º 3",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "casadonaalzira.cerdeira@gmail.com",
+  "phone": "235 729 100",
+  "headlinePt": "Bem-vindo à nossa mesa em Portela da Cerdeira",
+  "headlineEn": "Welcome to our table in Portela da Cerdeira",
+  "headlineDe": "Willkommen an unserem Tisch in Portela da Cerdeira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Bacalhau à D. Alzira",
+    "en": "Codfish D. Alzira style",
+    "de": "Kabeljau nach Art von D. Alzira"
+   },
+   {
+    "pt": "Chanfana",
+    "en": "Chanfana (slow-cooked goat in red wine)",
+    "de": "Chanfana (Ziegenschmorbraten in Rotwein)"
+   },
+   {
+    "pt": "Arroz de cabidela de galinha",
+    "en": "Chicken cabidela rice",
+    "de": "Hühnerreis Cabidela-Art"
+   },
+   {
+    "pt": "Arroz de pato",
+    "en": "Duck rice",
+    "de": "Entenreis"
+   }
+  ]
+ },
+ {
+  "name": "Serra na Boca",
+  "city": "Monte Frio",
+  "address": "Largo da Comissão de Melhoramentos de Monte Frio",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restauranteserranaboca@gmail.com",
+  "phone": "917 947 499",
+  "headlinePt": "Bem-vindo à nossa mesa em Monte Frio",
+  "headlineEn": "Welcome to our table in Monte Frio",
+  "headlineDe": "Willkommen an unserem Tisch in Monte Frio",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "PestiscAki",
+  "city": "Montemor-o-Novo",
+  "address": "Rua de Aviz, n.º 50",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "petiscaki@gmail.com",
+  "phone": "266 893 028",
+  "headlinePt": "Bem-vindo à nossa mesa em Montemor-o-Novo",
+  "headlineEn": "Welcome to our table in Montemor-o-Novo",
+  "headlineDe": "Willkommen an unserem Tisch in Montemor-o-Novo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Tasquinha Marialva",
+  "city": "Montemor-o-Novo",
+  "address": "Rua Horta do Goivo, n.º 17",
+  "category": "Tasquinha",
+  "theme": "restaurant",
+  "email": "tasquinhamarialva@gmail.com",
+  "phone": "266 877 445",
+  "headlinePt": "Bem-vindo à nossa mesa em Montemor-o-Novo",
+  "headlineEn": "Welcome to our table in Montemor-o-Novo",
+  "headlineDe": "Willkommen an unserem Tisch in Montemor-o-Novo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Taberna do Ferrador",
+  "city": "Pedrógão Grande",
+  "address": "Rua da Nogueira",
+  "category": "Taberna",
+  "theme": "restaurant",
+  "email": "tabernadoferrador@hotmail.com",
+  "phone": "236 486 034",
+  "headlinePt": "Bem-vindo à nossa mesa em Pedrógão Grande",
+  "headlineEn": "Welcome to our table in Pedrógão Grande",
+  "headlineDe": "Willkommen an unserem Tisch in Pedrógão Grande",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Sabores da Avenida",
+  "city": "Ansião",
+  "address": "Av. Dr. Vítor Faveiro, n.º 278",
+  "category": "Restaurante familiar",
+  "theme": "restaurant",
+  "email": "saboresdaavenida@gmail.com",
+  "phone": "916 203 724",
+  "headlinePt": "Bem-vindo à nossa mesa em Ansião",
+  "headlineEn": "Welcome to our table in Ansião",
+  "headlineDe": "Willkommen an unserem Tisch in Ansião",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Pérola – O Gandin",
+  "city": "Avelar",
+  "address": "Pontão",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "cafeperolaogandin@gmail.com",
+  "phone": "236 621 231",
+  "headlinePt": "Bem-vindo à nossa mesa em Avelar",
+  "headlineEn": "Welcome to our table in Avelar",
+  "headlineDe": "Willkommen an unserem Tisch in Avelar",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Bacalhau à Pérola",
+    "en": "Codfish Pérola style",
+    "de": "Kabeljau nach Art des Hauses (Pérola)"
+   },
+   {
+    "pt": "Bife à cortador",
+    "en": "Butcher-style steak",
+    "de": "Steak nach Metzgerart"
+   }
+  ]
+ },
+ {
+  "name": "Bistrô Mau Maria",
+  "city": "Ansião",
+  "address": "Rua Manuel Melo, s/n",
+  "category": "Petisqueira",
+  "theme": "restaurant",
+  "email": "maumaria.geral@hotmail.com",
+  "phone": "236 673 191",
+  "headlinePt": "Bem-vindo à nossa mesa em Ansião",
+  "headlineEn": "Welcome to our table in Ansião",
+  "headlineDe": "Willkommen an unserem Tisch in Ansião",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Central",
+  "city": "Vieira do Minho",
+  "address": "Praça Guilherme de Abreu, n.º 19",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "geral.ocentral@gmail.com",
+  "phone": "253 647 179",
+  "headlinePt": "Bem-vindo à nossa mesa em Vieira do Minho",
+  "headlineEn": "Welcome to our table in Vieira do Minho",
+  "headlineDe": "Willkommen an unserem Tisch in Vieira do Minho",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
