@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Atualáguas",
+    "city": "Sines",
+    "category": "Canalização",
+    "theme": "home",
+    "email": "atualaguas@gmail.com",
+    "phone": "965 830 919",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallation"
+      },
+      {
+        "pt": "Redes de água",
+        "en": "Water systems",
+        "de": "Wasserleitungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2016,
+    "headlinePt": "Canalização em Sines",
+    "headlineEn": "Plumbing in Sines",
+    "headlineDe": "Sanitärinstallation in Sines",
+    "leadPt": "Instalação de canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Sanitärinstallation für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Decorlitoral",
+    "city": "Sines",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "decorlitoral@gmail.com",
+    "phone": "269 633 135",
+    "items": [
+      {
+        "pt": "Carpintaria",
+        "en": "Carpentry",
+        "de": "Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window and door frames",
+        "de": "Fenster und Türen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Carpintaria e caixilharia em Sines",
+    "headlineEn": "Carpentry & frames in Sines",
+    "headlineDe": "Tischlerarbeiten in Sines",
+    "leadPt": "Montagem de trabalhos de carpintaria e caixilharia para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Carpentry and window/door frame fitting for homes and businesses. Ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten, Fenstern und Türen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Sudopinta",
+    "city": "Vila Nova de Santo André",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "sudopinta@gmail.com",
+    "phone": "269 751 092",
+    "items": [
+      {
+        "pt": "Pinturas decorativas",
+        "en": "Decorative painting",
+        "de": "Dekorative Malerarbeiten"
+      },
+      {
+        "pt": "Revestimentos",
+        "en": "Wall coatings",
+        "de": "Wandbeschichtungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2004,
+    "headlinePt": "Pintura em Vila Nova de Santo André",
+    "headlineEn": "Painting & decorating in Vila Nova de Santo André",
+    "headlineDe": "Malerarbeiten in Vila Nova de Santo André",
+    "leadPt": "Revestimentos e pinturas decorativas para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Wall coatings and decorative painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Wandbeschichtungen und dekorative Malerarbeiten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Electro Limão",
+    "city": "Santiago do Cacém",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "electrolimao@gmail.com",
+    "phone": "269 810 303",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2005,
+    "headlinePt": "Instalações elétricas em Santiago do Cacém",
+    "headlineEn": "Electrical installations in Santiago do Cacém",
+    "headlineDe": "Elektroinstallationen in Santiago do Cacém",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Pecsado",
+    "city": "Grândola",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "pecsado@sapo.pt",
+    "phone": "269 441 297",
+    "items": [
+      {
+        "pt": "Carpintaria",
+        "en": "Carpentry",
+        "de": "Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window and door frames",
+        "de": "Fenster und Türen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Carpintaria e caixilharia em Grândola",
+    "headlineEn": "Carpentry & frames in Grândola",
+    "headlineDe": "Tischlerarbeiten in Grândola",
+    "leadPt": "Montagem de trabalhos de carpintaria e caixilharia para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Carpentry and window/door frame fitting for homes and businesses. Ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten, Fenstern und Türen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Nítidapaisagem",
+    "city": "Grândola",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "nitidapaisagem@gmail.com",
+    "phone": "918 742 754",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Espaços verdes",
+        "en": "Green spaces",
+        "de": "Grünanlagen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2018,
+    "headlinePt": "Jardinagem em Grândola",
+    "headlineEn": "Gardening in Grândola",
+    "headlineDe": "Gartenpflege in Grândola",
+    "leadPt": "Manutenção de jardins e espaços verdes para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden and green space maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Pflege von Gärten und Grünanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Instalbeira",
+    "city": "Seia",
+    "category": "Redes de gás e climatização",
+    "theme": "home",
+    "email": "instalbeira@sapo.pt",
+    "phone": "917 567 864",
+    "items": [
+      {
+        "pt": "Redes de gás",
+        "en": "Gas installations",
+        "de": "Gasinstallationen"
+      },
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimatechnik"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1999,
+    "headlinePt": "Redes de gás e climatização em Seia",
+    "headlineEn": "Gas & air conditioning in Seia",
+    "headlineDe": "Gas- und Klimatechnik in Seia",
+    "leadPt": "Instalação de redes de gás e climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Gas and air conditioning installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Gas- und Klimainstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Noguiclima",
+    "city": "Seia",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "noguiclima@hotmail.com",
+    "phone": "238 606 213",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2011,
+    "headlinePt": "Instalações elétricas em Seia",
+    "headlineEn": "Electrical installations in Seia",
+    "headlineDe": "Elektroinstallationen in Seia",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Pires & Salpico",
+    "city": "Portalegre",
+    "category": "Canalização",
+    "theme": "home",
+    "email": "piresesalpico@gmail.com",
+    "phone": "914 359 755",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallation"
+      },
+      {
+        "pt": "Redes de água",
+        "en": "Water systems",
+        "de": "Wasserleitungen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2015,
+    "headlinePt": "Canalização em Portalegre",
+    "headlineEn": "Plumbing in Portalegre",
+    "headlineDe": "Sanitärinstallation in Portalegre",
+    "leadPt": "Instalação de canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Sanitärinstallation für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Almeida & Isabel",
+    "city": "Mangualde",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "almeida.isabel.lda@gmail.com",
+    "phone": "232 611 185",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Instalações elétricas em Mangualde",
+    "headlineEn": "Electrical installations in Mangualde",
+    "headlineDe": "Elektroinstallationen in Mangualde",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  }
+]
