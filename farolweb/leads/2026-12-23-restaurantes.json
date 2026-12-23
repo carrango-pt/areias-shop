@@ -1,0 +1,254 @@
+[
+ {
+  "name": "Moby's Bar",
+  "city": "Sinde",
+  "address": "Est. Nacional 337, n.º 1258",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "geral.mobys@gmail.com",
+  "phone": "966 990 069",
+  "headlinePt": "Bem-vindo à nossa mesa em Sinde",
+  "headlineEn": "Welcome to our table in Sinde",
+  "headlineDe": "Willkommen an unserem Tisch in Sinde",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Bacalhau à casa",
+    "en": "House-style codfish",
+    "de": "Kabeljau nach Art des Hauses"
+   },
+   {
+    "pt": "Bife à casa",
+    "en": "House-style steak",
+    "de": "Steak nach Art des Hauses"
+   },
+   {
+    "pt": "Chanfana de vitela",
+    "en": "Veal chanfana (slow-cooked in red wine)",
+    "de": "Kalbs-Chanfana (in Rotwein geschmort)"
+   }
+  ]
+ },
+ {
+  "name": "Verdelhão",
+  "city": "Tábua",
+  "address": "Rua da Indústria, n.º 35",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "verdelhao2018@hotmail.com",
+  "phone": "235 010 602",
+  "headlinePt": "Bem-vindo à nossa mesa em Tábua",
+  "headlineEn": "Welcome to our table in Tábua",
+  "headlineDe": "Willkommen an unserem Tisch in Tábua",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Comida tradicional",
+    "en": "Traditional food",
+    "de": "Traditionelle Küche"
+   }
+  ]
+ },
+ {
+  "name": "Villa Midonis",
+  "city": "Midões",
+  "address": "Rua do Cemitério",
+  "category": "Petiscos e tapas",
+  "theme": "restaurant",
+  "email": "villamidonis2025@gmail.com",
+  "phone": "966 453 176",
+  "headlinePt": "Bem-vindo à nossa mesa em Midões",
+  "headlineEn": "Welcome to our table in Midões",
+  "headlineDe": "Willkommen an unserem Tisch in Midões",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Cabrito assado",
+    "en": "Roast kid goat",
+    "de": "Zickleinbraten"
+   },
+   {
+    "pt": "Chanfana",
+    "en": "Chanfana (slow-cooked goat in red wine)",
+    "de": "Chanfana (Ziegenschmorbraten in Rotwein)"
+   }
+  ]
+ },
+ {
+  "name": "O Refúgio",
+  "city": "Carapinha",
+  "address": "Rua Principal, n.º 490",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restau.refugio@gmail.com",
+  "phone": "235 713 735",
+  "headlinePt": "Bem-vindo à nossa mesa em Carapinha",
+  "headlineEn": "Welcome to our table in Carapinha",
+  "headlineDe": "Willkommen an unserem Tisch in Carapinha",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Comida tradicional portuguesa",
+    "en": "Traditional Portuguese food",
+    "de": "Traditionelle portugiesische Küche"
+   }
+  ]
+ },
+ {
+  "name": "Manjar de Arouca",
+  "city": "Arouca",
+  "address": "Av. 25 de Abril",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "manjardearouca@gmail.com",
+  "phone": "256 940 070",
+  "headlinePt": "Bem-vindo à nossa mesa em Arouca",
+  "headlineEn": "Welcome to our table in Arouca",
+  "headlineDe": "Willkommen an unserem Tisch in Arouca",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Rabelo",
+  "city": "Cinfães",
+  "address": "Rua Capitão Salgueiro Maia, n.º 136",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restauranteorabelo.restaurante@gmail.com",
+  "phone": "918 432 650",
+  "headlinePt": "Bem-vindo à nossa mesa em Cinfães",
+  "headlineEn": "Welcome to our table in Cinfães",
+  "headlineDe": "Willkommen an unserem Tisch in Cinfães",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Pratos regionais",
+    "en": "Regional dishes",
+    "de": "Regionale Gerichte"
+   }
+  ]
+ },
+ {
+  "name": "Forno da Devesa",
+  "city": "São João da Pesqueira",
+  "address": "Rua da Fonte da Devesa, n.º 6",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "casaregionalofornodadevesa@gmail.com",
+  "phone": "254 484 414",
+  "headlinePt": "Bem-vindo à nossa mesa em São João da Pesqueira",
+  "headlineEn": "Welcome to our table in São João da Pesqueira",
+  "headlineDe": "Willkommen an unserem Tisch in São João da Pesqueira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Sabores de Barroso",
+  "city": "Montalegre",
+  "address": "Rua da Portela, n.º 111",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "saboresdebarroso@gmail.com",
+  "phone": "276 518 231",
+  "headlinePt": "Bem-vindo à nossa mesa em Montalegre",
+  "headlineEn": "Welcome to our table in Montalegre",
+  "headlineDe": "Willkommen an unserem Tisch in Montalegre",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Molhó Bico",
+  "city": "Serpa",
+  "address": "Rua Quente, n.º 1",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "molhobicoserpa@hotmail.com",
+  "phone": "284 549 264",
+  "headlinePt": "Bem-vindo à nossa mesa em Serpa",
+  "headlineEn": "Welcome to our table in Serpa",
+  "headlineDe": "Willkommen an unserem Tisch in Serpa",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Caldo de cação",
+    "en": "Dogfish broth",
+    "de": "Katzenhai-Brühe"
+   },
+   {
+    "pt": "Migas",
+    "en": "Migas (Alentejo bread dish)",
+    "de": "Migas (Alentejo-Brotgericht)"
+   },
+   {
+    "pt": "Ensopado de borrego à pastora",
+    "en": "Shepherd-style lamb stew",
+    "de": "Lammeintopf nach Hirtenart"
+   },
+   {
+    "pt": "Porco preto grelhado",
+    "en": "Grilled black pork",
+    "de": "Gegrilltes Schwarzschwein"
+   },
+   {
+    "pt": "Espargos com ovos",
+    "en": "Wild asparagus with eggs",
+    "de": "Wilder Spargel mit Ei"
+   }
+  ]
+ },
+ {
+  "name": "A Cascata",
+  "city": "Vidigueira",
+  "address": "Largo da Cascata, n.º 6",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurante.cascata@hotmail.com",
+  "phone": "284 434 180",
+  "headlinePt": "Bem-vindo à nossa mesa em Vidigueira",
+  "headlineEn": "Welcome to our table in Vidigueira",
+  "headlineDe": "Willkommen an unserem Tisch in Vidigueira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Sopa de cação",
+    "en": "Dogfish soup",
+    "de": "Katzenhai-Suppe"
+   },
+   {
+    "pt": "Frango à Graça",
+    "en": "Chicken Graça style",
+    "de": "Hähnchen nach Art von Graça"
+   },
+   {
+    "pt": "Ensopado de borrego",
+    "en": "Lamb stew",
+    "de": "Lammeintopf"
+   },
+   {
+    "pt": "Borrego assado",
+    "en": "Roast lamb",
+    "de": "Lammbraten"
+   }
+  ]
+ }
+]
