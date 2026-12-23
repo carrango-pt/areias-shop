@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Maabcor",
+    "city": "Bidoeira de Cima",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "maabcor@hotmail.com",
+    "phone": "244 722 947",
+    "items": [
+      {
+        "pt": "Pinturas",
+        "en": "Painting",
+        "de": "Malerarbeiten"
+      },
+      {
+        "pt": "Decoração",
+        "en": "Decorating",
+        "de": "Dekoration"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Pintura e decoração em Bidoeira de Cima",
+    "headlineEn": "Painting & decorating in Bidoeira de Cima",
+    "headlineDe": "Malerarbeiten und Dekoration in Bidoeira de Cima",
+    "leadPt": "Pintura e decoração para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Painting and decorating for homes and businesses. Ask for a quote.",
+    "leadDe": "Malerarbeiten und Dekoration für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Jardins Duarte",
+    "city": "Souto da Carpalhosa",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "jardinsduarte@sapo.pt",
+    "phone": "244 613 773",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Instalação de jardins",
+        "en": "Garden installation",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Jardinagem em Souto da Carpalhosa",
+    "headlineEn": "Gardening in Souto da Carpalhosa",
+    "headlineDe": "Gartenpflege in Souto da Carpalhosa",
+    "leadPt": "Instalação e manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden installation and maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Lusiobra",
+    "city": "Marinha Grande",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "lusiobra@gmail.com",
+    "phone": "244 560 211",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1992,
+    "headlinePt": "Instalações elétricas em Marinha Grande",
+    "headlineEn": "Electrical installations in Marinha Grande",
+    "headlineDe": "Elektroinstallationen in Marinha Grande",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Aguocanal",
+    "city": "Marinha Grande",
+    "category": "Redes de gás e canalização",
+    "theme": "home",
+    "email": "aguocanal.s@sapo.pt",
+    "phone": "244 567 824",
+    "items": [
+      {
+        "pt": "Redes de gás",
+        "en": "Gas networks",
+        "de": "Gasleitungen"
+      },
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallation"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2000,
+    "headlinePt": "Redes de gás e canalização em Marinha Grande",
+    "headlineEn": "Gas & plumbing in Marinha Grande",
+    "headlineDe": "Gas- und Sanitärinstallation in Marinha Grande",
+    "leadPt": "Instalação de redes de gás e canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Gas network and plumbing installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Gas- und Sanitärinstallation für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Hosagol",
+    "city": "Coimbra",
+    "category": "Estuques e pinturas",
+    "theme": "home",
+    "email": "hosagol@gmail.com",
+    "phone": "963 433 862",
+    "items": [
+      {
+        "pt": "Estuques",
+        "en": "Plastering",
+        "de": "Stuckarbeiten"
+      },
+      {
+        "pt": "Pinturas",
+        "en": "Painting",
+        "de": "Malerarbeiten"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2006,
+    "headlinePt": "Estuques e pinturas em Coimbra",
+    "headlineEn": "Plastering & painting in Coimbra",
+    "headlineDe": "Stuck- und Malerarbeiten in Coimbra",
+    "leadPt": "Estuques e pinturas para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Plastering and painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Stuck- und Malerarbeiten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Climatizações Lourenço Lima",
+    "city": "Guarda",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "climatizacoeslima@sapo.pt",
+    "phone": "271 212 505",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2004,
+    "headlinePt": "Climatização em Guarda",
+    "headlineEn": "Air conditioning in Guarda",
+    "headlineDe": "Klimatechnik in Guarda",
+    "leadPt": "Instalação de climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Gessiduche",
+    "city": "Fundão",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "gessiduche@sapo.pt",
+    "phone": "275 771 388",
+    "items": [
+      {
+        "pt": "Carpintaria",
+        "en": "Carpentry",
+        "de": "Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window and door frames",
+        "de": "Fenster und Türen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Carpintaria e caixilharia em Fundão",
+    "headlineEn": "Carpentry & frames in Fundão",
+    "headlineDe": "Tischlerarbeiten, Fenster und Türen in Fundão",
+    "leadPt": "Montagem de trabalhos de carpintaria e caixilharia para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Carpentry and window/door frame installation for homes and businesses. Ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten, Fenstern und Türen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Biocentelha",
+    "city": "Donas",
+    "category": "Limpa-chaminés e aquecimento",
+    "theme": "home",
+    "email": "biocentelha@gmail.com",
+    "phone": "967 109 833",
+    "items": [
+      {
+        "pt": "Limpeza de chaminés",
+        "en": "Chimney sweeping",
+        "de": "Schornsteinreinigung"
+      },
+      {
+        "pt": "Aquecimento",
+        "en": "Heating",
+        "de": "Heizung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2021,
+    "headlinePt": "Limpa-chaminés e aquecimento em Donas",
+    "headlineEn": "Chimney sweeping & heating in Donas",
+    "headlineDe": "Schornsteinreinigung und Heizung in Donas",
+    "leadPt": "Limpeza de chaminés e aquecimento para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Chimney sweeping and heating for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Schornsteinreinigung und Heizung für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Águas de Aboim",
+    "city": "Vila Boim",
+    "category": "Canalização e climatização",
+    "theme": "home",
+    "email": "aguasdeaboim@hotmail.com",
+    "phone": "962 088 111",
+    "items": [
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallation"
+      },
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimatechnik"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Canalização e climatização em Vila Boim",
+    "headlineEn": "Plumbing & air conditioning in Vila Boim",
+    "headlineDe": "Sanitär- und Klimatechnik in Vila Boim",
+    "leadPt": "Canalizações e climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing and air conditioning for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Sanitär- und Klimainstallation für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Oderelva",
+    "city": "Odemira",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "oderelva@hotmail.com",
+    "phone": "283 386 007",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Instalação de jardins",
+        "en": "Garden installation",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2005,
+    "headlinePt": "Jardinagem em Odemira",
+    "headlineEn": "Gardening in Odemira",
+    "headlineDe": "Gartenpflege in Odemira",
+    "leadPt": "Instalação e manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden installation and maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  }
+]
