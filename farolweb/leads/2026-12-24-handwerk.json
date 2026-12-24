@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Ermiportas",
+    "city": "Ermidas-Sado",
+    "category": "Portas e automatismos",
+    "theme": "home",
+    "email": "ermiportas@gmail.com",
+    "phone": "962 744 114",
+    "items": [
+      {
+        "pt": "Portas",
+        "en": "Doors",
+        "de": "Türen"
+      },
+      {
+        "pt": "Automatismos",
+        "en": "Door automation",
+        "de": "Torantriebe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Portas e automatismos em Ermidas-Sado",
+    "headlineEn": "Doors & automation in Ermidas-Sado",
+    "headlineDe": "Türen und Torantriebe in Ermidas-Sado",
+    "leadPt": "Portas e automatismos para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Doors and door automation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Türen und Torantriebe für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Rolarpinturas",
+    "city": "São Bartolomeu da Serra",
+    "category": "Pintura e isolamentos",
+    "theme": "home",
+    "email": "rolarpinturas@gmail.com",
+    "phone": "269 902 105",
+    "items": [
+      {
+        "pt": "Pinturas",
+        "en": "Painting",
+        "de": "Malerarbeiten"
+      },
+      {
+        "pt": "Isolamentos",
+        "en": "Insulation",
+        "de": "Dämmung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Pintura e isolamentos em São Bartolomeu da Serra",
+    "headlineEn": "Painting & insulation in São Bartolomeu da Serra",
+    "headlineDe": "Malerarbeiten und Dämmung in São Bartolomeu da Serra",
+    "leadPt": "Pinturas e isolamentos para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Painting and insulation for homes and businesses. Ask for a quote.",
+    "leadDe": "Malerarbeiten und Dämmung für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Nunes & Mateus",
+    "city": "Sines",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "nunesemateus@gmail.com",
+    "phone": "269 632 071",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2012,
+    "headlinePt": "Instalações elétricas em Sines",
+    "headlineEn": "Electrical installations in Sines",
+    "headlineDe": "Elektroinstallationen in Sines",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Nelson Moreno",
+    "city": "Sines",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "serralharia_moreno@hotmail.com",
+    "phone": "936 454 564",
+    "items": [
+      {
+        "pt": "Carpintaria",
+        "en": "Carpentry",
+        "de": "Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window and door frames",
+        "de": "Fenster und Türen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2013,
+    "headlinePt": "Carpintaria e caixilharia em Sines",
+    "headlineEn": "Carpentry & frames in Sines",
+    "headlineDe": "Tischlerarbeiten, Fenster und Türen in Sines",
+    "leadPt": "Montagem de trabalhos de carpintaria e caixilharia para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Carpentry and window/door frame installation for homes and businesses. Ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten, Fenstern und Türen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Water Light",
+    "city": "Torrozelo",
+    "category": "Eletricidade e canalização",
+    "theme": "home",
+    "email": "water.light.e.c@gmail.com",
+    "phone": "238 903 681",
+    "items": [
+      {
+        "pt": "Eletricidade",
+        "en": "Electrical work",
+        "de": "Elektroarbeiten"
+      },
+      {
+        "pt": "Canalizações",
+        "en": "Plumbing",
+        "de": "Sanitärinstallation"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Eletricidade e canalização em Torrozelo",
+    "headlineEn": "Electrical & plumbing in Torrozelo",
+    "headlineDe": "Elektro- und Sanitärinstallation in Torrozelo",
+    "leadPt": "Eletricidade e canalizações para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical work and plumbing for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektro- und Sanitärinstallation für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "P.J. Pinto",
+    "city": "Folgosa do Salvador",
+    "category": "Carpintaria",
+    "theme": "home",
+    "email": "carpintariapjpinto@hotmail.com",
+    "phone": "914 263 220",
+    "items": [
+      {
+        "pt": "Carpintaria",
+        "en": "Carpentry",
+        "de": "Tischlerarbeiten"
+      },
+      {
+        "pt": "Montagem",
+        "en": "Installation",
+        "de": "Montage"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2004,
+    "headlinePt": "Carpintaria em Folgosa do Salvador",
+    "headlineEn": "Carpentry in Folgosa do Salvador",
+    "headlineDe": "Tischlerarbeiten in Folgosa do Salvador",
+    "leadPt": "Montagem de trabalhos de carpintaria para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Carpentry installation for homes and businesses. Ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Alenenergy",
+    "city": "Portalegre",
+    "category": "Energias renováveis e eletricidade",
+    "theme": "home",
+    "email": "alenenergy@gmail.com",
+    "phone": "916 821 970",
+    "items": [
+      {
+        "pt": "Energias renováveis",
+        "en": "Renewable energy",
+        "de": "Erneuerbare Energien"
+      },
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2006,
+    "headlinePt": "Energias renováveis e eletricidade em Portalegre",
+    "headlineEn": "Renewable energy & electrical in Portalegre",
+    "headlineDe": "Erneuerbare Energien und Elektro in Portalegre",
+    "leadPt": "Energias renováveis e instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Renewable energy and electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Erneuerbare Energien und Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Sucessajuizado",
+    "city": "Reguengo",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "sucessajuizadolda@gmail.com",
+    "phone": "966 629 229",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Instalação de jardins",
+        "en": "Garden installation",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2021,
+    "headlinePt": "Jardinagem em Reguengo",
+    "headlineEn": "Gardening in Reguengo",
+    "headlineDe": "Gartenpflege in Reguengo",
+    "leadPt": "Instalação e manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden installation and maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Serfontes",
+    "city": "Vila Nova de Milfontes",
+    "category": "Serralharia e instalações elétricas",
+    "theme": "home",
+    "email": "serfontes@gmail.com",
+    "phone": "283 997 067",
+    "items": [
+      {
+        "pt": "Serralharia",
+        "en": "Metalwork",
+        "de": "Schlosserei"
+      },
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Serralharia e instalações elétricas em Vila Nova de Milfontes",
+    "headlineEn": "Metalwork & electrical in Vila Nova de Milfontes",
+    "headlineDe": "Schlosserei und Elektro in Vila Nova de Milfontes",
+    "leadPt": "Serralharia e instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Metalwork and electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Schlosserei und Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Sanitaf",
+    "city": "Coimbra",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "sanitaf@sapo.pt",
+    "phone": "239 431 036",
+    "items": [
+      {
+        "pt": "Instalações especiais",
+        "en": "Special installations",
+        "de": "Sonderinstallationen"
+      },
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Instalações elétricas em Coimbra",
+    "headlineEn": "Electrical installations in Coimbra",
+    "headlineDe": "Elektroinstallationen in Coimbra",
+    "leadPt": "Instalações elétricas e especiais para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical and special installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektro- und Sonderinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  }
+]
