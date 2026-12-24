@@ -1,0 +1,304 @@
+[
+ {
+  "name": "Alecrim",
+  "city": "Chaves",
+  "address": "Rua do Tabolado, n.º 71",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "alecrimaosmolhoschaves@gmail.com",
+  "phone": "968 818 905",
+  "headlinePt": "Bem-vindo à nossa mesa em Chaves",
+  "headlineEn": "Welcome to our table in Chaves",
+  "headlineDe": "Willkommen an unserem Tisch in Chaves",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Convívio",
+  "city": "Carrazeda de Ansiães",
+  "address": "Rua Marechal Carmona, n.º 16",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "o.convivio@gmail.com",
+  "phone": "278 615 169",
+  "headlinePt": "Bem-vindo à nossa mesa em Carrazeda de Ansiães",
+  "headlineEn": "Welcome to our table in Carrazeda de Ansiães",
+  "headlineDe": "Willkommen an unserem Tisch in Carrazeda de Ansiães",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Campo de Tiro",
+  "city": "Sabariz",
+  "address": "Rua da Malheira, n.º 60",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantecampodetiro@hotmail.com",
+  "phone": "917 571 520",
+  "headlinePt": "Bem-vindo à nossa mesa em Sabariz",
+  "headlineEn": "Welcome to our table in Sabariz",
+  "headlineDe": "Willkommen an unserem Tisch in Sabariz",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Primavera",
+  "city": "Campelo",
+  "address": "Rua Abel Ribeiro, n.º 8",
+  "category": "Restaurante regional",
+  "theme": "restaurant",
+  "email": "restauranteprimaverabaiao@hotmail.com",
+  "phone": "255 542 895",
+  "headlinePt": "Bem-vindo à nossa mesa em Campelo",
+  "headlineEn": "Welcome to our table in Campelo",
+  "headlineDe": "Willkommen an unserem Tisch in Campelo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Anho assado com arroz do forno e batatas assadas",
+    "en": "Roast lamb with oven-baked rice and roast potatoes",
+    "de": "Lammbraten mit Ofenreis und Bratkartoffeln"
+   },
+   {
+    "pt": "Costeleta de vitela na brasa",
+    "en": "Charcoal-grilled veal chop",
+    "de": "Kalbskotelett vom Holzkohlegrill"
+   },
+   {
+    "pt": "Tornedó de lombo de novilho",
+    "en": "Beef tenderloin tournedos",
+    "de": "Tournedos vom Rinderfilet"
+   },
+   {
+    "pt": "Bacalhau assado com batatas a murro",
+    "en": "Roast codfish with punched potatoes",
+    "de": "Gebratener Kabeljau mit Quetschkartoffeln"
+   },
+   {
+    "pt": "Pizzas em forno a lenha",
+    "en": "Wood-fired pizzas",
+    "de": "Pizza aus dem Holzofen"
+   }
+  ]
+ },
+ {
+  "name": "Bons Costumes",
+  "city": "Carvalho",
+  "address": "Largo da Feira",
+  "category": "Café e petiscos",
+  "theme": "cafe",
+  "email": "bonscostumes1@hotmail.com",
+  "phone": "255 496 012",
+  "headlinePt": "Bem-vindo à nossa mesa em Carvalho",
+  "headlineEn": "Welcome to our table in Carvalho",
+  "headlineDe": "Willkommen an unserem Tisch in Carvalho",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Petiscos",
+    "en": "Portuguese snacks and small plates",
+    "de": "Portugiesische Häppchen (Petiscos)"
+   }
+  ]
+ },
+ {
+  "name": "Tentação do Douro",
+  "city": "Resende",
+  "address": "Rua de Rendufe, n.º 474",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "tentacaododouro@hotmail.com",
+  "phone": "254 094 421",
+  "headlinePt": "Bem-vindo à nossa mesa em Resende",
+  "headlineEn": "Welcome to our table in Resende",
+  "headlineDe": "Willkommen an unserem Tisch in Resende",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Anho assado no forno com arroz e batatas assadas",
+    "en": "Oven-roasted lamb with rice and roast potatoes",
+    "de": "Lamm aus dem Ofen mit Reis und Bratkartoffeln"
+   },
+   {
+    "pt": "Peixe frito",
+    "en": "Fried fish",
+    "de": "Gebratener Fisch"
+   },
+   {
+    "pt": "Polvo",
+    "en": "Octopus",
+    "de": "Oktopus"
+   },
+   {
+    "pt": "Orelheira com molho verde",
+    "en": "Pork ear with green sauce",
+    "de": "Schweineohr mit grüner Soße"
+   },
+   {
+    "pt": "Pregos no pão e no prato",
+    "en": "Steak sandwiches and steak plates",
+    "de": "Steak im Brötchen oder auf dem Teller"
+   }
+  ]
+ },
+ {
+  "name": "Avô David",
+  "city": "Celorico de Basto",
+  "address": "Edifício S. Tiago, Rua Serpa Pinto",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "rest-avodavid@hotmail.com",
+  "phone": "255 145 220",
+  "headlinePt": "Bem-vindo à nossa mesa em Celorico de Basto",
+  "headlineEn": "Welcome to our table in Celorico de Basto",
+  "headlineDe": "Willkommen an unserem Tisch in Celorico de Basto",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Comida de conforto",
+    "en": "Comfort food",
+    "de": "Hausmannskost"
+   }
+  ]
+ },
+ {
+  "name": "O Sacas",
+  "city": "Zambujeira do Mar",
+  "address": "Entrada da Barca, n.º 22",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantesacas@hotmail.com",
+  "phone": "283 961 151",
+  "headlinePt": "Bem-vindo à nossa mesa em Zambujeira do Mar",
+  "headlineEn": "Welcome to our table in Zambujeira do Mar",
+  "headlineDe": "Willkommen an unserem Tisch in Zambujeira do Mar",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Feijoada de búzios",
+    "en": "Whelk and bean stew",
+    "de": "Bohneneintopf mit Wellhornschnecken"
+   },
+   {
+    "pt": "Bifes de peixe à Ti Ana",
+    "en": "Fish steaks Ti Ana style",
+    "de": "Fischsteaks nach Art von Ti Ana"
+   },
+   {
+    "pt": "Filetes de peixe-aranha com migas",
+    "en": "Weever fillets with migas",
+    "de": "Petermännchen-Filets mit Migas"
+   },
+   {
+    "pt": "Bacalhau à Sacas",
+    "en": "Codfish Sacas style",
+    "de": "Kabeljau nach Art des Hauses Sacas"
+   },
+   {
+    "pt": "Sopas de cação",
+    "en": "Dogfish soup",
+    "de": "Katzenhai-Suppe"
+   }
+  ]
+ },
+ {
+  "name": "Rocamar",
+  "city": "Cavaleiro",
+  "address": "Rua das Palmeiras, n.º 10",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "rocamarcavaleiro@sapo.pt",
+  "phone": "283 647 563",
+  "headlinePt": "Bem-vindo à nossa mesa em Cavaleiro",
+  "headlineEn": "Welcome to our table in Cavaleiro",
+  "headlineDe": "Willkommen an unserem Tisch in Cavaleiro",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Bife à casa",
+    "en": "House-style steak",
+    "de": "Steak nach Art des Hauses"
+   },
+   {
+    "pt": "Migas com rojões",
+    "en": "Migas with fried pork chunks",
+    "de": "Migas mit gebratenem Schweinefleisch"
+   },
+   {
+    "pt": "Lagartos de porco preto",
+    "en": "Black pork lagartos (rib strips)",
+    "de": "Lagartos vom schwarzen Schwein"
+   },
+   {
+    "pt": "Carne de porco à alentejana",
+    "en": "Pork with clams Alentejo style",
+    "de": "Schweinefleisch mit Muscheln nach Alentejo-Art"
+   },
+   {
+    "pt": "Polvo frito",
+    "en": "Fried octopus",
+    "de": "Frittierter Oktopus"
+   }
+  ]
+ },
+ {
+  "name": "Planície",
+  "city": "Boavista dos Pinheiros",
+  "address": "Rua da Planície, n.º 95",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "adfsplanicie@hotmail.com",
+  "phone": "283 386 214",
+  "headlinePt": "Bem-vindo à nossa mesa em Boavista dos Pinheiros",
+  "headlineEn": "Welcome to our table in Boavista dos Pinheiros",
+  "headlineDe": "Willkommen an unserem Tisch in Boavista dos Pinheiros",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Massa de cherne",
+    "en": "Wreckfish pasta stew",
+    "de": "Nudeleintopf mit Wrackbarsch"
+   },
+   {
+    "pt": "Grelhados de porco preto",
+    "en": "Grilled black pork",
+    "de": "Gegrilltes vom schwarzen Schwein"
+   },
+   {
+    "pt": "Arroz de tamboril",
+    "en": "Monkfish rice",
+    "de": "Seeteufel-Reis"
+   },
+   {
+    "pt": "Ensopado de borrego",
+    "en": "Lamb stew on bread",
+    "de": "Lammeintopf auf Brot"
+   },
+   {
+    "pt": "Arroz de marisco",
+    "en": "Seafood rice",
+    "de": "Meeresfrüchtereis"
+   }
+  ]
+ }
+]
