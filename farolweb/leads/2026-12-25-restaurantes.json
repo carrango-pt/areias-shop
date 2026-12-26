@@ -1,0 +1,206 @@
+[
+ {
+  "name": "Deu-La-Deu",
+  "city": "Monção",
+  "address": "Praça Deu-La-Deu",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantedeuladeu@hotmail.com",
+  "phone": "251 652 137",
+  "headlinePt": "Bem-vindo à nossa mesa em Monção",
+  "headlineEn": "Welcome to our table in Monção",
+  "headlineDe": "Willkommen an unserem Tisch in Monção",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Casa da Cainha",
+  "city": "Mondim de Basto",
+  "address": "Rua Velha, n.º 87",
+  "category": "Adega regional",
+  "theme": "restaurant",
+  "email": "casadacainha@gmail.com",
+  "phone": "255 386 515",
+  "headlinePt": "Bem-vindo à nossa mesa em Mondim de Basto",
+  "headlineEn": "Welcome to our table in Mondim de Basto",
+  "headlineDe": "Willkommen an unserem Tisch in Mondim de Basto",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Capa d'Honras",
+  "city": "Miranda do Douro",
+  "address": "Travessa do Castelo, n.º 1",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "capadhonras@hotmail.com",
+  "phone": "273 432 699",
+  "headlinePt": "Bem-vindo à nossa mesa em Miranda do Douro",
+  "headlineEn": "Welcome to our table in Miranda do Douro",
+  "headlineDe": "Willkommen an unserem Tisch in Miranda do Douro",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Pico do Meio Dia",
+  "city": "Moimenta da Beira",
+  "address": "Rua Engenheiro Adelino Amaro Costa, n.º 95",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "picomeiodia1@gmail.com",
+  "phone": "254 582 381",
+  "headlinePt": "Bem-vindo à nossa mesa em Moimenta da Beira",
+  "headlineEn": "Welcome to our table in Moimenta da Beira",
+  "headlineDe": "Willkommen an unserem Tisch in Moimenta da Beira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Jardim do Arda",
+  "city": "Pedorido",
+  "address": "Além da Ponte",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "jardimdoarda@gmail.com",
+  "phone": "255 762 618",
+  "headlinePt": "Bem-vindo à nossa mesa em Pedorido",
+  "headlineEn": "Welcome to our table in Pedorido",
+  "headlineDe": "Willkommen an unserem Tisch in Pedorido",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Pensão Central",
+  "city": "Sobrado",
+  "address": "Rua Emídio Navarro, n.º 18",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurante.central.cpv@gmail.com",
+  "phone": "255 689 452",
+  "headlinePt": "Bem-vindo à nossa mesa em Sobrado",
+  "headlineEn": "Welcome to our table in Sobrado",
+  "headlineDe": "Willkommen an unserem Tisch in Sobrado",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Pitarisca",
+  "city": "Torno",
+  "address": "Avenida da Igreja, n.º 25, Aparecida",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantepitarisca@gmail.com",
+  "phone": "255 821 222",
+  "headlinePt": "Bem-vindo à nossa mesa em Torno",
+  "headlineEn": "Welcome to our table in Torno",
+  "headlineDe": "Willkommen an unserem Tisch in Torno",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Cabrito assado no forno a lenha",
+    "en": "Kid goat roasted in a wood-fired oven",
+    "de": "Zicklein aus dem Holzofen"
+   }
+  ]
+ },
+ {
+  "name": "O Charrua",
+  "city": "Paços de Ferreira",
+  "address": "Rua Dr. Queirós Ribeiro, n.º 112",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantecharrua10@hotmail.com",
+  "phone": "255 573 133",
+  "headlinePt": "Bem-vindo à nossa mesa em Paços de Ferreira",
+  "headlineEn": "Welcome to our table in Paços de Ferreira",
+  "headlineDe": "Willkommen an unserem Tisch in Paços de Ferreira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Bacalhau",
+    "en": "Salt cod",
+    "de": "Bacalhau (Stockfisch)"
+   },
+   {
+    "pt": "Espetadas à Charrua",
+    "en": "Charrua-style skewers",
+    "de": "Spieße nach Art des Hauses"
+   },
+   {
+    "pt": "Rojões à minhota",
+    "en": "Minho-style braised pork",
+    "de": "Schweinefleisch nach Minho-Art"
+   },
+   {
+    "pt": "Filetes de pescada",
+    "en": "Hake fillets",
+    "de": "Seehechtfilets"
+   }
+  ]
+ },
+ {
+  "name": "Páteo da Villa",
+  "city": "Castro Verde",
+  "address": "Rua Morais Sarmento, n.º 69",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "pateodavilla@gmail.com",
+  "phone": "913 700 732",
+  "headlinePt": "Bem-vindo à nossa mesa em Castro Verde",
+  "headlineEn": "Welcome to our table in Castro Verde",
+  "headlineDe": "Willkommen an unserem Tisch in Castro Verde",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Açorda à alentejana",
+    "en": "Alentejo bread and garlic soup",
+    "de": "Alentejo-Brotsuppe mit Knoblauch"
+   },
+   {
+    "pt": "Sopa de tomate",
+    "en": "Tomato soup",
+    "de": "Tomatensuppe"
+   }
+  ]
+ },
+ {
+  "name": "Seara",
+  "city": "Castro Verde",
+  "address": "Rua de Aljustrel, n.º 108",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restauranteseara.cv@gmail.com",
+  "phone": "286 328 326",
+  "headlinePt": "Bem-vindo à nossa mesa em Castro Verde",
+  "headlineEn": "Welcome to our table in Castro Verde",
+  "headlineDe": "Willkommen an unserem Tisch in Castro Verde",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Açorda à alentejana",
+    "en": "Alentejo bread and garlic soup",
+    "de": "Alentejo-Brotsuppe mit Knoblauch"
+   }
+  ]
+ }
+]

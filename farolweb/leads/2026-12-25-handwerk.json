@@ -1,0 +1,318 @@
+[
+  {
+    "name": "Soatomo",
+    "city": "Touria",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "soatomo@gmail.com",
+    "phone": "244 812 187",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1982,
+    "headlinePt": "Instalações elétricas em Touria",
+    "headlineEn": "Electrical installations in Touria",
+    "headlineDe": "Elektroinstallationen in Touria",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Hotifrio",
+    "city": "Fundão",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "hotifrio@gmail.com",
+    "phone": "275 751 999",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1996,
+    "headlinePt": "Climatização em Fundão",
+    "headlineEn": "Air conditioning in Fundão",
+    "headlineDe": "Klimatechnik in Fundão",
+    "leadPt": "Instalação de climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Paufer",
+    "city": "Guarda",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "pauferlda@hotmail.com",
+    "phone": "271 221 016",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1992,
+    "headlinePt": "Canalizador em Guarda",
+    "headlineEn": "Plumber in Guarda",
+    "headlineDe": "Sanitär in Guarda",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Costajardins",
+    "city": "Colos",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "costajardins.lda@gmail.com",
+    "phone": "283 691 400",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Instalação de jardins",
+        "en": "Garden installation",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Jardinagem em Colos",
+    "headlineEn": "Gardening in Colos",
+    "headlineDe": "Gartenpflege in Colos",
+    "leadPt": "Instalação e manutenção de jardins para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Garden installation and maintenance for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Fernando Afonso",
+    "city": "Elvas",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "f.afonsolda@sapo.pt",
+    "phone": "268 629 578",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Instalações elétricas em Elvas",
+    "headlineEn": "Electrical installations in Elvas",
+    "headlineDe": "Elektroinstallationen in Elvas",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Vedeca",
+    "city": "Torres Vedras",
+    "category": "Vedações e serralharia",
+    "theme": "home",
+    "email": "vedaredes@hotmail.com",
+    "phone": "261 312 425",
+    "items": [
+      {
+        "pt": "Vedações",
+        "en": "Fences",
+        "de": "Zäune"
+      },
+      {
+        "pt": "Serralharia",
+        "en": "Metalwork",
+        "de": "Schlosserarbeiten"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1986,
+    "headlinePt": "Vedações e serralharia em Torres Vedras",
+    "headlineEn": "Fences & metalwork in Torres Vedras",
+    "headlineDe": "Zäune und Schlosserarbeiten in Torres Vedras",
+    "leadPt": "Vedações e serralharia civil para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Fences and metalwork for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Zäune und Schlosserarbeiten für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Eurogarden",
+    "city": "Ceira",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "eurogarden@sapo.pt",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Instalação de jardins",
+        "en": "Garden installation",
+        "de": "Gartenanlage"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Jardinagem em Ceira",
+    "headlineEn": "Gardening in Ceira",
+    "headlineDe": "Gartenpflege in Ceira",
+    "leadPt": "Instalação e manutenção de jardins para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Garden installation and maintenance for homes and businesses. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Confortomania",
+    "city": "Guarda",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "conformania@hotmail.com",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2009,
+    "headlinePt": "Climatização em Guarda",
+    "headlineEn": "Air conditioning in Guarda",
+    "headlineDe": "Klimatechnik in Guarda",
+    "leadPt": "Instalação de climatização para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Limpezàlupa",
+    "city": "Vieira de Leiria",
+    "category": "Limpezas",
+    "theme": "home",
+    "email": "limpezalupa@gmail.com",
+    "items": [
+      {
+        "pt": "Limpeza de casas",
+        "en": "Home cleaning",
+        "de": "Wohnungsreinigung"
+      },
+      {
+        "pt": "Limpeza de empresas",
+        "en": "Office cleaning",
+        "de": "Büroreinigung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2015,
+    "headlinePt": "Serviços de limpeza em Vieira de Leiria",
+    "headlineEn": "Cleaning services in Vieira de Leiria",
+    "headlineDe": "Reinigungsservice in Vieira de Leiria",
+    "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+    "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+    "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+  },
+  {
+    "name": "Ruivainstal",
+    "city": "Carvide",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "ruivainstal@sapo.pt",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2004,
+    "headlinePt": "Instalações elétricas em Carvide",
+    "headlineEn": "Electrical installations in Carvide",
+    "headlineDe": "Elektroinstallationen in Carvide",
+    "leadPt": "Instalações elétricas para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  }
+]
