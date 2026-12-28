@@ -1,0 +1,318 @@
+[
+  {
+    "name": "Brainstal",
+    "city": "Braga",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "brainstal@gmail.com",
+    "phone": "253 672 432",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2011,
+    "headlinePt": "Instalações elétricas em Braga",
+    "headlineEn": "Electrical installations in Braga",
+    "headlineDe": "Elektroinstallationen in Braga",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Vimair",
+    "city": "Guimarães",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "vimair@sapo.pt",
+    "phone": "253 541 281",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2010,
+    "headlinePt": "Climatização em Guimarães",
+    "headlineEn": "Air conditioning in Guimarães",
+    "headlineDe": "Klimatechnik in Guimarães",
+    "leadPt": "Instalação de climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Climoflávia",
+    "city": "Chaves",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "climoflavia@hotmail.com",
+    "phone": "276 318 935",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2003,
+    "headlinePt": "Climatização em Chaves",
+    "headlineEn": "Air conditioning in Chaves",
+    "headlineDe": "Klimatechnik in Chaves",
+    "leadPt": "Instalação de climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Nuclimune",
+    "city": "São Domingos de Rana",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "nuclimune@gmail.com",
+    "phone": "214 445 844",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2006,
+    "headlinePt": "Climatização em São Domingos de Rana",
+    "headlineEn": "Air conditioning in São Domingos de Rana",
+    "headlineDe": "Klimatechnik in São Domingos de Rana",
+    "leadPt": "Instalação de climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Brilho Solar",
+    "city": "Vale de Cambra",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "brilhosolar2011@gmail.com",
+    "phone": "918 513 495",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2011,
+    "headlinePt": "Climatização em Vale de Cambra",
+    "headlineEn": "Air conditioning in Vale de Cambra",
+    "headlineDe": "Klimatechnik in Vale de Cambra",
+    "leadPt": "Instalação de climatização para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Proficaldas",
+    "city": "Caldas da Rainha",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "proficaldas@hotmail.com",
+    "phone": "262 833 384",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Canalizador em Caldas da Rainha",
+    "headlineEn": "Plumber in Caldas da Rainha",
+    "headlineDe": "Sanitär in Caldas da Rainha",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an für ein Angebot."
+  },
+  {
+    "name": "Albican",
+    "city": "Castelo Branco",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "albican.cb@gmail.com",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Climatização em Castelo Branco",
+    "headlineEn": "Air conditioning in Castelo Branco",
+    "headlineDe": "Klimatechnik in Castelo Branco",
+    "leadPt": "Instalação de climatização para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Mdit",
+    "city": "Tavira",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "geralmdit@gmail.com",
+    "items": [
+      {
+        "pt": "Climatização",
+        "en": "Air conditioning",
+        "de": "Klimaanlagen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Climatização em Tavira",
+    "headlineEn": "Air conditioning in Tavira",
+    "headlineDe": "Klimatechnik in Tavira",
+    "leadPt": "Instalação de climatização para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Air conditioning installation for homes and businesses. Ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Alvercanalizações",
+    "city": "Alverca do Ribatejo",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "alvercanalizacoes@hotmail.com",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2011,
+    "headlinePt": "Canalizador em Alverca do Ribatejo",
+    "headlineEn": "Plumber in Alverca do Ribatejo",
+    "headlineDe": "Sanitär in Alverca do Ribatejo",
+    "leadPt": "Instalação e reparação de canalizações. Peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Hora Certa",
+    "city": "Pontinha",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "horacerta.112@hotmail.com",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2003,
+    "headlinePt": "Canalizador em Pontinha",
+    "headlineEn": "Plumber in Pontinha",
+    "headlineDe": "Sanitär in Pontinha",
+    "leadPt": "Instalação e reparação de canalizações. Peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Fragen Sie nach einem Angebot."
+  }
+]

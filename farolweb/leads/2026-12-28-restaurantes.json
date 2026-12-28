@@ -1,0 +1,190 @@
+[
+ {
+  "name": "Celeiro do Pinto",
+  "city": "Redondo",
+  "address": "Avenida de Gien, Lote B, r/c",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "oceleirodopinto@hotmail.com",
+  "phone": "939 136 665",
+  "headlinePt": "Bem-vindo à nossa mesa em Redondo",
+  "headlineEn": "Welcome to our table in Redondo",
+  "headlineDe": "Willkommen an unserem Tisch in Redondo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Solar do Forcado",
+  "city": "Portalegre",
+  "address": "Rua Cândido dos Reis, n.º 14",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "solardoforcado@sapo.pt",
+  "phone": "245 330 866",
+  "headlinePt": "Bem-vindo à nossa mesa em Portalegre",
+  "headlineEn": "Welcome to our table in Portalegre",
+  "headlineDe": "Willkommen an unserem Tisch in Portalegre",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Pelourinho",
+  "city": "Arraiolos",
+  "address": "Rua Cunha Rivara, n.º 9",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "pelourinhoarraiolos@gmail.com",
+  "phone": "266 419 329",
+  "headlinePt": "Bem-vindo à nossa mesa em Arraiolos",
+  "headlineEn": "Welcome to our table in Arraiolos",
+  "headlineDe": "Willkommen an unserem Tisch in Arraiolos",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Camões",
+  "city": "Vila Nova da Baronia",
+  "address": "Rua 5 de Outubro, n.º 15",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "ckamoes_bar@hotmail.com",
+  "phone": "284 475 209",
+  "headlinePt": "Bem-vindo à nossa mesa em Vila Nova da Baronia",
+  "headlineEn": "Welcome to our table in Vila Nova da Baronia",
+  "headlineDe": "Willkommen an unserem Tisch in Vila Nova da Baronia",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Júlia Duarte",
+  "city": "Murtede",
+  "address": "Rua da Costa, n.º 7",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "juliaduarte.filhoslda@hotmail.com",
+  "phone": "231 202 129",
+  "headlinePt": "Bem-vindo à nossa mesa em Murtede",
+  "headlineEn": "Welcome to our table in Murtede",
+  "headlineDe": "Willkommen an unserem Tisch in Murtede",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Leitão assado",
+    "en": "Roast suckling pig",
+    "de": "Spanferkelbraten"
+   }
+  ]
+ },
+ {
+  "name": "Dom Ferraz",
+  "city": "Vendas da Pedreira",
+  "address": "Estrada Nacional n.º 1",
+  "category": "Restaurante e churrasqueira",
+  "theme": "restaurant",
+  "email": "restaurantedomferraz@gmail.com",
+  "phone": "231 504 120",
+  "headlinePt": "Bem-vindo à nossa mesa em Vendas da Pedreira",
+  "headlineEn": "Welcome to our table in Vendas da Pedreira",
+  "headlineDe": "Willkommen an unserem Tisch in Vendas da Pedreira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Mar e Terra",
+    "en": "Surf and turf (\"Mar e Terra\")",
+    "de": "Meer und Land (\"Mar e Terra\")"
+   },
+   {
+    "pt": "Grelhados de vitela, porco, cabrito e avestruz",
+    "en": "Grilled veal, pork, kid goat and ostrich",
+    "de": "Gegrilltes Kalb, Schwein, Zicklein und Strauß"
+   }
+  ]
+ },
+ {
+  "name": "Mugasa",
+  "city": "Fogueira",
+  "address": "Largo da Feira",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "restaurantemugasa@gmail.com",
+  "phone": "234 741 061",
+  "headlinePt": "Bem-vindo à nossa mesa em Fogueira",
+  "headlineEn": "Welcome to our table in Fogueira",
+  "headlineDe": "Willkommen an unserem Tisch in Fogueira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Leitão assado à Bairrada",
+    "en": "Bairrada-style roast suckling pig",
+    "de": "Spanferkel nach Bairrada-Art"
+   },
+   {
+    "pt": "Aletria da Mugasa",
+    "en": "Mugasa's sweet vermicelli pudding",
+    "de": "Süße Fadennudeln nach Art des Hauses"
+   }
+  ]
+ },
+ {
+  "name": "Quatro Estações",
+  "city": "Anadia",
+  "address": "Avenida 5 de Outubro, n.º 22",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "r.quatroe@gmail.com",
+  "phone": "231 504 396",
+  "headlinePt": "Bem-vindo à nossa mesa em Anadia",
+  "headlineEn": "Welcome to our table in Anadia",
+  "headlineDe": "Willkommen an unserem Tisch in Anadia",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Forno do Rei",
+  "city": "Vouzela",
+  "address": "",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "pitadasecular@gmail.com",
+  "phone": "232 779 129",
+  "headlinePt": "Bem-vindo à nossa mesa em Vouzela",
+  "headlineEn": "Welcome to our table in Vouzela",
+  "headlineDe": "Willkommen an unserem Tisch in Vouzela",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Mira Serras",
+  "city": "Cambra",
+  "address": "",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "mira.serras@hotmail.com",
+  "phone": "232 778 488",
+  "headlinePt": "Bem-vindo à nossa mesa em Cambra",
+  "headlineEn": "Welcome to our table in Cambra",
+  "headlineDe": "Willkommen an unserem Tisch in Cambra",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
