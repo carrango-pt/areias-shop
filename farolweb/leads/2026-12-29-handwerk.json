@@ -1,0 +1,313 @@
+[
+  {
+    "name": "Trabalhos Verdes",
+    "city": "Belas",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "trabalhosverdes@hotmail.com",
+    "phone": "214 327 762",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Construção de espaços verdes",
+        "en": "Green space construction",
+        "de": "Anlage von Grünflächen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2002,
+    "headlinePt": "Jardinagem em Belas",
+    "headlineEn": "Gardening in Belas",
+    "headlineDe": "Gartenpflege in Belas",
+    "leadPt": "Construção e manutenção de jardins e espaços verdes. Ligue e peça o seu orçamento.",
+    "leadEn": "Construction and maintenance of gardens and green spaces. Call and ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "J.S.B. Limpezas",
+    "city": "Darque",
+    "category": "Limpezas",
+    "theme": "home",
+    "email": "jsblimp@hotmail.com",
+    "phone": "258 323 315",
+    "items": [
+      {
+        "pt": "Limpeza de edifícios",
+        "en": "Building cleaning",
+        "de": "Gebäudereinigung"
+      },
+      {
+        "pt": "Limpeza de empresas",
+        "en": "Office cleaning",
+        "de": "Büroreinigung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Serviços de limpeza em Darque",
+    "headlineEn": "Cleaning services in Darque",
+    "headlineDe": "Reinigungsservice in Darque",
+    "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+    "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+    "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+  },
+  {
+    "name": "Aquazinde",
+    "city": "Ermesinde",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "aquazinde@gmail.com",
+    "phone": "938 694 624",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Canalizador em Ermesinde",
+    "headlineEn": "Plumber in Ermesinde",
+    "headlineDe": "Sanitär in Ermesinde",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call and ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Zalimpa",
+    "city": "Ovar",
+    "category": "Limpezas",
+    "theme": "home",
+    "email": "zalimpa@gmail.com",
+    "phone": "919 158 539",
+    "items": [
+      {
+        "pt": "Limpeza de edifícios",
+        "en": "Building cleaning",
+        "de": "Gebäudereinigung"
+      },
+      {
+        "pt": "Limpeza de empresas",
+        "en": "Office cleaning",
+        "de": "Büroreinigung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1990,
+    "headlinePt": "Serviços de limpeza em Ovar",
+    "headlineEn": "Cleaning services in Ovar",
+    "headlineDe": "Reinigungsservice in Ovar",
+    "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+    "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+    "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+  },
+  {
+    "name": "Impectectos",
+    "city": "Prior Velho",
+    "category": "Tetos falsos e divisórias",
+    "theme": "home",
+    "email": "impectectos2@gmail.com",
+    "phone": "210 447 127",
+    "items": [
+      {
+        "pt": "Tetos falsos",
+        "en": "Suspended ceilings",
+        "de": "Abgehängte Decken"
+      },
+      {
+        "pt": "Divisórias",
+        "en": "Partition walls",
+        "de": "Trennwände"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Tetos falsos e divisórias em Prior Velho",
+    "headlineEn": "Suspended ceilings & partitions in Prior Velho",
+    "headlineDe": "Abgehängte Decken und Trennwände in Prior Velho",
+    "leadPt": "Montagem de tetos falsos e divisórias. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation of suspended ceilings and partition walls. Call and ask for a quote.",
+    "leadDe": "Montage von abgehängten Decken und Trennwänden. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Vidraria e Caixilharia Formosense",
+    "city": "Ilha",
+    "category": "Vidraria e caixilharia",
+    "theme": "home",
+    "email": "vicaix.formosense@gmail.com",
+    "items": [
+      {
+        "pt": "Caixilharia",
+        "en": "Window frames",
+        "de": "Fensterrahmen"
+      },
+      {
+        "pt": "Vidros",
+        "en": "Glass",
+        "de": "Glas"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Vidraria e caixilharia em Ilha",
+    "headlineEn": "Glass & window frames in Ilha",
+    "headlineDe": "Glas und Fensterrahmen in Ilha",
+    "leadPt": "Vidraria e caixilharia para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Glass and window frames for homes and businesses. Ask for a quote.",
+    "leadDe": "Glas und Fensterrahmen für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Jorge M. R. Jesus",
+    "city": "Rogil",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "ligsis.comercial@gmail.com",
+    "phone": "282 994 091",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Instalações elétricas em Rogil",
+    "headlineEn": "Electrical installations in Rogil",
+    "headlineDe": "Elektroinstallationen in Rogil",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Laranjos Pinturas",
+    "city": "Facha",
+    "category": "Pintura",
+    "theme": "home",
+    "email": "laranjospinturaslda@sapo.pt",
+    "phone": "966 896 818",
+    "items": [
+      {
+        "pt": "Pintura",
+        "en": "Painting",
+        "de": "Malerarbeiten"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Pintura em Facha",
+    "headlineEn": "Painting in Facha",
+    "headlineDe": "Malerarbeiten in Facha",
+    "leadPt": "Pintura para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Painting for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Malerarbeiten für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Carpintaria Pentágono",
+    "city": "Almagreira",
+    "category": "Carpintaria",
+    "theme": "home",
+    "email": "geralpentagono@hotmail.com",
+    "phone": "236 219 120",
+    "items": [
+      {
+        "pt": "Carpintaria para construção",
+        "en": "Construction carpentry",
+        "de": "Bautischlerei"
+      },
+      {
+        "pt": "Montagem de carpintaria",
+        "en": "Carpentry installation",
+        "de": "Montage von Tischlerarbeiten"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Carpintaria em Almagreira",
+    "headlineEn": "Carpentry in Almagreira",
+    "headlineDe": "Tischlerei in Almagreira",
+    "leadPt": "Carpintaria para a construção. Ligue e peça o seu orçamento.",
+    "leadEn": "Carpentry for construction. Call and ask for a quote.",
+    "leadDe": "Tischlerarbeiten für den Bau. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Ruclapinta",
+    "city": "Paredes do Bairro",
+    "category": "Construção e pinturas",
+    "theme": "home",
+    "email": "ruclapinta@gmail.com",
+    "items": [
+      {
+        "pt": "Construção",
+        "en": "Construction",
+        "de": "Bauarbeiten"
+      },
+      {
+        "pt": "Pinturas",
+        "en": "Painting",
+        "de": "Malerarbeiten"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Construção e pinturas em Paredes do Bairro",
+    "headlineEn": "Construction & painting in Paredes do Bairro",
+    "headlineDe": "Bau- und Malerarbeiten in Paredes do Bairro",
+    "leadPt": "Construção e pinturas para casas e empresas. Peça o seu orçamento.",
+    "leadEn": "Construction and painting for homes and businesses. Ask for a quote.",
+    "leadDe": "Bau- und Malerarbeiten für Privat und Gewerbe. Fragen Sie nach einem Angebot."
+  }
+]
