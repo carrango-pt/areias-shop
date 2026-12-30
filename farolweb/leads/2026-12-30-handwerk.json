@@ -1,0 +1,316 @@
+[
+  {
+    "name": "Mateus & Teixeira",
+    "city": "Cedrim",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "mateuseteixeira@sapo.pt",
+    "phone": "234 561 001",
+    "items": [
+      {
+        "pt": "Montagem de carpintaria",
+        "en": "Carpentry installation",
+        "de": "Montage von Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window frames",
+        "de": "Fensterrahmen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2005,
+    "headlinePt": "Carpintaria e caixilharia em Cedrim",
+    "headlineEn": "Carpentry & window frames in Cedrim",
+    "headlineDe": "Tischlerei und Fensterbau in Cedrim",
+    "leadPt": "Montagem de carpintaria e caixilharia. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation of carpentry and window frames. Call and ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten und Fensterrahmen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Magenis",
+    "city": "Setúbal",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "magenis.jardins@gmail.com",
+    "phone": "965 146 238",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Construção de espaços verdes",
+        "en": "Green space construction",
+        "de": "Anlage von Grünflächen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Jardinagem em Setúbal",
+    "headlineEn": "Gardening in Setúbal",
+    "headlineDe": "Gartenpflege in Setúbal",
+    "leadPt": "Construção e manutenção de jardins e espaços verdes. Ligue e peça o seu orçamento.",
+    "leadEn": "Construction and maintenance of gardens and green spaces. Call and ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Penachama",
+    "city": "Marecos",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "penachama@sapo.pt",
+    "phone": "255 215 550",
+    "items": [
+      {
+        "pt": "Instalação de climatização",
+        "en": "Climate control installation",
+        "de": "Klimatechnik-Installation"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Climatização em Marecos",
+    "headlineEn": "Climate control in Marecos",
+    "headlineDe": "Klimatechnik in Marecos",
+    "leadPt": "Instalação de sistemas de climatização. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation of climate control systems. Call and ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen und Heizsystemen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "J.H.B.",
+    "city": "Atalaia",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "jhbclima@sapo.pt",
+    "items": [
+      {
+        "pt": "Instalação de climatização",
+        "en": "Climate control installation",
+        "de": "Klimatechnik-Installation"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Climatização em Atalaia",
+    "headlineEn": "Climate control in Atalaia",
+    "headlineDe": "Klimatechnik in Atalaia",
+    "leadPt": "Instalação de sistemas de climatização. Peça o seu orçamento.",
+    "leadEn": "Installation of climate control systems. Ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen und Heizsystemen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Movicalor",
+    "city": "Lamego",
+    "category": "Aquecimento e canalizações",
+    "theme": "home",
+    "email": "movicalor@sapo.pt",
+    "phone": "254 656 982",
+    "items": [
+      {
+        "pt": "Sistemas de aquecimento",
+        "en": "Heating systems",
+        "de": "Heizsysteme"
+      },
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Aquecimento e canalizações em Lamego",
+    "headlineEn": "Heating & plumbing in Lamego",
+    "headlineDe": "Heizung und Sanitär in Lamego",
+    "leadPt": "Sistemas de aquecimento e instalação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Heating systems and plumbing installation. Call and ask for a quote.",
+    "leadDe": "Heizsysteme und Installation von Leitungen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Gásalque",
+    "city": "Alquerubim",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "gasalque@sapo.pt",
+    "phone": "234 937 066",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Canalizador em Alquerubim",
+    "headlineEn": "Plumber in Alquerubim",
+    "headlineDe": "Sanitär in Alquerubim",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call and ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "J. Santos & Duarte",
+    "city": "Cartaxo",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "jsantoseduarte@sapo.pt",
+    "phone": "243 703 327",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 1985,
+    "headlinePt": "Instalações elétricas em Cartaxo",
+    "headlineEn": "Electrical installations in Cartaxo",
+    "headlineDe": "Elektroinstallationen in Cartaxo",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Royal Paradise Services",
+    "city": "Quarteira",
+    "category": "Limpezas",
+    "theme": "home",
+    "email": "royalpservices@gmail.com",
+    "phone": "913 243 043",
+    "items": [
+      {
+        "pt": "Limpeza de edifícios",
+        "en": "Building cleaning",
+        "de": "Gebäudereinigung"
+      },
+      {
+        "pt": "Limpeza de empresas",
+        "en": "Office cleaning",
+        "de": "Büroreinigung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Serviços de limpeza em Quarteira",
+    "headlineEn": "Cleaning services in Quarteira",
+    "headlineDe": "Reinigungsservice in Quarteira",
+    "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+    "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+    "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+  },
+  {
+    "name": "Jardins Arábis",
+    "city": "Faro",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "jardinsarabis@sapo.pt",
+    "phone": "919 247 995",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Construção de espaços verdes",
+        "en": "Green space construction",
+        "de": "Anlage von Grünflächen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Jardinagem em Faro",
+    "headlineEn": "Gardening in Faro",
+    "headlineDe": "Gartenpflege in Faro",
+    "leadPt": "Construção e manutenção de jardins e espaços verdes. Ligue e peça o seu orçamento.",
+    "leadEn": "Construction and maintenance of gardens and green spaces. Call and ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Cenivis",
+    "city": "Viseu",
+    "category": "Acabamentos de construção",
+    "theme": "home",
+    "email": "cenivis@sapo.pt",
+    "phone": "918 781 892",
+    "items": [
+      {
+        "pt": "Acabamentos em edifícios",
+        "en": "Building finishing work",
+        "de": "Ausbauarbeiten an Gebäuden"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Acabamentos de construção em Viseu",
+    "headlineEn": "Building finishing work in Viseu",
+    "headlineDe": "Ausbauarbeiten in Viseu",
+    "leadPt": "Acabamentos em edifícios para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Finishing work for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Ausbauarbeiten für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  }
+]
