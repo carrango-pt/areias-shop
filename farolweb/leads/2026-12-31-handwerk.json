@@ -1,0 +1,313 @@
+[
+  {
+    "name": "Pichelaria Nuno Linhares Machado",
+    "city": "Vilar do Monte",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "nuno.pichelariamachado@gmail.com",
+    "phone": "253 861 194",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Canalizador em Vilar do Monte",
+    "headlineEn": "Plumber in Vilar do Monte",
+    "headlineDe": "Sanitär in Vilar do Monte",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call and ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "B. Fernandes Gás e Água",
+    "city": "São Domingos de Rana",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "bfernandes.gas.agua@gmail.com",
+    "phone": "210 993 928",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2007,
+    "headlinePt": "Canalizador em São Domingos de Rana",
+    "headlineEn": "Plumber in São Domingos de Rana",
+    "headlineDe": "Sanitär in São Domingos de Rana",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call and ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Esperança André",
+    "city": "Salvaterra de Magos",
+    "category": "Limpezas",
+    "theme": "home",
+    "email": "expressolimpa@sapo.pt",
+    "items": [
+      {
+        "pt": "Limpeza de edifícios",
+        "en": "Building cleaning",
+        "de": "Gebäudereinigung"
+      },
+      {
+        "pt": "Limpeza de empresas",
+        "en": "Office cleaning",
+        "de": "Büroreinigung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Serviços de limpeza em Salvaterra de Magos",
+    "headlineEn": "Cleaning services in Salvaterra de Magos",
+    "headlineDe": "Reinigungsservice in Salvaterra de Magos",
+    "leadPt": "Limpezas para casas e empresas. Peça o seu orçamento sem compromisso.",
+    "leadEn": "Cleaning for homes and businesses. Ask for a free quote.",
+    "leadDe": "Reinigung für Wohnungen und Betriebe. Fragen Sie unverbindlich an."
+  },
+  {
+    "name": "R.T. Jardins e Regas",
+    "city": "Alcabideche",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "rtjardins@hotmail.com",
+    "phone": "214 852 232",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Construção de espaços verdes",
+        "en": "Green space construction",
+        "de": "Anlage von Grünflächen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Jardinagem em Alcabideche",
+    "headlineEn": "Gardening in Alcabideche",
+    "headlineDe": "Gartenpflege in Alcabideche",
+    "leadPt": "Construção e manutenção de jardins e espaços verdes. Ligue e peça o seu orçamento.",
+    "leadEn": "Construction and maintenance of gardens and green spaces. Call and ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Rodripires",
+    "city": "Tangil",
+    "category": "Serralharia civil",
+    "theme": "home",
+    "email": "rodripires@sapo.pt",
+    "phone": "251 561 292",
+    "items": [
+      {
+        "pt": "Serralharia civil",
+        "en": "Metalwork",
+        "de": "Schlosserarbeiten"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Serralharia civil em Tangil",
+    "headlineEn": "Metalwork in Tangil",
+    "headlineDe": "Schlosserei in Tangil",
+    "leadPt": "Serralharia civil para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Metalwork for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Schlosserarbeiten für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Beira Door",
+    "city": "Tortosendo",
+    "category": "Portas e automatismos",
+    "theme": "home",
+    "email": "beiradoor@sapo.pt",
+    "items": [
+      {
+        "pt": "Portas",
+        "en": "Doors",
+        "de": "Türen"
+      },
+      {
+        "pt": "Automatismos",
+        "en": "Automatic systems",
+        "de": "Automatisierung"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2001,
+    "headlinePt": "Portas e automatismos em Tortosendo",
+    "headlineEn": "Doors & automation in Tortosendo",
+    "headlineDe": "Türen und Automatisierung in Tortosendo",
+    "leadPt": "Montagem de portas e automatismos. Peça o seu orçamento.",
+    "leadEn": "Installation of doors and automatic systems. Ask for a quote.",
+    "leadDe": "Montage von Türen und Automatisierungen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Trivalência",
+    "city": "Leiria",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "trivalencia@sapo.pt",
+    "phone": "917 415 084",
+    "items": [
+      {
+        "pt": "Montagem de carpintaria",
+        "en": "Carpentry installation",
+        "de": "Montage von Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window frames",
+        "de": "Fensterrahmen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Carpintaria e caixilharia em Leiria",
+    "headlineEn": "Carpentry & window frames in Leiria",
+    "headlineDe": "Tischlerei und Fensterbau in Leiria",
+    "leadPt": "Montagem de carpintaria e caixilharia. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation of carpentry and window frames. Call and ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten und Fensterrahmen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Francisco José Cordeiro Estores",
+    "city": "Portalegre",
+    "category": "Estores e caixilharia",
+    "theme": "home",
+    "email": "industores@sapo.pt",
+    "phone": "245 205 145",
+    "items": [
+      {
+        "pt": "Estores",
+        "en": "Roller shutters",
+        "de": "Rollläden"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window frames",
+        "de": "Fensterrahmen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2009,
+    "headlinePt": "Estores e caixilharia em Portalegre",
+    "headlineEn": "Roller shutters & window frames in Portalegre",
+    "headlineDe": "Rollläden und Fensterbau in Portalegre",
+    "leadPt": "Montagem de estores e caixilharia. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation of roller shutters and window frames. Call and ask for a quote.",
+    "leadDe": "Montage von Rollläden und Fensterrahmen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Lusafe",
+    "city": "Lisboa",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "lusafe@sapo.pt",
+    "phone": "217 541 710",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Instalações elétricas em Lisboa",
+    "headlineEn": "Electrical installations in Lisboa",
+    "headlineDe": "Elektroinstallationen in Lisboa",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Maria Lucinda Costa",
+    "city": "Fafe",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "ladario.cepaes@sapo.pt",
+    "items": [
+      {
+        "pt": "Montagem de carpintaria",
+        "en": "Carpentry installation",
+        "de": "Montage von Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window frames",
+        "de": "Fensterrahmen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Carpintaria e caixilharia em Fafe",
+    "headlineEn": "Carpentry & window frames in Fafe",
+    "headlineDe": "Tischlerei und Fensterbau in Fafe",
+    "leadPt": "Montagem de carpintaria e caixilharia. Peça o seu orçamento.",
+    "leadEn": "Installation of carpentry and window frames. Ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten und Fensterrahmen. Fragen Sie nach einem Angebot."
+  }
+]
