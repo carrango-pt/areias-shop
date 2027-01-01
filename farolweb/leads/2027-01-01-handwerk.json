@@ -1,0 +1,311 @@
+[
+  {
+    "name": "ITPSG",
+    "city": "Amadora",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "itpsgas@gmail.com",
+    "phone": "916 501 707",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Canalizador em Amadora",
+    "headlineEn": "Plumber in Amadora",
+    "headlineDe": "Sanitär in Amadora",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call and ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Electrificadora Triunfo de Portugal",
+    "city": "Amadora",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "electrificadora@hotmail.com",
+    "phone": "214 742 180",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Instalações elétricas em Amadora",
+    "headlineEn": "Electrical installations in Amadora",
+    "headlineDe": "Elektroinstallationen in Amadora",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Tecnodoal",
+    "city": "Braga",
+    "category": "Instalações elétricas",
+    "theme": "home",
+    "email": "tecnodal@hotmail.com",
+    "phone": "253 615 533",
+    "items": [
+      {
+        "pt": "Instalações elétricas",
+        "en": "Electrical installations",
+        "de": "Elektroinstallationen"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Instalações elétricas em Braga",
+    "headlineEn": "Electrical installations in Braga",
+    "headlineDe": "Elektroinstallationen in Braga",
+    "leadPt": "Instalações elétricas para casas e empresas. Ligue e peça o seu orçamento.",
+    "leadEn": "Electrical installations for homes and businesses. Call and ask for a quote.",
+    "leadDe": "Elektroinstallationen für Privat und Gewerbe. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Geotérmica",
+    "city": "Lousa",
+    "category": "Climatização",
+    "theme": "home",
+    "email": "geotermica@sapo.pt",
+    "items": [
+      {
+        "pt": "Instalação de climatização",
+        "en": "Climate control installation",
+        "de": "Klimatechnik-Installation"
+      },
+      {
+        "pt": "Casas e empresas",
+        "en": "Homes and businesses",
+        "de": "Privat und Gewerbe"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Climatização em Lousa",
+    "headlineEn": "Climate control in Lousa",
+    "headlineDe": "Klimatechnik in Lousa",
+    "leadPt": "Instalação de sistemas de climatização. Peça o seu orçamento.",
+    "leadEn": "Installation of climate control systems. Ask for a quote.",
+    "leadDe": "Installation von Klimaanlagen und Heizsystemen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Privilégio",
+    "city": "Louriçal",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "privilegio@sapo.pt",
+    "phone": "236 968 177",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Construção de espaços verdes",
+        "en": "Green space construction",
+        "de": "Anlage von Grünflächen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Jardinagem em Louriçal",
+    "headlineEn": "Gardening in Louriçal",
+    "headlineDe": "Gartenpflege in Louriçal",
+    "leadPt": "Construção e manutenção de jardins e espaços verdes. Ligue e peça o seu orçamento.",
+    "leadEn": "Construction and maintenance of gardens and green spaces. Call and ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "A Exclusiva",
+    "city": "São Mamede de Infesta",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "aexclusivalda@gmail.com",
+    "phone": "935 246 418",
+    "items": [
+      {
+        "pt": "Montagem de carpintaria",
+        "en": "Carpentry installation",
+        "de": "Montage von Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window frames",
+        "de": "Fensterrahmen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2010,
+    "headlinePt": "Carpintaria e caixilharia em São Mamede de Infesta",
+    "headlineEn": "Carpentry & window frames in São Mamede de Infesta",
+    "headlineDe": "Tischlerei und Fensterbau in São Mamede de Infesta",
+    "leadPt": "Montagem de carpintaria e caixilharia. Ligue e peça o seu orçamento.",
+    "leadEn": "Installation of carpentry and window frames. Call and ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten und Fensterrahmen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Jaime & Miguel",
+    "city": "Ponte de Lima",
+    "category": "Carpintaria e caixilharia",
+    "theme": "home",
+    "email": "jaimeemiguel@sapo.pt",
+    "items": [
+      {
+        "pt": "Montagem de carpintaria",
+        "en": "Carpentry installation",
+        "de": "Montage von Tischlerarbeiten"
+      },
+      {
+        "pt": "Caixilharia",
+        "en": "Window frames",
+        "de": "Fensterrahmen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Carpintaria e caixilharia em Ponte de Lima",
+    "headlineEn": "Carpentry & window frames in Ponte de Lima",
+    "headlineDe": "Tischlerei und Fensterbau in Ponte de Lima",
+    "leadPt": "Montagem de carpintaria e caixilharia. Peça o seu orçamento.",
+    "leadEn": "Installation of carpentry and window frames. Ask for a quote.",
+    "leadDe": "Montage von Tischlerarbeiten und Fensterrahmen. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Vidraria Principal de Gondomar",
+    "city": "Gondomar",
+    "category": "Vidraria",
+    "theme": "home",
+    "email": "vidraria.principal.gondomar@gmail.com",
+    "items": [
+      {
+        "pt": "Vidro plano",
+        "en": "Flat glass",
+        "de": "Flachglas"
+      },
+      {
+        "pt": "Ferragens",
+        "en": "Hardware",
+        "de": "Beschläge"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "since": 2008,
+    "headlinePt": "Vidraria em Gondomar",
+    "headlineEn": "Glass shop in Gondomar",
+    "headlineDe": "Glaserei in Gondomar",
+    "leadPt": "Vidro plano e ferragens. Peça o seu orçamento.",
+    "leadEn": "Flat glass and hardware. Ask for a quote.",
+    "leadDe": "Flachglas und Beschläge. Fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "J. Damião",
+    "city": "Charneca da Caparica",
+    "category": "Canalizador",
+    "theme": "home",
+    "email": "damiaogas@gmail.com",
+    "phone": "964 774 835",
+    "items": [
+      {
+        "pt": "Instalação de canalizações",
+        "en": "Plumbing installation",
+        "de": "Leitungsinstallation"
+      },
+      {
+        "pt": "Reparações e fugas",
+        "en": "Repairs & leaks",
+        "de": "Reparaturen & Lecks"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Canalizador em Charneca da Caparica",
+    "headlineEn": "Plumber in Charneca da Caparica",
+    "headlineDe": "Sanitär in Charneca da Caparica",
+    "leadPt": "Instalação e reparação de canalizações. Ligue e peça o seu orçamento.",
+    "leadEn": "Plumbing installation and repairs. Call and ask for a quote.",
+    "leadDe": "Installation und Reparatur von Leitungen. Rufen Sie an und fragen Sie nach einem Angebot."
+  },
+  {
+    "name": "Magoflor",
+    "city": "São João das Lampas",
+    "category": "Jardinagem",
+    "theme": "home",
+    "email": "magoflor@sapo.pt",
+    "items": [
+      {
+        "pt": "Manutenção de jardins",
+        "en": "Garden maintenance",
+        "de": "Gartenpflege"
+      },
+      {
+        "pt": "Construção de espaços verdes",
+        "en": "Green space construction",
+        "de": "Anlage von Grünflächen"
+      },
+      {
+        "pt": "Orçamentos",
+        "en": "Quotes",
+        "de": "Angebote"
+      }
+    ],
+    "headlinePt": "Jardinagem em São João das Lampas",
+    "headlineEn": "Gardening in São João das Lampas",
+    "headlineDe": "Gartenpflege in São João das Lampas",
+    "leadPt": "Construção e manutenção de jardins e espaços verdes. Peça o seu orçamento.",
+    "leadEn": "Construction and maintenance of gardens and green spaces. Ask for a quote.",
+    "leadDe": "Anlage und Pflege von Gärten und Grünflächen. Fragen Sie nach einem Angebot."
+  }
+]

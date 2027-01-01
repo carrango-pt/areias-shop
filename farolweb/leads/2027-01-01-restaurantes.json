@@ -1,0 +1,224 @@
+[
+ {
+  "name": "Boca do Mar",
+  "city": "São Martinho do Porto",
+  "address": "Av. Marginal, Edifício Infante",
+  "category": "Restaurante e marisqueira",
+  "theme": "restaurant",
+  "email": "bocadomarssw@gmail.com",
+  "phone": "262 990 749",
+  "headlinePt": "Bem-vindo à nossa mesa em São Martinho do Porto",
+  "headlineEn": "Welcome to our table in São Martinho do Porto",
+  "headlineDe": "Willkommen an unserem Tisch in São Martinho do Porto",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Ó da Casa",
+  "city": "São Martinho do Porto",
+  "address": "Avenida Marginal",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "odacasamarisqueira@gmail.com",
+  "phone": "262 989 633",
+  "headlinePt": "Bem-vindo à nossa mesa em São Martinho do Porto",
+  "headlineEn": "Welcome to our table in São Martinho do Porto",
+  "headlineDe": "Willkommen an unserem Tisch in São Martinho do Porto",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "Pesca no Prato",
+  "city": "São Martinho do Porto",
+  "address": "Rua Cândido dos Reis (Cais)",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "pescanoprato17@gmail.com",
+  "phone": "937 950 973",
+  "headlinePt": "Bem-vindo à nossa mesa em São Martinho do Porto",
+  "headlineEn": "Welcome to our table in São Martinho do Porto",
+  "headlineDe": "Willkommen an unserem Tisch in São Martinho do Porto",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Tonico",
+  "city": "Paredes da Vitória",
+  "address": "Av. Nossa Sr.ª da Vitória, 16",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "marisqueiratonico@sapo.pt",
+  "phone": "244 589 460",
+  "headlinePt": "Bem-vindo à nossa mesa em Paredes da Vitória",
+  "headlineEn": "Welcome to our table in Paredes da Vitória",
+  "headlineDe": "Willkommen an unserem Tisch in Paredes da Vitória",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Cristino",
+  "city": "Amora",
+  "address": "Praceta Estêvão Amarante",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "cristinorestaurante@gmail.com",
+  "phone": "212 221 185",
+  "headlinePt": "Bem-vindo à nossa mesa em Amora",
+  "headlineEn": "Welcome to our table in Amora",
+  "headlineDe": "Willkommen an unserem Tisch in Amora",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Lagartos de porco preto",
+    "en": "Black pork 'lagartos' (rib strips)",
+    "de": "Lagartos vom schwarzen Schwein"
+   },
+   {
+    "pt": "Cozido à portuguesa",
+    "en": "Portuguese boiled meat and vegetable stew",
+    "de": "Cozido à portuguesa (portugiesischer Fleisch-Gemüse-Eintopf)"
+   },
+   {
+    "pt": "Peixes e carnes grelhadas",
+    "en": "Grilled fish and meats",
+    "de": "Gegrillter Fisch und gegrilltes Fleisch"
+   },
+   {
+    "pt": "Migas",
+    "en": "Migas",
+    "de": "Migas"
+   },
+   {
+    "pt": "Alheiras",
+    "en": "Alheira sausages",
+    "de": "Alheiras (portugiesische Würste)"
+   },
+   {
+    "pt": "Feijoada à transmontana",
+    "en": "Trás-os-Montes style bean stew",
+    "de": "Bohneneintopf nach Trás-os-Montes-Art"
+   }
+  ]
+ },
+ {
+  "name": "Casa Arménio",
+  "city": "Tentúgal",
+  "address": "Rua do Mourão, 3",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "casaarmenio@sapo.pt",
+  "phone": "239 951 175",
+  "headlinePt": "Bem-vindo à nossa mesa em Tentúgal",
+  "headlineEn": "Welcome to our table in Tentúgal",
+  "headlineDe": "Willkommen an unserem Tisch in Tentúgal",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "O Refúgio do Paúl",
+  "city": "Carapinheira",
+  "address": "Estrada do Paúl",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "refugiopaul@hotmail.com",
+  "phone": "239 621 063",
+  "headlinePt": "Bem-vindo à nossa mesa em Carapinheira",
+  "headlineEn": "Welcome to our table in Carapinheira",
+  "headlineDe": "Willkommen an unserem Tisch in Carapinheira",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "A Pousadinha",
+  "city": "Tentúgal",
+  "address": "",
+  "category": "Doçaria conventual",
+  "theme": "cafe",
+  "email": "pousadinha@sapo.pt",
+  "phone": "239 951 158",
+  "headlinePt": "Bem-vindo à nossa casa em Tentúgal",
+  "headlineEn": "Welcome to our pastry shop in Tentúgal",
+  "headlineDe": "Willkommen in unserer Konditorei in Tentúgal",
+  "leadPt": "Ligue ou apareça. Estamos à sua espera.",
+  "leadEn": "Call us or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an oder kommen Sie einfach vorbei.",
+  "items": []
+ },
+ {
+  "name": "A Tasca",
+  "city": "Sagres",
+  "address": "Praia da Baleeira",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "sagritur@sapo.pt",
+  "phone": "282 624 177",
+  "headlinePt": "Bem-vindo à nossa mesa em Sagres",
+  "headlineEn": "Welcome to our table in Sagres",
+  "headlineDe": "Willkommen an unserem Tisch in Sagres",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": [
+   {
+    "pt": "Ostras gratinadas",
+    "en": "Oysters au gratin",
+    "de": "Überbackene Austern"
+   },
+   {
+    "pt": "Sardinha assada",
+    "en": "Grilled sardines",
+    "de": "Gegrillte Sardinen"
+   },
+   {
+    "pt": "Caldeirada de lagosta",
+    "en": "Lobster stew",
+    "de": "Langusten-Eintopf (Caldeirada)"
+   },
+   {
+    "pt": "Cataplana de peixe",
+    "en": "Fish cataplana",
+    "de": "Fisch-Cataplana"
+   },
+   {
+    "pt": "Cataplana de amêijoas",
+    "en": "Clam cataplana",
+    "de": "Muschel-Cataplana"
+   },
+   {
+    "pt": "Espetadas de gambas",
+    "en": "Prawn skewers",
+    "de": "Garnelenspieße"
+   }
+  ]
+ },
+ {
+  "name": "Três Bicas",
+  "city": "Viana do Alentejo",
+  "address": "Rua Padre Luís António da Cruz, 75",
+  "category": "Restaurante",
+  "theme": "restaurant",
+  "email": "cafetariarestaurantetresbicas@gmail.com",
+  "phone": "266 953 175",
+  "headlinePt": "Bem-vindo à nossa mesa em Viana do Alentejo",
+  "headlineEn": "Welcome to our table in Viana do Alentejo",
+  "headlineDe": "Willkommen an unserem Tisch in Viana do Alentejo",
+  "leadPt": "Ligue para reservar ou apareça. Estamos à sua espera.",
+  "leadEn": "Call to book a table or just drop by. We look forward to seeing you.",
+  "leadDe": "Rufen Sie an und reservieren Sie, oder kommen Sie einfach vorbei.",
+  "items": []
+ }
+]
